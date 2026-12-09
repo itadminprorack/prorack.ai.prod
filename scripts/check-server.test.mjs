@@ -205,6 +205,51 @@ test('enquiry API falls back to WhatsApp when Graph rejects the request', async 
   assert.equal(response.status, 502);
   assert.equal((await response.json()).fallback, 'whatsapp');
 });
+test('enquiry API delivers through real SMTP with the installed nodemailer', async () => {
+  // A minimal local SMTP server, so a nodemailer upgrade that breaks sending fails this test.
+  const net = await import('node:net');
+  const received = { auth: '', from: '', to: [], data: '' };
+  const smtp = net.createServer(socket => {
+    let buffer = '', inData = false;
+    const reply = line => socket.write(`${line}\r\n`);
+    reply('220 test.local ESMTP');
+    socket.on('data', chunk => {
+      buffer += chunk;
+      if (inData) {
+        const end = buffer.indexOf('\r\n.\r\n');
+        if (end < 0) return;
+        received.data = buffer.slice(0, end); buffer = buffer.slice(end + 5); inData = false; reply('250 OK queued');
+      }
+      let at;
+      while (!inData && (at = buffer.indexOf('\r\n')) >= 0) {
+        const line = buffer.slice(0, at); buffer = buffer.slice(at + 2);
+        if (/^(EHLO|HELO)/i.test(line)) socket.write('250-test.local\r\n250 AUTH PLAIN LOGIN\r\n');
+        else if (/^AUTH PLAIN/i.test(line)) { received.auth = Buffer.from(line.split(' ')[2], 'base64').toString(); reply('235 Authenticated'); }
+        else if (/^MAIL FROM:/i.test(line)) { received.from = line; reply('250 OK'); }
+        else if (/^RCPT TO:/i.test(line)) { received.to.push(line); reply('250 OK'); }
+        else if (/^DATA/i.test(line)) { inData = true; reply('354 End data with <CR><LF>.<CR><LF>'); }
+        else if (/^QUIT/i.test(line)) { reply('221 Bye'); socket.end(); }
+        else reply('250 OK');
+      }
+    });
+  });
+  await new Promise(r => smtp.listen(0, '127.0.0.1', r));
+  try {
+    resetEnquiryState();
+    const env = { SMTP_HOST: '127.0.0.1', SMTP_PORT: String(smtp.address().port), SMTP_USER: 'web@prorack.ai', SMTP_PASS: 'test-pass', ENQUIRY_TO: 'sales@prorack.ai' };
+    const response = await handleEnquiry(enquiryRequest(enquiry), env, { ip: '7.7.7.7' });
+    assert.equal(response.status, 200);
+    assert.match(received.auth, /web@prorack\.ai\u0000test-pass/);
+    assert.match(received.from, /web@prorack\.ai/);
+    assert.match(received.to.join(' '), /sales@prorack\.ai/);
+    assert.match(received.data, /Subject: Website enquiry: Test Logistics/);
+    assert.match(received.data, /Reply-To: Asha Rao <asha@example\.com>/);
+    assert.match(received.data, /Need a 500 m2 mezzanine/);
+  } finally {
+    resetEnquiryState();
+    await new Promise(r => smtp.close(r));
+  }
+});
 test('hash-versioned scripts are cached for a year; unversioned ones revalidate', async () => {
   const dir = await mkdtemp(path.join(tmpdir(), 'prorack-cache-'));
   await mkdir(path.join(dir, 'assets'), { recursive: true });
