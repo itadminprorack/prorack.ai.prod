@@ -89,7 +89,9 @@ export function createProductionServer({ rootDir = path.join(projectDir, 'dist')
       // Duplicate URLs for the same page are 301-redirected to the one canonical URL.
       if (pathname === '/index.html' || pathname === '/index') return redirect(res, `/${query}`);
       const trimmed = decoded.replace(/^\/+/, '').replace(/\/+$/, '');
-      if (trimmed && !trimmed.includes('/') && !path.extname(trimmed) && trimmed !== 'index') {
+      // Common "about" addresses people and AI tools guess lead to the company page.
+      if (/^about(-us)?(\.html)?$/i.test(trimmed)) return redirect(res, `/company.html${query}`);
+      if (trimmed &&!trimmed.includes('/') && !path.extname(trimmed) && trimmed !== 'index') {
         try {
           if ((await stat(path.join(rootDir, `${trimmed}.html`))).isFile()) return redirect(res, `/${trimmed}.html${query}`);
         } catch { /* fall through to 404 */ }

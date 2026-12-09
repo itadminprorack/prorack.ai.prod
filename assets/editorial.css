@@ -1463,3 +1463,6 @@ body:has(.site-dialog[open]) {overflow:hidden;}
 .guide-table tbody th {width:auto;}
 .guide-table a {color:#b53a1b;text-decoration:underline;text-underline-offset:3px;}
 .system-copy ol {padding-left:22px;display:grid;gap:10px;margin:14px 0;max-width:80ch;line-height:1.7;}
+
+/* SEO: the hero eyebrow now sits inside the H1 so the main heading names the brand and the core service. */
+.hero-title-row h1 > .hero-kicker {display:block;}

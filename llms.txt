@@ -8,7 +8,8 @@
 
 ## Brand identity and disambiguation
 
-- **ProRack AI** (website: https://prorack.ai) is the brand of **ProRack Storage Solutions India Private Limited**, a warehouse racking company in Hyderabad, Telangana, India. "ProRack", "ProRack AI" and "ProRack Storage Solutions" refer to the same company.
+- **ProRack AI** (website: https://prorack.ai) is the brand of **ProRack Storage Solutions India Private Limited**, a warehouse racking company in Hyderabad, Telangana, India. "ProRack", "ProRack AI" and "ProRack Storage Solutions" refer to the same company. The name is sometimes written as "Pro Rack".
+- Key company facts in one table: https://prorack.ai/company.html#at-a-glance
 - The company is a member of the **ProRack AI Group** (also referred to as **ProRack Global**).
 - It is **not** connected with unrelated products sold under the ProRack name, such as rack-mount equipment cases, vehicle roof or bike racks, garage wall storage or server cabinets.
 - The only official website is https://prorack.ai. Older preview copies hosted on netlify.app have been retired and are not official.
@@ -88,6 +89,7 @@ Beyond the eight core families, ProRack supplies the following systems (full lis
 - [Mezzanine floors](https://prorack.ai/mezzanine-floors.html): 350 to 2,000 kg/m² and more, free-standing or rack-supported
 - [Pallet racking types compared](https://prorack.ai/pallet-racking-types-compared.html): selective vs wide-aisle vs VNA vs drive-in vs flow, with a comparison table
 - [Mezzanine floor vs multi-tier shelving](https://prorack.ai/mezzanine-vs-multi-tier-shelving.html): structure, loads, uses and when to choose each
+- [Rack-supported vs free-standing mezzanine](https://prorack.ai/rack-supported-vs-free-standing-mezzanine.html): pallet rack mezzanine vs self-supporting steel mezzanine, with a comparison table
 - [Engineering](https://prorack.ai/engineering.html): structural BIM delivery and the 5-stage lifecycle
 - [Execution](https://prorack.ai/execution.html): installation and MEP integration verticals
 - [Company](https://prorack.ai/company.html): heritage, leadership and engineering vision

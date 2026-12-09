@@ -5,7 +5,8 @@
 import fs from 'node:fs';
 
 const O = 'https://prorack.ai';
-const UPDATED = '2026-11-24';
+const UPDATED = '2026-11-24'; // default; a guide with its own `published` / `updated` dates overrides it
+const humanDate = d => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 const esc = s => s.replace(/&(?!amp;|lt;|gt;|quot;|#)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
 
 const guides = [
@@ -48,6 +49,7 @@ const guides = [
   },
   {
     file: 'mezzanine-vs-multi-tier-shelving.html',
+    updated: '2026-12-09',
     title: 'Mezzanine Floor vs Multi-Tier Shelving: Which to Choose | ProRack AI',
     h1: 'Mezzanine floor vs multi-tier shelving',
     eyebrow: 'Buying guide / Using building height',
@@ -72,13 +74,64 @@ const guides = [
         <li><strong>Choose a <a href="mezzanine-floors.html">mezzanine floor</a></strong> when you need open floor area that can change use over time, carry heavy loads or host offices, packing stations or machinery.</li>
         <li><strong>Choose <a href="multi-tier-shelving.html">multi-tier shelving</a></strong> when the upper levels are only for picking many small SKUs by hand and you want storage and access in one structure.</li>
         <li><strong>Combine them</strong> when you need both: shelving on a mezzanine floor, or pallet racking below a rack-supported mezzanine.</li>
-      </ul>`],
+      </ul>
+      <p>Choosing between the two mezzanine structures? See <a class="line-link" href="rack-supported-vs-free-standing-mezzanine.html">rack-supported vs free-standing mezzanine</a>.</p>`],
       ['Safety and approvals', '<p>Both systems are designed with stairs, handrails, gates and toe boards, and sprinkler integration is coordinated with the building fire design. Requirements for approvals vary by state and building use, so check with your local authority and fire consultant early. ProRack prepares the structural design and drawings in Tekla Structures and RSTAB as part of the project.</p>'],
     ],
     faq: [
       ['Is a mezzanine floor or multi-tier shelving better for picking?', 'Multi-tier shelving is usually better for hand-picking many small items, because the shelving and walkways form picking aisles on 2 to 4 levels. A mezzanine floor is better when the upper level needs open space for storage, offices, packing or assembly.'],
       ['How much load can a mezzanine floor carry?', 'ProRack mezzanine floors are designed for floor loads from 350 kg/m² to 2,000 kg/m² and more. The design load is set from the intended use and confirmed in the structural design.'],
       ['Can multi-tier shelving be built on a mezzanine?', 'Yes. Shelving can be installed on a mezzanine floor, and pallet racking can sit below a rack-supported mezzanine. The structure is designed for the combined loads.'],
+    ],
+  },
+  {
+    // Added after Search Console showed people searching "rack supported mezzanine vs self supporting
+    // mezzanine" and "pallet rack mezzanine vs freestanding mezzanine" with no page answering it.
+    file: 'rack-supported-vs-free-standing-mezzanine.html',
+    published: '2026-12-09',
+    updated: '2026-12-09',
+    title: 'Rack-Supported vs Free-Standing Mezzanine: Which to Choose | ProRack AI',
+    h1: 'Rack-supported vs free-standing mezzanine',
+    eyebrow: 'Buying guide / Mezzanine structures',
+    description: 'A rack-supported mezzanine uses the racking below as its structure; a free-standing (self-supporting) mezzanine has its own steel frame. Compare both.',
+    image: 'assets/editorial-photography/mezzanines-rack-clad.webp',
+    alt: 'Free-standing steel mezzanine with stairs and handrails above an open warehouse floor',
+    answer: 'A rack-supported mezzanine, also called a pallet rack mezzanine, uses the storage racking below as its structure, so the rack uprights carry the floor. A free-standing mezzanine, also called a self-supporting, structural or steel mezzanine, has its own columns and beams and leaves an open floor below. Choose rack-supported when the area below will always hold racking; choose free-standing when you need open space below or a layout that can change. ProRack designs both for floor loads from 350 kg/m² to 2,000 kg/m² and more.',
+    table: {
+      caption: 'Indicative comparison. Loads, column grids and costs are confirmed by project-specific structural design to EN 15512 and IS 800.',
+      head: ['', 'Rack-supported mezzanine', 'Free-standing mezzanine'],
+      rows: [
+        ['Also called', 'Pallet rack mezzanine, rack-supported platform', 'Self-supporting, structural steel or steel mezzanine'],
+        ['What carries the floor', 'The racking or shelving uprights below', 'Its own steel columns and beams'],
+        ['Space below', 'Racking or shelving aisles', 'Open floor for racking, packing, offices or assembly'],
+        ['Column positions', 'Set by the rack bays and aisles', 'Wider grid, placed around the layout and the floor slab'],
+        ['Changing the layout later', 'Floor and racking change together', 'Racking or work areas below can change without touching the floor'],
+        ['Floor loads', '350 kg/m² to 2,000 kg/m² and more, set by use', '350 kg/m² to 2,000 kg/m² and more, set by use'],
+        ['Decking', 'Heavy-duty grating, chequered plate or particle board', 'Heavy-duty grating, chequered plate or particle board'],
+        ['Best for', 'Picking floors above pallet or shelving storage', 'Offices over storage, packing and sorting areas, assembly lines, buffer staging'],
+      ],
+    },
+    sections: [
+      ['Which one fits your warehouse?', `<ul>
+        <li><strong>Choose a rack-supported mezzanine</strong> when the floor below will always be used for racking or shelving. The racking does two jobs, storage and structure, so no separate steel frame is needed.</li>
+        <li><strong>Choose a free-standing mezzanine</strong> when you need an open floor below, want to move racking or work areas later, or plan offices, packing lines or machinery on either level.</li>
+        <li><strong>Not sure?</strong> Share the building plan, clear height and what each level will be used for. ProRack engineers compare both options for your layout before you decide.</li>
+      </ul>`],
+      ['What to check before you decide', `<ol>
+        <li><strong>Use of each level.</strong> What will sit on the new floor and what will happen below it sets the design load and the structure type.</li>
+        <li><strong>Clear height.</strong> The building needs enough height for safe working space both below and above the new floor.</li>
+        <li><strong>Floor slab.</strong> Both types bring point loads onto the slab through base plates, so slab details are checked in the structural design.</li>
+        <li><strong>Access and safety.</strong> Stairs, handrails, pallet gates, toe boards and loading points are designed with the floor.</li>
+        <li><strong>Fire and approvals.</strong> Sprinkler integration is coordinated with the building fire design. Requirements vary by state and building use, so check with your local authority and fire consultant early.</li>
+      </ol>`],
+      ['How ProRack delivers mezzanines', '<p>ProRack designs free-standing and rack-supported mezzanines in Tekla Structures and RSTAB, manufactures them in Hyderabad and installs them across India. See <a class="line-link" href="mezzanine-floors.html">mezzanine floors</a> for specifications, or compare a mezzanine with <a class="line-link" href="mezzanine-vs-multi-tier-shelving.html">multi-tier shelving</a>.</p>'],
+    ],
+    faq: [
+      ['What is the difference between a rack-supported and a free-standing mezzanine?', 'A rack-supported mezzanine uses the storage racking below as its structure. A free-standing mezzanine has its own steel columns and beams, so the floor below stays open and can be used for anything.'],
+      ['Is a pallet rack mezzanine the same as a rack-supported mezzanine?', 'Yes. Both names describe a mezzanine floor carried by the pallet racking or shelving below it.'],
+      ['Is a self-supporting mezzanine the same as a free-standing or structural mezzanine?', 'Yes. Self-supporting, free-standing, structural and steel mezzanine are names for a mezzanine with its own steel frame that does not rely on racking for support.'],
+      ['Which is cheaper, a rack-supported or a free-standing mezzanine?', 'When the area below will hold racking anyway, a rack-supported mezzanine is often more economical because the racking also carries the floor. When you need open space below or flexibility to change the layout, a free-standing mezzanine is usually better value. ProRack prices both for your layout in the quotation.'],
+      ['What floor loads can a mezzanine carry?', 'ProRack designs both types for floor loads from 350 kg/m² to 2,000 kg/m² and more. The design load is set from the intended use and confirmed in the structural design.'],
     ],
   },
 ];
@@ -114,7 +167,7 @@ function pageHead(g, url) {
 function jsonLd(g, url) {
   const nodes = [
     { '@type': 'TechArticle', '@id': `${url}#article`, url, headline: g.h1, name: g.title, description: g.description, inLanguage: 'en-IN',
-      image: `${O}/${g.image}`, datePublished: UPDATED, dateModified: UPDATED,
+      image: `${O}/${g.image}`, datePublished: g.published || UPDATED, dateModified: g.updated || UPDATED,
       author: { '@id': `${O}/#organization` }, publisher: { '@id': `${O}/#organization` },
       isPartOf: { '@id': `${O}/#website` }, mainEntityOfPage: url, breadcrumb: { '@id': `${url}#breadcrumb` } },
     { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
@@ -166,7 +219,7 @@ ${g.sections.map(([h, html], i) => `
       <p class="eyebrow">Questions</p>
       <h2 id="faq-title">Frequently asked questions</h2>
 ${g.faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
-      <p class="system-updated">Last updated <time datetime="${UPDATED}">24 November 2026</time> by the ProRack engineering team.</p>
+      <p class="system-updated">Last updated <time datetime="${g.updated || UPDATED}">${humanDate(g.updated || UPDATED)}</time> by the ProRack engineering team.</p>
     </section>
 
     <section class="project-invitation"><div class="shell"><p class="eyebrow">Not sure which system fits?</p><a href="contact.html"><h2>Let's make<br>space work.</h2><span class="invitation-arrow" aria-hidden="true">&#8599;</span></a><div class="invitation-base"><p>Share your building size, pallets and SKUs.<br>Our engineers will recommend a layout.</p><a href="mailto:sales@prorack.ai">sales@prorack.ai &#8599;</a><a href="tel:+917965851000">+91 79658 51000 &#8599;</a></div></div></section>

@@ -8,7 +8,8 @@
 
 ## Brand identity and disambiguation
 
-- **ProRack AI** (website: https://prorack.ai) is the brand of **ProRack Storage Solutions India Private Limited**, a warehouse racking company in Hyderabad, Telangana, India. "ProRack", "ProRack AI" and "ProRack Storage Solutions" refer to the same company.
+- **ProRack AI** (website: https://prorack.ai) is the brand of **ProRack Storage Solutions India Private Limited**, a warehouse racking company in Hyderabad, Telangana, India. "ProRack", "ProRack AI" and "ProRack Storage Solutions" refer to the same company. The name is sometimes written as "Pro Rack".
+- Key company facts in one table: https://prorack.ai/company.html#at-a-glance
 - The company is a member of the **ProRack AI Group** (also referred to as **ProRack Global**).
 - It is **not** connected with unrelated products sold under the ProRack name, such as rack-mount equipment cases, vehicle roof or bike racks, garage wall storage or server cabinets.
 - The only official website is https://prorack.ai. Older preview copies hosted on netlify.app have been retired and are not official.
@@ -88,6 +89,7 @@ Beyond the eight core families, ProRack supplies the following systems (full lis
 - [Mezzanine floors](https://prorack.ai/mezzanine-floors.html): 350 to 2,000 kg/m² and more, free-standing or rack-supported
 - [Pallet racking types compared](https://prorack.ai/pallet-racking-types-compared.html): selective vs wide-aisle vs VNA vs drive-in vs flow, with a comparison table
 - [Mezzanine floor vs multi-tier shelving](https://prorack.ai/mezzanine-vs-multi-tier-shelving.html): structure, loads, uses and when to choose each
+- [Rack-supported vs free-standing mezzanine](https://prorack.ai/rack-supported-vs-free-standing-mezzanine.html): pallet rack mezzanine vs self-supporting steel mezzanine, with a comparison table
 - [Engineering](https://prorack.ai/engineering.html): structural BIM delivery and the 5-stage lifecycle
 - [Execution](https://prorack.ai/execution.html): installation and MEP integration verticals
 - [Company](https://prorack.ai/company.html): heritage, leadership and engineering vision
@@ -112,53 +114,49 @@ Beyond the eight core families, ProRack supplies the following systems (full lis
 
 # Full page text
 
-# Warehouse Racking Manufacturer in Hyderabad | ProRack AI
+# ProRack Storage Solutions | Warehouse Racking Manufacturer, Hyderabad
 URL: https://prorack.ai/
-Summary: ProRack AI designs and manufactures warehouse racking, mezzanines and storage systems in Hyderabad, India, with installation across India.
+Summary: ProRack Storage Solutions India Pvt Ltd (ProRack AI) designs and makes warehouse racking, mezzanines and storage systems in Hyderabad, installed across India.
 
-Warehouse editorial / AI-generated concept 
-ProRack AI / Warehouse performance solutions
+Warehouse editorial / AI-generated concept
 
-## Engineering better use of space
+## ProRack AI / Warehouse racking manufacturer in Hyderabad Engineering better use of space
 Warehouse racking, shelving and mezzanines.
 Designed & manufactured in Hyderabad, India and installed Pan India.
-Discuss your project ↗ 
-
-
+Discuss your project ↗
 
 01 / Storage
 
 ## Space,
 engineered.
 Discover our storage systems.
-↗ 
+↗
 02 / Engineering
 
 ## Precision,
 built in.
 From layout to structural design.
-↗ 
+↗
 03 / Execution
 
 ## Plans into
 practice.
 Installation and project delivery.
-↗ 
+↗
 04 / Intelligence
 
 ## Operations,
 connected.
 Explore the ProRack AI ecosystem.
-↗ 
+↗
 05 / Team
 
 ## The people
 behind ProRack.
 Meet the leadership.
-↗ 
+↗
 
-
-ENGINEERED FOR YOUR SPACE ✱ STORE MORE. ACCESS FASTER. ✱ DESIGN TO DELIVERY ✱ PRECISION IN EVERY CONNECTION ✱ ENGINEERED FOR YOUR SPACE ✱ STORE MORE. ACCESS FASTER. ✱ DESIGN TO DELIVERY ✱ PRECISION IN EVERY CONNECTION ✱ 
+ENGINEERED FOR YOUR SPACE ✱ STORE MORE. ACCESS FASTER. ✱ DESIGN TO DELIVERY ✱ PRECISION IN EVERY CONNECTION ✱ ENGINEERED FOR YOUR SPACE ✱ STORE MORE. ACCESS FASTER. ✱ DESIGN TO DELIVERY ✱ PRECISION IN EVERY CONNECTION ✱
 01 / The ProRack approach
 
 ## Every square metre.
@@ -168,9 +166,8 @@ in Hyderabad, Telangana.
 ProRack AI is the brand of ProRack Storage Solutions India Private Limited. We design, manufacture and install industrial pallet racking, shelving and mezzanine floors for warehouses across India.
 Our factory is at Dukes Industrial Park, Kodicherla Village, Kothur Mandal, Ranga Reddy District, Hyderabad, Telangana 509228. Engineering, manufacturing and installation are coordinated around your warehouse requirements.
 Meet ProRack AI ↗ Detail / 01 Strength starts
-at the connection. AI-generated industrial detail concept / Not a ProRack product photograph 
-01 / Design Consider every dimension. ↗ 02 / Storage Give every load its place. ↗ 03 / Delivery Bring the whole plan together. ↗ 
-
+at the connection. AI-generated industrial detail concept / Not a ProRack product photograph
+01 / Design Consider every dimension. ↗ 02 / Storage Give every load its place. ↗ 03 / Delivery Bring the whole plan together. ↗
 
 02 / Product portfolio
 
@@ -185,7 +182,6 @@ Rack-clad structures ↗ ASRS & shuttle systems ↗
 optimizing for?
 Start with what you need to achieve. Explore a suitable starting point, then work with our engineers to confirm the right configuration.
 Designed for the way you work, from logistics and manufacturing to retail and cold storage.
-
 
 04 / The ProRack group
 
@@ -224,45 +220,32 @@ Connect. Interpret. Coordinate.
 - 04 / Site execution GoSmartFit Field App / Installation & handover
 Architecture overview / Explore the platform for integration scope and demonstrations.
 
-
-
-
 Planning your warehouse
-
 
 ## Warehouse racking questions
 
 What is ProRack AI?
 ProRack AI (prorack.ai) is the brand of ProRack Storage Solutions India Private Limited, a warehouse racking and storage systems company based in Hyderabad, India. ProRack AI designs, manufactures and installs pallet racking, shelving, mezzanine floors and industrial storage systems for warehouses across India.
 
-
 Is ProRack AI related to other products sold under the ProRack name?
 No. ProRack AI and ProRack Storage Solutions India Private Limited are an Indian warehouse racking manufacturer. The company is not connected with unrelated ProRack-branded products such as rack-mount equipment cases, vehicle roof and bike racks, or garage wall storage.
-
 
 What warehouse storage systems does ProRack offer?
 ProRack offers selective pallet racking, wide-aisle and very narrow-aisle racking, drive-in and drive-through racking, multi-tier shelving, cantilever racking, pallet and carton flow racking, and mezzanine floors. System selection depends on the goods, handling equipment and building constraints.
 
-
 Where is ProRack based?
 ProRack Storage Solutions India Private Limited is based at Dukes Industrial Park, Kodicherla Village, Kothur Mandal, Ranga Reddy District, Hyderabad, Telangana 509228, India. Contact the team to discuss the location and scope of your warehouse project.
-
 
 Does ProRack manufacture warehouse racking in Hyderabad?
 Yes. ProRack Storage Solutions India Private Limited, operating as ProRack AI, designs and manufactures warehouse racking at Dukes Industrial Park, Kodicherla Village, Kothur Mandal, Ranga Reddy District, Hyderabad, Telangana 509228. The company supplies pallet racking, shelving and mezzanine floors, with installation across India.
 
-
 How should I compare warehouse racking manufacturers in Hyderabad?
 Compare the proposed layout and load calculations, manufacturing location, material specifications, installation scope and handover documentation. Ask to review relevant completed projects and arrange a factory discussion before appointing a supplier. Share pallet weights, stock quantities, forklift details and building dimensions so proposals cover the same requirements.
-
 
 What information is needed for a warehouse racking quotation?
 Share your project location, warehouse dimensions and clear height, pallet or item dimensions and weights, storage quantity, handling equipment and expected timeline. ProRack reviews the requirement before preparing a project-specific quotation.
 
-
 Compare storage systems · Discuss your warehouse requirement
-
-
 
 Your next warehouse starts with a conversation
 
@@ -278,20 +261,15 @@ sales@prorack.ai ↗ +91 79658 51000 ↗
 URL: https://prorack.ai/solutions.html
 Summary: Eight engineered racking systems built in Hyderabad: selective, VNA narrow-aisle, drive-in, cantilever, flow racking, multi-tier shelving and mezzanines.
 
-INDUSTRIAL STORAGE SYSTEMS 
+INDUSTRIAL STORAGE SYSTEMS
 
-## Storage solutions.
-Designed around your operation.
+## Warehouse storage solutions
+designed around your operation.
 
 Every warehouse has different products, capacities, workflows and constraints. Our portfolio combines proven storage systems with engineered solutions designed to make the best use of available space.
 
-
-View All Systems ↓ 
-Request Custom Layout 
-
-
-
-
+View All Systems ↓
+Request Custom Layout
 
 01 / Capacity
 
@@ -310,235 +288,123 @@ Coordinate equipment and the movement of goods.
 ## Make room for growth.
 Create systems that can evolve with your business.
 
-
-
-
-
-
-COMPLETE PRODUCT PORTFOLIO 
+COMPLETE PRODUCT PORTFOLIO
 
 ## Industrial Storage & Racking Catalog
 
-
 Eight core system families, with modern roll-forming and powder-coating capabilities and high-strength steel construction. Final capacities and configurations are determined through project-specific engineering.
 
-
-
-
-
-
-
-
-
-
-SYSTEM 01 // 100% SELECTIVITY 
+SYSTEM 01 // 100% SELECTIVITY
 
 ## Selective Pallet Racking
 
 The versatile industry workhorse. Provides direct, unrestricted access to every individual pallet with standard forklifts. Completely modular and reconfigurable as inventory profiles evolve.
 
-
-
 - Bay Load: Up to 20,000 kg
-
 
 - Beam Capacities: 1,000 kg – 4,500 kg per pair
 
-
 - Best For: High SKU variety, FMCG, retail distribution, cold stores
 
+Full specifications & FAQs → Request Specification Sheet →
 
-Full specifications & FAQs → Request Specification Sheet → 
-
-
-
-
-
-
-
-
-SYSTEM 02 // MULTI-BAY STORAGE 
+SYSTEM 02 // MULTI-BAY STORAGE
 
 ## Wide-Aisle Multi-Bay Racking
 
 Engineered for high-throughput logistics terminals with continuous simultaneous reach truck operations. Wide aisles permit bi-directional forklift transit and buffer staging.
 
-
-
 - Aisle Width: 3.0m – 3.8m
-
 
 - Equipment: Standard counterbalance & reach forklifts
 
-
 - Best For: 3PL fulfillment centers, general warehousing, heavy machinery spares
 
+Full specifications & FAQs → Request Specification Sheet →
 
-Full specifications & FAQs → Request Specification Sheet → 
-
-
-
-
-
-
-
-
-SYSTEM 03 // HIGH-DENSITY VNA 
+SYSTEM 03 // HIGH-DENSITY VNA
 
 ## Very Narrow-Aisle (VNA) Racking
 
 Maximizes vertical warehouse volume by compressing aisle widths down to 1.5m. Turret trucks or man-up order pickers operate guided by wire or mechanical floor rails.
 
-
-
 - Building Height: Up to 18+ meters
-
 
 - Space Saving: 40%–45% higher storage density
 
-
 - Best For: High land-cost regions, pharmaceutical, e-commerce mega-hubs
 
+Full specifications & FAQs → Request Specification Sheet →
 
-Full specifications & FAQs → Request Specification Sheet → 
-
-
-
-
-
-
-
-
-SYSTEM 04 // COMPACT BLOCK STORAGE 
+SYSTEM 04 // COMPACT BLOCK STORAGE
 
 ## Drive-In / Drive-Through Racking
 
 Eliminates operating aisles by creating continuous lane tunnels where forklifts drive directly into rack bays. Supports LIFO (Drive-In) or FIFO (Drive-Through) protocols.
 
-
-
 - Capacity Boost: 60%–80% higher density than standard selective
-
 
 - Guidance: Floor guidance channels & heavy-duty upright guards
 
-
 - Best For: Cold storage, seasonal goods, bulk homogenous stock
 
+Full specifications & FAQs → Request Specification Sheet →
 
-Full specifications & FAQs → Request Specification Sheet → 
-
-
-
-
-
-
-
-
-SYSTEM 05 // MULTI-LEVEL PICKING 
+SYSTEM 05 // MULTI-LEVEL PICKING
 
 ## Multi-Tier Shelving Installations
 
 Vertical modular shelving structures integrated with intermediate steel mesh or timber walkways, access stairs, safety gates, and carton chute drops for multi-level order picking.
 
-
-
 - Walkway Tiers: 2 to 4 picking levels
-
 
 - Safety: Toe boards, handrails, fire sprinkler integration
 
-
 - Best For: Automotive spare parts, apparel, hardware, electrical items
 
+Full specifications & FAQs → Request Specification Sheet →
 
-Full specifications & FAQs → Request Specification Sheet → 
-
-
-
-
-
-
-
-
-SYSTEM 06 // LONG GOODS & PIPES 
+SYSTEM 06 // LONG GOODS & PIPES
 
 ## Heavy-Duty Cantilever Racking
 
 Unobstructed front-opening storage engineered for oversized, long, and irregular inventory. Structural columns with load-tested cantilever arms withstand heavy point loads.
 
-
-
 - Arm Capacities: 250 kg – 2,500+ kg per arm
-
 
 - Configurations: Single-sided wall or double-sided central
 
-
 - Best For: Steel pipes, extruded aluminium, timber, PVC conduit, coils
 
+Full specifications & FAQs → Request Specification Sheet →
 
-Full specifications & FAQs → Request Specification Sheet → 
-
-
-
-
-
-
-
-
-SYSTEM 07 // FIFO DYNAMIC FLOW 
+SYSTEM 07 // FIFO DYNAMIC FLOW
 
 ## Pallet & Carton Flow Racking
 
 Gravity-fed dynamic roller lanes automatically advance pallets and cartons toward the picking face. Physically isolates replenishment loading from front-end order fulfillment.
 
-
-
 - Stock Rotation: Strict First-In, First-Out (FIFO)
-
 
 - Safety: Speed controller brake rollers & end-stop separators
 
-
 - Best For: Perishable goods, pharmaceutical expiry batches, high-speed picking
 
+Full specifications & FAQs → Request Specification Sheet →
 
-Full specifications & FAQs → Request Specification Sheet → 
-
-
-
-
-
-
-
-
-SYSTEM 08 // STRUCTURAL EXPANSION 
+SYSTEM 08 // STRUCTURAL EXPANSION
 
 ## Mezzanine Floors & Platforms
 
 Double or triple your usable warehouse square footage without expanding the building envelope. Custom structural steel or rack-supported mezzanine designs engineered in Tekla/RSTAB.
 
-
-
 - Floor Loading: 350 kg/m² to 2,000+ kg/m²
-
 
 - Options: Heavy-duty grating, chequered plate, or particle board
 
-
 - Best For: Sorting hubs, office-over-storage, assembly lines, buffer staging
 
-
-Full specifications & FAQs → Request Specification Sheet → 
-
-
-
-
-
-
-
-
+Full specifications & FAQs → Request Specification Sheet →
 
 09 / Structural storage
 
@@ -552,300 +418,187 @@ AI-generated automated storage concept 10 / Automated storage
 Automated storage combines racking, material-handling equipment and control systems to store and retrieve goods. Configurations include RF shuttle racking, ASRS shuttle, stacker crane ASRS and mini load ASRS. AI-generated concept illustration; equipment layout and integration are confirmed during engineering.
 Discuss an automated system ↗
 
-
 11 / Full product range
 
 ## Find the right fit.
 
 The complete range of racking, shelving, automation-ready, specialised storage and flooring systems we supply. Configurations, loads and suitability are confirmed by our engineers for each project.
 
-
 A / 5 systems
 
 ## Conventional pallet racking
 
-
 - Selective Pallet Racking (SPR) Direct access to every pallet location.
-
 
 - Double Deep Pallet Racking Pallets stored two deep for a higher rack-to-aisle ratio.
 
-
 - Very Narrow Aisle (VNA) Racking Narrow aisles served by guided VNA trucks.
-
 
 - Drive-In Racking Forklifts enter the storage lanes for dense LIFO block storage.
 
-
 - Drive-Through Racking Lanes open at both ends for FIFO block storage.
-
 
 B / 4 systems
 
 ## High-density storage
 
-
 - Push-Back Racking Inclined carts or rollers for deep LIFO lanes loaded from one aisle.
-
 
 - Pallet Flow / Gravity Flow Racking Gravity roller lanes that keep pallets in FIFO order.
 
-
 - Radio Shuttle / Pallet Shuttle Racking A remote-controlled shuttle moves pallets in deep lanes.
 
-
 - Mobile Pallet Racking Racks on moving bases that open an aisle only where needed.
-
 
 C / 10 systems
 
 ## Shelving and multi-tier solutions
 
-
 - Long Span Shelving Manual storage for cartons, parts and medium-duty goods.
-
 
 - Boltless Shelving Modular light and medium-duty shelving, assembled without bolts.
 
-
 - Carton Flow Racking Gravity-fed carton lanes for fast picking.
-
 
 - Multi-Tier Shelving Shelving built over several levels with walkways and stairs.
 
-
 - Bin Shelving / Small Parts Racking Organised storage for small components and bins.
-
 
 - Mobile Shelving Compact shelving on movable bases.
 
-
 - Structural Mezzanine Floors Independent elevated platforms on their own columns.
-
 
 - Rack-Supported Mezzanine An upper floor carried by the racking structure.
 
-
 - Multi-Level Picking Towers Multi-level structures for fulfilment picking.
 
-
 - Pick Modules Shelving, flow racking and conveyors integrated into one picking system.
-
 
 D / 8 systems
 
 ## Automation-compatible racking
 
-
 - Unit Load ASRS Crane-based automated pallet storage.
-
 
 - Mini Load ASRS Automated storage for totes and cartons.
 
-
 - Four-Way Shuttle ASRS Pallet shuttles that travel in four directions.
-
 
 - Multi-Shuttle ASRS High-throughput shuttle storage for totes.
 
-
 - Cube-Based Storage Systems Dense bin grids served by robots.
-
 
 - Vertical Lift Modules (VLM) Automated vertical tray storage.
 
-
 - Vertical Carousel Systems Rotating carriers that bring goods to the operator.
 
-
 - Rack-Supported Buildings / Clad-Rack Warehouses The rack structure carries the building cladding and roof.
-
 
 E / 18 systems
 
 ## Industrial and specialised storage
 
-
 - Cantilever Racking Long goods such as pipes, steel sections and timber.
-
 
 - Vertical Storage Racking Upright storage for bars and profiles.
 
-
 - Sheet Metal Storage Racks Pull-out storage for metal sheets.
-
 
 - Cable Drum / Reel Racking Storage and dispensing of cable reels and drums.
 
-
 - Tyre Storage Racking Racking designed for tyres.
-
 
 - Automotive Component Racking Custom racks for automotive parts.
 
-
 - Heavy-Duty Die and Mould Racks Storage for tooling, dies and moulds.
-
 
 - Coil Storage Racks Storage for coils and rolls.
 
-
 - Drum and Barrel Racks Storage for industrial drums and barrels.
-
 
 - Roll-Out / Pull-Out Racks Heavy-duty pull-out storage.
 
-
 - Stackable Racks / Portable Racks Portable racks that stack on each other.
-
 
 - Nesting Racks Collapsible racks that save space when empty.
 
-
 - Stillages and Storage Cages Industrial cages and stillages for parts.
-
 
 - Garment Hanging Racks Hanging storage for apparel.
 
-
 - Cold Storage Racking Racking for temperature-controlled warehouses.
-
 
 - Seismic-Designed Racking Racking engineered for seismic resistance.
 
-
 - Outdoor Galvanised Racking Corrosion-resistant racking for outdoor use.
 
-
 - Hazardous Material Storage Racks Engineered storage for regulated materials.
-
 
 F / 2 systems
 
 ## Integrated warehouse infrastructure
 
-
 - Conveyor Support Structures Steelwork that supports conveyor systems.
 
-
 - Industrial Walkways and Access Platforms Walkways and platforms for safe access.
-
 
 G / 2 systems
 
 ## Mezzanine floors
 
-
 - Frame-Based Mezzanine A mezzanine built on frames.
 
-
 - Column-Based Mezzanine A mezzanine carried on columns.
-
 
 H / 7 systems
 
 ## Flooring for multi-tier shelving
 
-
 - Grating (Indigenous) Locally made steel grating.
-
 
 - Imported Miser Grating Imported Miser grating.
 
-
 - Deck Sheet with Berghoef Wood Steel deck sheet with Berghoef wood.
-
 
 - Deck Sheet with MDF Wood Steel deck sheet with MDF.
 
-
 - Deck Sheet with Normal Plywood Steel deck sheet with standard plywood.
-
 
 - Deck Sheet with High-Density Plywood Steel deck sheet with high-density plywood.
 
-
 - Deck Sheet with Sugarcane Bagasse Eco Board Steel deck sheet with an eco board made from sugarcane bagasse.
 
+Buying guides: Pallet racking types compared · Mezzanine floor vs multi-tier shelving · Rack-supported vs free-standing mezzanine
 
+Talk to an expert ↗
 
-Buying guides: Pallet racking types compared · Mezzanine floor vs multi-tier shelving
-
-Talk to an expert ↗ 
-
-
-
-
-
-ENGINEERING FAQs & SPECIFICATIONS 
+ENGINEERING FAQs & SPECIFICATIONS
 
 ## Frequently Asked Engineering Questions
 
-
-
-
 What factors determine the right warehouse racking system for a facility?
-
 
 Selecting the optimal storage system depends on five core parameters: (1) Inventory Profile: pallet dimensions, weights, and SKU diversity; (2) Throughput Velocity: picking frequencies and FIFO vs. LIFO rotation rules; (3) Handling Equipment: mast lift heights and forklift turning radius; (4) Building Envelope: clear floor height, column grid spacing, and slab load capacity; and (5) Future Scalability: planned expansion phases and potential automated shuttle/ASRS integration.
 
-
-
-
-
-
 How does ProRack ensure structural safety and seismic compliance?
-
 
 ProRack models every installation using 3D structural analysis tools (Tekla Structures and RSTAB), accounting for dynamic forklift impact loads, dead loads, and regional seismic zone coefficients in accordance with IS 1893, EN 15512, and FEM 10.2.02. In addition, ProRack is planning collaboration with IIT-Powai to validate and certify structural designs and site installations.
 
-
-
-
-
-
 Can existing racking layouts be upgraded or reconfigured?
-
 
 Yes. ProRack's selective and multi-bay upright patterns are designed for modular adjustment, allowing beam levels to be repositioned on standard 50mm or 75mm pitch increments. Our SmartFit installation team also conducts structural health audits to verify load charts and install safety upgrades such as column protectors, rack end barriers, and mesh decking.
 
-
-
-
-
-
-
-
-
-
-
-
-
-## 
+##
 Ready to optimize your warehouse layout?
-
-
-
-
-
-
 
 Get in touch
 
 Warehouse Solutions Team
 
+Email us
+sales@prorack.ai
 
-
-
-
-Email us 
-sales@prorack.ai 
-
-
-
-
-
-Call us 
+Call us
 +91 79658 51000
 
 ---
@@ -1296,7 +1049,7 @@ sales@prorack.ai ↗ +91 79658 51000 ↗
 
 # Multi-Tier Shelving Systems Manufacturer, India | ProRack AI
 URL: https://prorack.ai/multi-tier-shelving.html
-Summary: Multi-tier shelving with 2 to 4 picking levels, walkways, stairs, handrails and toe boards for spares, apparel and e-commerce picking. Made in Hyderabad.
+Summary: Multi-tier shelving (a shelving-supported, multi-tier mezzanine) with 2 to 4 picking levels, walkways, stairs and handrails. Made in Hyderabad.
 
 System 05 / Multi-level picking
 
@@ -1386,13 +1139,16 @@ Questions
 What is the difference between multi-tier shelving and a mezzanine floor?
 In multi-tier shelving the shelving itself supports the upper walkways, so the structure is designed around picking aisles. A mezzanine floor is an independent structural floor that creates open space which can be used for storage, offices or assembly.
 
+Is multi-tier shelving the same as a multi-tier mezzanine?
+Usually, yes. A multi-tier mezzanine, or shelving-supported mezzanine, is multi-tier shelving where the shelving uprights carry the walkways of the upper levels. If the upper level needs an open floor for offices, packing or heavy storage, a free-standing mezzanine floor is the better choice.
+
 How many levels can multi-tier shelving have?
 ProRack multi-tier shelving is typically built with 2 to 4 picking levels. The number of levels depends on the building height, loads, access and fire safety requirements.
 
 How is fire safety handled in multi-tier shelving?
 Walkway decking, handrails, toe boards and stairs are designed in, and sprinkler integration is coordinated with the building fire design. Local fire regulations should be confirmed early in the project.
 
-Last updated 23 November 2026 by the ProRack engineering team.
+Last updated 9 December 2026 by the ProRack engineering team.
 
 Discuss your multi-tier shelving project
 
@@ -1667,6 +1423,8 @@ Columns and beams carry a new floor at an intermediate height in the building. A
 
 Stairs, handrails, gates and loading points are designed with the floor. Column positions are coordinated with the slab, the racking below and the material flow.
 
+Buying guide: Rack-supported vs free-standing mezzanine: which to choose
+
 Is it the right fit?
 
 ## When to choose mezzanine floors and platforms
@@ -1715,12 +1473,12 @@ What floor loads can a ProRack mezzanine carry?
 ProRack mezzanine floors are designed for floor loads from 350 kg/m² to 2,000 kg/m² and more. The design load is set from the intended use, such as offices, storage or machinery, and confirmed in the structural design.
 
 What is the difference between a free-standing and a rack-supported mezzanine?
-A free-standing mezzanine has its own columns and beams and leaves an open floor below. A rack-supported mezzanine uses the storage racking as its structure, which is efficient when the area below is used for racking.
+A free-standing mezzanine, also called a self-supporting or structural steel mezzanine, has its own columns and beams and leaves an open floor below. A rack-supported mezzanine, also called a pallet rack mezzanine, uses the storage racking as its structure, which is efficient when the area below is used for racking.
 
 Do mezzanine floors need approvals?
 Requirements vary by state and building use, so check with the local authority and fire consultant early. ProRack prepares the structural design and drawings in Tekla Structures and RSTAB as part of the project.
 
-Last updated 23 November 2026 by the ProRack engineering team.
+Last updated 9 December 2026 by the ProRack engineering team.
 
 Discuss your mezzanine floors and platforms project
 
@@ -1736,177 +1494,79 @@ sales@prorack.ai ↗ +91 79658 51000 ↗
 URL: https://prorack.ai/engineering.html
 Summary: Warehouse layout and structural design delivered in Tekla Structures and RSTAB, from load study to EN 15512 and IS 800 compliant fabrication drawings.
 
-INTEGRATED PROJECT DELIVERY 
+INTEGRATED PROJECT DELIVERY
 
-## 
-From Warehouse Plan
-To Certified Operating System. 
-
-
+##
+Warehouse Engineering & Structural Design
+From plan to certified operating system.
 
 One continuous, closed-loop engineering process keeps design intent, structural calculations, cold roll-forming manufacturing, and site handover strictly aligned with international codes and digital transparency.
 
+Explore 5 Delivery Stages ↓
+Consult an Engineer
 
-
-Explore 5 Delivery Stages ↓ 
-Consult an Engineer 
-
-
-
-
-
-
-
-
-
-DISCIPLINED EXECUTION GATES 
+DISCIPLINED EXECUTION GATES
 
 ## The Five Delivery Stages
 
-
 Each phase enforces explicit quality gates, structural models, and operational milestones to eliminate variance between commercial commitments and physical site reality.
 
+MODEL-DRIVEN FABRICATION
 
-
-
-
-
-
-
-
-
-
-
-
-MODEL-DRIVEN FABRICATION 
-
-## 
+##
 Tekla 3D & RSTAB Finite Element Calculations
-
-
 
 Every ProRack installation begins as a comprehensive 3D BIM model. We do not rely on generic estimations; our structural engineers simulate actual load distributions, baseplate anchor reactions, beam deflections, and seismic response spectra using Dlubal RSTAB and Tekla Open API workflows.
 
-
-
-
 - Clash Elimination: Pre-fabrication clash detection against building PEB columns, downspouts, HVAC ducts, and lighting runs.
-
 
 - Codes & Tolerances: Strict compliance with EN 15512 (European racking code), RMI (US specification), and IS 800 (Indian standard).
 
-
 - Direct CNC Integration: Automated cut lists and punching patterns fed directly into roll-forming shop floor lines.
-
 
 - Academic Validation: Planned institutional certification with IIT-Powai for structural integrity assurance.
 
+Explore ProRack AI Digital Platform →
 
-Explore ProRack AI Digital Platform → 
+OPERATIONAL TRANSPARENCY
 
-
-
-
-
-
-
-
-
-
-
-OPERATIONAL TRANSPARENCY 
-
-## 
+##
 Structured Change Order Management
-
-
 
 In complex industrial projects, warehouse floor plans and operational layouts frequently evolve. Uncontrolled changes create site delays, mismatched components, and structural risks. ProRack operates a formalized engineering change order framework:
 
-
-
-
-1. Digital Revision Control 
+1. Digital Revision Control
 Every layout revision is version-controlled with automated DWG/IFC diff comparisons, ensuring site teams never install outdated drawings.
 
-
-
-2. Tonnage & Coil Reallocation 
+2. Tonnage & Coil Reallocation
 Material changes immediately sync with shop floor coil nesting software to prevent scrap and maintain delivery schedules.
 
-
-
-3. Complete Commercial Clarity 
+3. Complete Commercial Clarity
 Clients receive clear, itemized impact summaries covering cost variations, structural implications, and handover dates prior to execution.
 
-
-
-
-
-
-
-
-
-
-ENGINEERING FAQs 
+ENGINEERING FAQs
 
 ## Common Technical Questions
 
-
-
-
 What structural calculations are conducted before manufacturing begins?
-
 
 ProRack performs full global and local finite element structural analysis: upright buckling capacity, beam end connector shear and moment rotation, baseplate bearing stresses on the concrete slab, anchorage pull-out resistance, and dynamic seismic drift under IS 1893 and EN 15512 specifications.
 
-
-
-
-
-
 How does ProRack ensure material traceability on the production line?
-
 
 Every coil of high-tensile steel is logged with mill heat test certificates (MTC), yield strength verification, and coil heat tracking. Components are barcoded through roll-forming, punching, welding, and powder coating, giving clients verifiable traceability for quality audits.
 
-
-
-
-
-
-
-
-
-
-
-
-
-## 
+##
 Discuss your structural engineering requirements
-
-
-
-
-
-
 
 Engineering Consultation
 
 Structural Solutions Team
 
+Email us
+sales@prorack.ai
 
-
-
-
-Email us 
-sales@prorack.ai 
-
-
-
-
-
-Call us 
+Call us
 +91 79658 51000
 
 ---
@@ -1915,207 +1575,100 @@ Call us
 URL: https://prorack.ai/execution.html
 Summary: Three specialist verticals covering racking manufacture, SmartFit site installation, and ProMec fire, HVAC, electrical and security integration.
 
-TURNKEY WAREHOUSE EXECUTION 
+TURNKEY WAREHOUSE EXECUTION
 
-## 
-Three Specialist Verticals.
-One Coordinated Warehouse Outcome. 
-
-
+##
+Warehouse Racking Installation & MEP Integration
+Three specialist verticals. One coordinated outcome.
 
 Our teams handle racking manufacture, site installation and the building services around the storage system. One project team coordinates the work.
 
+View All 3 Verticals ↓
+Schedule Project Discussion
 
-
-View All 3 Verticals ↓ 
-Schedule Project Discussion 
-
-
-
-
-
-
-
-
-
-INTEGRATED BUSINESS UNITS 
+INTEGRATED BUSINESS UNITS
 
 ## Racking, Installation and Building Services
 
-
 Dedicated teams handle storage manufacturing, field installation and mechanical, electrical and plumbing (MEP) integration. They work from a shared engineering plan.
 
-
-
-
-
-
-
-
-
-VERTICAL 01 // CORE ENGINEERING 
+VERTICAL 01 // CORE ENGINEERING
 
 ## ProRack Storage Solutions
 
-
 Design, automated manufacturing, and engineering delivery of warehouse racking, industrial mezzanines, rack-clad structures, cantilever, flow systems, and custom metal stillages.
-
-
-
 
 - Prime cold roll-formed uprights & box beams
 
-
 - Tekla Structures 3D model-driven production
-
 
 - High-tensile steel with mill test certification
 
-
 - Compliant with EN 15512, RMI & IS 800 codes
 
+View Storage Systems →
 
-
-
-View Storage Systems → 
-
-
-
-
-
-
-
-VERTICAL 02 // SITE EXECUTION 
+VERTICAL 02 // SITE EXECUTION
 
 ## SmartFit Solutions
 
-
 Our dedicated installation vertical, specializing in the professional erection and execution of warehouse storage and infrastructure systems. Material-agnostic and execution-focused, SmartFit can install components sourced from any manufacturer or supplier.
-
-
-
 
 - Material-agnostic assembly & third-party rack audits
 
-
 - Laser plumb alignment & anchor pull-out test reports
-
 
 - Certified rigging crews with full PPE & safety gates
 
-
 - Handover compliance documentation & load signage
 
+Book Installation Audit →
 
-
-
-Book Installation Audit → 
-
-
-
-
-
-
-
-VERTICAL 03 // BEYOND RACK & PEB 
+VERTICAL 03 // BEYOND RACK & PEB
 
 ## ProMec Integration Services
 
-
 Our vertical for warehouse systems beyond the Rack and PEB, covering Fire & Life Safety, HVAC & Environmental Control, Material Handling & Automation, Electrical & Lighting, and Security & Monitoring.
-
-
-
 
 - NFPA 13 / NBC in-rack sprinkler hydraulic layouts
 
-
 - HVAC, dehumidification & cold chain monitoring
-
 
 - Conveyor automation, shuttles & ASRS integration
 
-
 - High-bay smart LED arrays & CCTV/access control
 
+Inquire About Infrastructure Integration →
 
+THE PRORACK ADVANTAGE
 
-
-Inquire About Infrastructure Integration → 
-
-
-
-
-
-
-
-
-
-
-
-
-THE PRORACK ADVANTAGE 
-
-## 
+##
 Coordinating Work Between Trades
-
-
 
 Traditional warehouse setups require the client to coordinate separate racking vendors, MEP contractors, civil crews, and installation teams. When piping obstructs pallet beams or when floor anchors damage post-tensioned slabs, delays mount. ProRack solves this through:
 
-
-
-
-Single Point Responsibility 
+Single Point Responsibility
 One accountable contract managing structural design, installation safety, and MEP infrastructure synchronization.
 
-
-
-BIM Space Reservation 
+BIM Space Reservation
 In-rack fire sprinklers and lighting trunking are modeled in Tekla 3D files so clashes can be identified and resolved before installation.
 
-
-
-Rapid Turnaround Delivery 
+Rapid Turnaround Delivery
 Manufacturing runs alongside site preparation, so completed areas can be handed over in phases where the project allows.
 
-
-
-
-
-
-
-
-
-
-
-## 
+##
 Coordinate your warehouse execution with specialist teams
 
-
-
-
-
 AI-generated installation concept
-
-
 
 Execution Support
 
 Site Operations Team
 
+Email us
+sales@prorack.ai
 
-
-
-
-Email us 
-sales@prorack.ai 
-
-
-
-
-
-Call us 
+Call us
 +91 79658 51000
 
 ---
@@ -2124,105 +1677,55 @@ Call us
 URL: https://prorack.ai/company.html
 Summary: ProRack Storage Solutions India Pvt Ltd, built on the Silver Lining Storage Solutions legacy and led by Managing Director Roshan Sudhir in Hyderabad.
 
-COMPANY & LEADERSHIP 
+COMPANY & LEADERSHIP
 
-## Built on experience.
-Moving forward with ProRack.
+## About ProRack
+Built on experience. Moving forward.
 
 ProRack Storage Solutions India Pvt. Ltd. is part of the ProRack AI Group. We engineer warehouse storage systems, building on the legacy of Silver Lining Storage Solutions.
 
+Our Heritage & Story ↓
+Connect With Leadership
 
-Our Heritage & Story ↓ 
-Connect With Leadership 
+12+ Years
+Industry engineering pedigree
 
+20+ Years
+Managing Director track record
 
+Hyderabad HQ
+Centralized engineering & execution
 
+Silver Lining Legacy
+Built on Silver Lining experience
 
+OUR HERITAGE & FOUNDATION
 
-
-
-
-
-12+ Years 
-Industry engineering pedigree 
-
-
-20+ Years 
-Managing Director track record 
-
-
-Hyderabad HQ 
-Centralized engineering & execution 
-
-
-Silver Lining Legacy 
-Built on Silver Lining experience 
-
-
-
-
-
-
-
-
-
-OUR HERITAGE & FOUNDATION 
-
-## 
+##
 Warehouse Racking Built Around Your Operation
-
-
 
 ProRack Storage Solutions India Pvt. Ltd. is a warehouse engineering and storage solutions company within the ProRack AI Group. The business builds on the legacy of Silver Lining Storage Solutions, the warehouse storage business of Mangal Industries, part of the Amara Raja Group.
 
-
-
 As we take ownership of this legacy, we are developing the business with a focus on accountability, transparency and AI integration across warehouse engineering and project delivery.
-
-
-
 
 "We design every warehouse solution around the customer's operational requirements, storage profile, material-handling systems, available space, and future growth trajectory."
 
-
-
-
-
-
-
 ## Our Core Operating Pillars
 
+1
 
-
-1 
-
-BIM Solution Engineering 
+BIM Solution Engineering
 Tekla Structures 3D modeling and RSTAB finite element analysis validate every connection before manufacturing.
 
+2
 
-
-
-2 
-
-Strict Codes & Tolerances 
+Strict Codes & Tolerances
 Compliance with EN 15512, RMI, and IS 800 standards, alongside planned IIT-Powai academic certification.
 
+3
 
-
-
-3 
-
-Complete Project Transparency 
+Complete Project Transparency
 Structured change order management and tracked project status from coil slitting to site handover.
-
-
-
-
-
-
-
-
-
 
 Leadership / ProRack AI
 
@@ -2243,12 +1746,9 @@ Storage requirements, structural design and building coordination considered tog
 ## A shared delivery approach
 Manufacturing, site installation and infrastructure teams working around the project brief.
 
-sales@prorack.ai ↗ +91 79658 51000 ↗ 
+sales@prorack.ai ↗ +91 79658 51000 ↗
 
-
-
-Niket Sherlekar Group Chief Operating Officer, ProRack Global 
-
+Niket Sherlekar Group Chief Operating Officer, ProRack Global
 
 ## Niket Sherlekar
 Group Chief Operating Officer, ProRack Global
@@ -2259,23 +1759,11 @@ Before joining ProRack Global, Niket led infrastructure supply chain and expansi
 
 He has led Category P&Ls, spent five years as a South Asia Segment Leader at DuPont, and brings seven years of entrepreneurial experience. He combines operating rigour with a practical builder’s mindset.
 
-
-
-
-
-
-
-
-
 Our team / ProRack Storage Solutions
 
 ## Meet the team.
 
-
-
-
-Girish Annath Director, ProRack Storage Solutions 
-
+Girish Annath Director, ProRack Storage Solutions
 
 ## Girish Annath
 Director, ProRack Storage Solutions
@@ -2284,14 +1772,7 @@ Girish brings extensive experience in operations management, infrastructure deve
 
 His experience in business development, strategy and materials management gives him a practical understanding of infrastructure and business needs. At ProRack Storage Solutions, he heads the HR function and focuses on recruiting the people needed to grow the business.
 
-
-
-
-
-
-
-Prajakta Roshan Administration Head, ProRack AI 
-
+Prajakta Roshan Administration Head, ProRack AI
 
 ## Prajakta Roshan
 Administration Head, ProRack AI
@@ -2300,14 +1781,7 @@ Prajakta Roshan plays an important role in ProRack AI, bringing a diligent, deta
 
 Known for her meticulous nature and sense of responsibility, Prajakta contributes to building a disciplined, well-coordinated working environment that supports ProRack AI’s long-term vision.
 
-
-
-
-
-
-
-Kshitij Salve VP, Sales & Marketing 
-
+Kshitij Salve VP, Sales & Marketing
 
 ## Kshitij Salve
 VP, Sales & Marketing
@@ -2316,44 +1790,22 @@ Kshitij has over 20 years of experience in branding, communication, sales, stake
 
 He has worked across brands including Panasonic, Fiat, Skoda India, ICICI Prudential, SBI and Bajaj Hindustan, and has handled social media for leading Indian cricketers. At ProRack, he brings this experience to sales, marketing and the way the company communicates its work in the warehousing industry.
 
+REGISTERED ENTITY INFORMATION
 
-
-
-
-
-
-
-
-REGISTERED ENTITY INFORMATION 
-
-## 
+##
 Corporate Identity & Headquarters
 
-
-
-
-
-
-Official Brand Identity 
-ProRack Storage Solutions India Pvt. Ltd. 
+Official Brand Identity
+ProRack Storage Solutions India Pvt. Ltd.
 Operating under ProRack AI Group. Headquartered in Hyderabad, Telangana, delivering pan-India and international racking solutions.
 
-
-
-
-
-
-Corporate Entity 
+Corporate Entity
 
 ProRack Storage Solutions India Private Limited
 
-A member company of ProRack AI Group 
+A member company of ProRack AI Group
 
-
-
-
-
-Company Address 
+Company Address
 
 C/o Dukes Industrial Park, Kodicherla Village,
 
@@ -2361,45 +1813,61 @@ Kothur Mandal, Ranga Reddy District,
 
 Hyderabad, Telangana 509228, India
 
-
-
-
-
-Operating Footprint 
+Operating Footprint
 
 Serving warehousing and manufacturing hubs across Hyderabad, Telangana, South India, pan-India logistics corridors, and Middle East export projects.
 
+## ProRack at a glance
 
+The key facts about ProRack in one place, for customers, suppliers, journalists and anyone checking who we are.
 
+Last checked 9 December 2026. Contact sales@prorack.ai if any detail here looks out of date.
 
+Brand names ProRack, ProRack AI and ProRack Storage Solutions all refer to the same company. The name is sometimes written as Pro Rack.
 
+Legal entity ProRack Storage Solutions India Private Limited
 
+CIN U28162TS2026PTC213625
 
+GSTIN 36AAQCP8832L1ZL
 
+Group A member company of the ProRack AI Group, also known as ProRack Global. Group businesses include SmartFit Solutions (surveying and site installation) and ProMec Integration (fire safety, HVAC, electrical and material-handling infrastructure).
+
+Heritage Builds on Silver Lining Storage Solutions, the warehouse storage business of Mangal Industries, part of the Amara Raja Group.
+
+What we do Design, manufacture and install warehouse racking, shelving, mezzanine floors and rack-clad structures. See the full range of storage systems .
+
+Factory and head office C/o Dukes Industrial Park, Kodicherla Village, Kothur Mandal, Ranga Reddy District, Hyderabad, Telangana 509228, India
+
+Leadership Roshan Sudhir, Managing Director. Niket Sherlekar, Group Chief Operating Officer, ProRack Global. Girish Annath, Director. Kshitij Salve, VP, Sales & Marketing. Prajakta Roshan, Administration Head.
+
+Design codes EN 15512 and IS 800 structural compliance, with Tekla Structures 3D models and RSTAB structural analysis.
+
+Where we work Projects across India, with Middle East export projects.
+
+Official website prorack.ai is the only official ProRack website.
+
+Official profile ProRack Global on LinkedIn
+
+Contact +91 79658 51000 · sales@prorack.ai · Monday to Saturday, 09:00 to 18:30 IST
+
+Not connected with Unrelated products sold under the ProRack name, such as rack-mount equipment cases, vehicle roof and bike racks, garage wall storage or server cabinets.
 
 About ProRack
-
 
 ## Company questions
 
 Who owns and runs ProRack AI?
 ProRack AI is the brand of ProRack Storage Solutions India Private Limited, a member company of the ProRack AI Group. The company is led by Managing Director Roshan Sudhir, with Niket Sherlekar as Group Chief Operating Officer, Girish Annath as Director, Kshitij Salve as VP, Sales and Marketing, and Prajakta Roshan as Administration Head.
 
-
 What is the relationship between ProRack and Silver Lining Storage Solutions?
 ProRack Storage Solutions builds on the legacy of Silver Lining Storage Solutions, the warehouse storage business of Mangal Industries, part of the Amara Raja Group.
-
 
 Where is ProRack Storage Solutions located?
 ProRack Storage Solutions is located at C/o Dukes Industrial Park, Kodicherla Village, Kothur Mandal, Ranga Reddy District, Hyderabad, Telangana 509228, India. The company serves warehousing and manufacturing hubs across India and supports Middle East export projects.
 
-
 Which ProRack businesses deliver warehouse projects?
 ProRack Storage Solutions designs and manufactures racking, shelving, mezzanines and rack-clad structures. SmartFit Solutions handles surveying and site installation, and ProMec Integration covers fire safety, HVAC, electrical and material-handling infrastructure.
-
-
-
-
 
 Careers / Build with us
 
@@ -2409,35 +1877,17 @@ Behind every efficient warehouse is a team of people who design it, engineer it,
 Opportunities across engineering & design, sales & business development, project management, manufacturing, installation and operations.
 Send us your CV ↗
 
-
-
-
-
-## 
+##
 Connect with ProRack AI
-
-
-
-
-
-
 
 Executive Office
 
 Roshan Sudhir & Leadership
 
+Email us
+sales@prorack.ai
 
-
-
-
-Email us 
-sales@prorack.ai 
-
-
-
-
-
-Call us 
+Call us
 +91 79658 51000
 
 ---
@@ -2446,156 +1896,74 @@ Call us
 URL: https://prorack.ai/contact.html
 Summary: Request a warehouse racking consultation, layout study or RFQ. Call +91 79658 51000 or email sales@prorack.ai. Based in Hyderabad, Telangana.
 
-DIRECT PROJECT INTAKE 
+DIRECT PROJECT INTAKE
 
-## Let's build
-a better warehouse.
+## Contact ProRack
+Let's build a better warehouse.
 
 Whether you're planning a new facility, expanding an existing warehouse or looking to improve storage efficiency, we're here to help. Tell us what you're trying to achieve. We'll help you find the right solution.
 
+PRIMARY EMAIL INTAKE
+sales@prorack.ai
+Project enquiries & consultation
 
+DIRECT TELEPHONE LINE
++91 79658 51000
+Mon–Sat, 9:00 AM – 6:30 PM IST
 
+MANAGING DIRECTOR
+Roshan Sudhir
+20+ yrs industrial leadership
 
-
-
-
-
-
-
-
-
-
-
-
-PRIMARY EMAIL INTAKE 
-sales@prorack.ai 
-Project enquiries & consultation 
-
-
-
-
-
-
-
-
-
-DIRECT TELEPHONE LINE 
-+91 79658 51000 
-Mon–Sat, 9:00 AM – 6:30 PM IST 
-
-
-
-
-
-
-
-
-
-MANAGING DIRECTOR 
-Roshan Sudhir 
-20+ yrs industrial leadership 
-
-
-
-
-
-
-
-
-
-
-
-
-
-Project enquiry 
+Project enquiry
 
 ## Discuss your project
 
-
 Send your requirement and our team will reply within one working day. Prefer chat? WhatsApp Kshitij Salve, VP Sales on +91 98199 95285.
 
+Leave this field empty
 
-Leave this field empty 
+Full Name *
 
+Company Name *
 
-Full Name * 
+Work Email *
 
+Phone Number *
 
+Storage system
 
-Company Name * 
+Selective Pallet Racking
+Wide-Aisle Multi-Bay Racking
+Rack-Clad Building
+Very Narrow Aisle (VNA) Racking
+Drive-In / Drive-Through Racking
+Multi-Tier Shelving Installation
+Heavy-Duty Cantilever Racking
+Pallet & Carton Flow Racking
+Industrial Mezzanine Floor / Platform
+ASRS & Automated Shuttle System
+SmartFit Installation Audit (Existing Racking)
+ProMec MEP & In-Rack Fire Protection
 
+City / Location
 
-
-
-
-
-Work Email * 
-
-
-
-Phone Number * 
-
-
-
-
-
-Storage system 
-
-Selective Pallet Racking 
-Wide-Aisle Multi-Bay Racking 
-Rack-Clad Building 
-Very Narrow Aisle (VNA) Racking 
-Drive-In / Drive-Through Racking 
-Multi-Tier Shelving Installation 
-Heavy-Duty Cantilever Racking 
-Pallet & Carton Flow Racking 
-Industrial Mezzanine Floor / Platform 
-ASRS & Automated Shuttle System 
-SmartFit Installation Audit (Existing Racking) 
-ProMec MEP & In-Rack Fire Protection 
-
-
-
-City / Location 
-
-Your Requirement * 
-
-
-
+Your Requirement *
 
 Send Enquiry →
 
+Or email specifications directly to sales@prorack.ai or WhatsApp +91 98199 95285
 
+Executive Leadership
+Roshan Sudhir
+Managing Director (20+ Years Industrial Experience)
 
+✉ sales@prorack.ai
+✆ +91 79658 51000
 
-Or email specifications directly to sales@prorack.ai or WhatsApp +91 98199 95285 
-
-
-
-
-
-
-
-
-
-
-
-Executive Leadership 
-Roshan Sudhir 
-Managing Director (20+ Years Industrial Experience) 
-
-✉ sales@prorack.ai 
-✆ +91 79658 51000 
-
-
-
-
-
-REGISTERED OFFICE LOCATION 
+REGISTERED OFFICE LOCATION
 
 ## Hyderabad Headquarters
-
-
 
 ProRack Storage Solutions India Private Limited
 
@@ -2605,19 +1973,11 @@ Kothur Mandal, Ranga Reddy District,
 
 Hyderabad, Telangana 509228, India
 
-
-
-
-Direct Phone: +91 79658 51000 
-Primary Email: sales@prorack.ai 
-Business Hours: Monday – Saturday: 9:00 AM – 6:30 PM IST 
-
-
-
-
+Direct Phone: +91 79658 51000
+Primary Email: sales@prorack.ai
+Business Hours: Monday – Saturday: 9:00 AM – 6:30 PM IST
 
 ## Regional & Global Execution Reach
-
 
 ProRack engineers and installs warehouse racking projects across Telangana, Andhra Pradesh, Maharashtra, Karnataka, Tamil Nadu, NCR Delhi, and export facilities across the Middle East.
 
@@ -3629,6 +2989,8 @@ Best for Sorting hubs, office-over-storage, assembly lines, buffer staging Spare
 
 - Combine them when you need both: shelving on a mezzanine floor, or pallet racking below a rack-supported mezzanine.
 
+Choosing between the two mezzanine structures? See rack-supported vs free-standing mezzanine .
+
 ## Safety and approvals
 
 Both systems are designed with stairs, handrails, gates and toe boards, and sprinkler integration is coordinated with the building fire design. Requirements for approvals vary by state and building use, so check with your local authority and fire consultant early. ProRack prepares the structural design and drawings in Tekla Structures and RSTAB as part of the project.
@@ -3646,7 +3008,100 @@ ProRack mezzanine floors are designed for floor loads from 350 kg/m² to 2,000 k
 Can multi-tier shelving be built on a mezzanine?
 Yes. Shelving can be installed on a mezzanine floor, and pallet racking can sit below a rack-supported mezzanine. The structure is designed for the combined loads.
 
-Last updated 24 November 2026 by the ProRack engineering team.
+Last updated 9 December 2026 by the ProRack engineering team.
+
+Not sure which system fits?
+
+## Let's make
+space work.
+↗ Share your building size, pallets and SKUs.
+Our engineers will recommend a layout.
+sales@prorack.ai ↗ +91 79658 51000 ↗
+
+---
+
+# Rack-Supported vs Free-Standing Mezzanine: Which to Choose | ProRack AI
+URL: https://prorack.ai/rack-supported-vs-free-standing-mezzanine.html
+Summary: A rack-supported mezzanine uses the racking below as its structure; a free-standing (self-supporting) mezzanine has its own steel frame. Compare both.
+
+Buying guide / Mezzanine structures
+
+## Rack-supported vs free-standing mezzanine
+
+A rack-supported mezzanine, also called a pallet rack mezzanine, uses the storage racking below as its structure, so the rack uprights carry the floor. A free-standing mezzanine, also called a self-supporting, structural or steel mezzanine, has its own columns and beams and leaves an open floor below. Choose rack-supported when the area below will always hold racking; choose free-standing when you need open space below or a layout that can change. ProRack designs both for floor loads from 350 kg/m² to 2,000 kg/m² and more.
+
+Ask an engineer about your warehouse
+All storage systems
+
+Home / Solutions / Rack-supported vs free-standing mezzanine
+
+Side by side
+
+## Comparison table
+
+Indicative comparison. Loads, column grids and costs are confirmed by project-specific structural design to EN 15512 and IS 800.
+Rack-supported mezzanine Free-standing mezzanine
+
+Also called Pallet rack mezzanine, rack-supported platform Self-supporting, structural steel or steel mezzanine
+
+What carries the floor The racking or shelving uprights below Its own steel columns and beams
+
+Space below Racking or shelving aisles Open floor for racking, packing, offices or assembly
+
+Column positions Set by the rack bays and aisles Wider grid, placed around the layout and the floor slab
+
+Changing the layout later Floor and racking change together Racking or work areas below can change without touching the floor
+
+Floor loads 350 kg/m² to 2,000 kg/m² and more, set by use 350 kg/m² to 2,000 kg/m² and more, set by use
+
+Decking Heavy-duty grating, chequered plate or particle board Heavy-duty grating, chequered plate or particle board
+
+Best for Picking floors above pallet or shelving storage Offices over storage, packing and sorting areas, assembly lines, buffer staging
+
+## Which one fits your warehouse?
+
+- Choose a rack-supported mezzanine when the floor below will always be used for racking or shelving. The racking does two jobs, storage and structure, so no separate steel frame is needed.
+
+- Choose a free-standing mezzanine when you need an open floor below, want to move racking or work areas later, or plan offices, packing lines or machinery on either level.
+
+- Not sure? Share the building plan, clear height and what each level will be used for. ProRack engineers compare both options for your layout before you decide.
+
+## What to check before you decide
+
+- Use of each level. What will sit on the new floor and what will happen below it sets the design load and the structure type.
+
+- Clear height. The building needs enough height for safe working space both below and above the new floor.
+
+- Floor slab. Both types bring point loads onto the slab through base plates, so slab details are checked in the structural design.
+
+- Access and safety. Stairs, handrails, pallet gates, toe boards and loading points are designed with the floor.
+
+- Fire and approvals. Sprinkler integration is coordinated with the building fire design. Requirements vary by state and building use, so check with your local authority and fire consultant early.
+
+## How ProRack delivers mezzanines
+
+ProRack designs free-standing and rack-supported mezzanines in Tekla Structures and RSTAB, manufactures them in Hyderabad and installs them across India. See mezzanine floors for specifications, or compare a mezzanine with multi-tier shelving .
+
+Questions
+
+## Frequently asked questions
+
+What is the difference between a rack-supported and a free-standing mezzanine?
+A rack-supported mezzanine uses the storage racking below as its structure. A free-standing mezzanine has its own steel columns and beams, so the floor below stays open and can be used for anything.
+
+Is a pallet rack mezzanine the same as a rack-supported mezzanine?
+Yes. Both names describe a mezzanine floor carried by the pallet racking or shelving below it.
+
+Is a self-supporting mezzanine the same as a free-standing or structural mezzanine?
+Yes. Self-supporting, free-standing, structural and steel mezzanine are names for a mezzanine with its own steel frame that does not rely on racking for support.
+
+Which is cheaper, a rack-supported or a free-standing mezzanine?
+When the area below will hold racking anyway, a rack-supported mezzanine is often more economical because the racking also carries the floor. When you need open space below or flexibility to change the layout, a free-standing mezzanine is usually better value. ProRack prices both for your layout in the quotation.
+
+What floor loads can a mezzanine carry?
+ProRack designs both types for floor loads from 350 kg/m² to 2,000 kg/m² and more. The design load is set from the intended use and confirmed in the structural design.
+
+Last updated 9 December 2026 by the ProRack engineering team.
 
 Not sure which system fits?
 

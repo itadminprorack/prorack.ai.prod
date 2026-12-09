@@ -47,7 +47,8 @@ test('serves built pages and assets, including HEAD requests', async () => {
   assert.equal((await request('/company.html', { method: 'HEAD' })).text, '');
 });
 test('consolidates duplicate URLs on one canonical address with 301 redirects', async () => {
-  const cases = [['/company', '/company.html'], ['/company/', '/company.html'], ['/index.html', '/'], ['/company?ref=x', '/company.html?ref=x']];
+  const cases = [['/company', '/company.html'], ['/company/', '/company.html'], ['/index.html', '/'], ['/company?ref=x', '/company.html?ref=x'],
+    ['/about', '/company.html'], ['/about/', '/company.html'], ['/about.html', '/company.html'], ['/about-us', '/company.html'], ['/About?ref=x', '/company.html?ref=x']];
   for (const [from, to] of cases) {
     const response = await request(from);
     assert.equal(response.status, 301, from);

@@ -5,7 +5,8 @@
 import fs from 'node:fs';
 
 const O = 'https://prorack.ai';
-const UPDATED = '2026-11-23';
+const UPDATED = '2026-11-23'; // default; a page with its own `updated` date overrides it
+const humanDate = d => new Date(`${d}T00:00:00Z`).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
 // Lower-case words but keep acronyms such as VNA.
 const lower = s => s.replace(/\b([A-Z])([a-z])/g, (_, a, b) => a.toLowerCase() + b);
 const esc = s => s.replace(/&(?!amp;|lt;|gt;|quot;|#)/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -87,7 +88,8 @@ const systems = [
     file: 'multi-tier-shelving.html', id: 'multi-tier', num: '05', tag: 'Multi-level picking',
     name: 'Multi-Tier Shelving',
     title: 'Multi-Tier Shelving Systems Manufacturer, India | ProRack AI',
-    description: 'Multi-tier shelving with 2 to 4 picking levels, walkways, stairs, handrails and toe boards for spares, apparel and e-commerce picking. Made in Hyderabad.',
+    updated: '2026-12-09',
+    description: 'Multi-tier shelving (a shelving-supported, multi-tier mezzanine) with 2 to 4 picking levels, walkways, stairs and handrails. Made in Hyderabad.',
     image: 'assets/editorial-photography/multi-tier-shelving.webp',
     alt: 'Multi-tier shelving structure with walkways and stairs for manual picking',
     answer: 'Multi-tier shelving is a shelving structure built on two to four levels, with walkways, stairs and safety gates between them, so that staff can hand-pick small items from the full height of the building. ProRack designs and manufactures multi-tier shelving in Hyderabad.',
@@ -97,6 +99,7 @@ const systems = [
     alternatives: [['mezzanine-floors.html', 'Mezzanine floors', 'when you need an open floor for offices, assembly or packing'], ['flow-racking.html', 'Carton flow racking', 'for fast FIFO picking faces'], ['selective-pallet-racking.html', 'Selective pallet racking', 'for full pallets']],
     faq: [
       ['What is the difference between multi-tier shelving and a mezzanine floor?', 'In multi-tier shelving the shelving itself supports the upper walkways, so the structure is designed around picking aisles. A mezzanine floor is an independent structural floor that creates open space which can be used for storage, offices or assembly.'],
+      ['Is multi-tier shelving the same as a multi-tier mezzanine?', 'Usually, yes. A multi-tier mezzanine, or shelving-supported mezzanine, is multi-tier shelving where the shelving uprights carry the walkways of the upper levels. If the upper level needs an open floor for offices, packing or heavy storage, a free-standing mezzanine floor is the better choice.'],
       ['How many levels can multi-tier shelving have?', 'ProRack multi-tier shelving is typically built with 2 to 4 picking levels. The number of levels depends on the building height, loads, access and fire safety requirements.'],
       ['How is fire safety handled in multi-tier shelving?', 'Walkway decking, handrails, toe boards and stairs are designed in, and sprinkler integration is coordinated with the building fire design. Local fire regulations should be confirmed early in the project.'],
     ],
@@ -141,6 +144,8 @@ const systems = [
     file: 'mezzanine-floors.html', id: 'mezzanine', num: '08', tag: 'Structural expansion',
     name: 'Mezzanine Floors and Platforms',
     title: 'Mezzanine Floor Manufacturer in Hyderabad, India | ProRack AI',
+    updated: '2026-12-09',
+    guide: ['rack-supported-vs-free-standing-mezzanine.html', 'Rack-supported vs free-standing mezzanine: which to choose'],
     description: 'Industrial mezzanine floors and rack-supported platforms with floor loads from 350 to 2,000 kg/m² and more, engineered in Tekla and RSTAB. Made in Hyderabad.',
     image: 'assets/editorial-photography/mezzanine-floors.webp',
     alt: 'Industrial warehouse mezzanine floor platform structure',
@@ -151,7 +156,7 @@ const systems = [
     alternatives: [['multi-tier-shelving.html', 'Multi-tier shelving', 'when the upper levels are only for picking aisles'], ['vna-racking.html', 'VNA racking', 'to use height for pallet storage'], ['selective-pallet-racking.html', 'Selective pallet racking', 'for pallet storage below the mezzanine']],
     faq: [
       ['What floor loads can a ProRack mezzanine carry?', 'ProRack mezzanine floors are designed for floor loads from 350 kg/m² to 2,000 kg/m² and more. The design load is set from the intended use, such as offices, storage or machinery, and confirmed in the structural design.'],
-      ['What is the difference between a free-standing and a rack-supported mezzanine?', 'A free-standing mezzanine has its own columns and beams and leaves an open floor below. A rack-supported mezzanine uses the storage racking as its structure, which is efficient when the area below is used for racking.'],
+      ['What is the difference between a free-standing and a rack-supported mezzanine?', 'A free-standing mezzanine, also called a self-supporting or structural steel mezzanine, has its own columns and beams and leaves an open floor below. A rack-supported mezzanine, also called a pallet rack mezzanine, uses the storage racking as its structure, which is efficient when the area below is used for racking.'],
       ['Do mezzanine floors need approvals?', 'Requirements vary by state and building use, so check with the local authority and fire consultant early. ProRack prepares the structural design and drawings in Tekla Structures and RSTAB as part of the project.'],
     ],
   },
@@ -189,17 +194,18 @@ function pageHead(s, url) {
 function jsonLd(s, url) {
   const nodes = [
     { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: s.title, description: s.description, inLanguage: 'en-IN',
-      isPartOf: { '@id': `${O}/#website` }, about: { '@id': `${url}#product` }, publisher: { '@id': `${O}/#organization` },
-      primaryImageOfPage: { '@type': 'ImageObject', url: `${O}/${s.image}` }, breadcrumb: { '@id': `${url}#breadcrumb` }, dateModified: UPDATED },
+      isPartOf: { '@id': `${O}/#website` }, about: { '@id': `${url}#service` }, publisher: { '@id': `${O}/#organization` },
+      primaryImageOfPage: { '@type': 'ImageObject', url: `${O}/${s.image}` }, breadcrumb: { '@id': `${url}#breadcrumb` }, dateModified: s.updated || UPDATED },
     { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: `${O}/` },
       { '@type': 'ListItem', position: 2, name: 'Solutions', item: `${O}/solutions.html` },
       { '@type': 'ListItem', position: 3, name: s.name, item: url }] },
-    { '@type': 'Product', '@id': `${url}#product`, name: s.name, description: s.answer, image: `${O}/${s.image}`, url,
-      category: 'Warehouse Racking System', brand: { '@type': 'Brand', name: 'ProRack AI' }, manufacturer: { '@id': `${O}/#organization` },
-      areaServed: { '@type': 'Country', name: 'India' },
-      additionalProperty: [...s.specs.map(([name, value]) => ({ '@type': 'PropertyValue', name, value })),
-        { '@type': 'PropertyValue', name: 'Design code', value: 'EN 15512 / IS 800' }] },
+    // Service, not Product: Google only accepts Product markup with a price, reviews or ratings,
+    // and ProRack quotes per project. Search Console flagged the old Product markup as invalid.
+    { '@type': 'Service', '@id': `${url}#service`, name: s.name, serviceType: `${s.name} design, manufacture and installation`,
+      description: s.answer, image: `${O}/${s.image}`, url, category: 'Warehouse Racking System',
+      brand: { '@type': 'Brand', name: 'ProRack AI' }, provider: { '@id': `${O}/#organization` },
+      areaServed: { '@type': 'Country', name: 'India' } },
     { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: s.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ...shared,
   ];
@@ -242,7 +248,7 @@ ${s.specs.map(([k, v]) => `            <tr><th scope="row">${esc(k)}</th><td>${e
     <section class="editorial-section shell system-copy" aria-labelledby="how-title">
       <p class="eyebrow">How it works</p>
       <h2 id="how-title">How ${esc(lower(s.name))} works</h2>
-      ${s.how.map(p => `<p>${esc(p)}</p>`).join('\n      ')}
+      ${s.how.map(p => `<p>${esc(p)}</p>`).join('\n      ')}${s.guide ? `\n      <p>Buying guide: <a class="line-link" href="${s.guide[0]}">${esc(s.guide[1])}</a></p>` : ''}
     </section>
 
     <section class="editorial-section shell system-fit" aria-labelledby="fit-title">
@@ -269,7 +275,7 @@ ${s.specs.map(([k, v]) => `            <tr><th scope="row">${esc(k)}</th><td>${e
       <p class="eyebrow">Questions</p>
       <h2 id="faq-title">${esc(s.name)} FAQs</h2>
 ${s.faq.map(([q, a]) => `      <details><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n')}
-      <p class="system-updated">Last updated <time datetime="${UPDATED}">23 November 2026</time> by the ProRack engineering team.</p>
+      <p class="system-updated">Last updated <time datetime="${s.updated || UPDATED}">${humanDate(s.updated || UPDATED)}</time> by the ProRack engineering team.</p>
     </section>
 
     <section class="project-invitation"><div class="shell"><p class="eyebrow">Discuss your ${esc(lower(s.name))} project</p><a href="contact.html?system=${s.id}"><h2>Let's make<br>space work.</h2><span class="invitation-arrow" aria-hidden="true">&#8599;</span></a><div class="invitation-base"><p>Share your layout and load details.<br>Our engineers will recommend a configuration.</p><a href="mailto:sales@prorack.ai">sales@prorack.ai &#8599;</a><a href="tel:+917965851000">+91 79658 51000 &#8599;</a></div></div></section>

@@ -1,3 +1,136 @@
+# Google Search Console review: 9 December 2026
+
+Property `sc-domain:prorack.ai` (Domain property, verified owner: the IT admin Google account), data to 7 December 2026.
+
+## What Search Console shows
+
+| Report | Result | Meaning |
+| --- | --- | --- |
+| AI controls | Search generative AI: **Include** | Already eligible for AI Overviews and AI Mode. No change needed. |
+| Generative AI features (beta) | 200 impressions, 7 clicks since 21 November; homepage 146, company page 46 | AI Overviews already cite prorack.ai, mostly for brand questions. |
+| Sitemaps | `sitemap.xml` submitted 22 Nov, read 5 Dec, Success, 22 pages found | Working. |
+| Page indexing | 23 indexed, 5 not indexed | Every real page is indexed. The 5 are correct exclusions: `contact.html?system=rack-clad`, `?system=asrs` and `?service=smartfit` (canonical to `contact.html`), and `www.prorack.ai/` and `/index.html` (redirect to the homepage). |
+| Performance, 3 months | 119 clicks, 783 impressions, 15.2% CTR, average position 10.3 | Healthy for a site that is 3 weeks old in Google. |
+| Product snippets | **14 invalid**: "Either offers, review or aggregateRating should be specified" | The 8 system pages and the solutions catalogue used Product markup without prices or reviews. Fixed below. |
+| Breadcrumbs | 17 valid | Working. |
+| HTTPS | 19 HTTPS, 0 non-HTTPS | Working. |
+| Core Web Vitals | No data yet | Not enough Chrome visits yet. Lab test (PageSpeed Insights, mobile homepage, 9 Dec): Performance 98, Accessibility 99, Best Practices 100, SEO 100, LCP 1.9 s, CLS 0. |
+| Manual actions, security issues | None | Clean. |
+| Links | Still processing | Check again in a few days. |
+
+Top searches (3 months): "prorack storage solutions" 134 impressions, 39 clicks, position 5.6; "prorack" 31 / 12 / 3.2;
+"prorack hyderabad" 14 / 4 / 1.6; "prorack storage solutions hyderabad" 19 / 0 / 3.5; "prorack storage solutions india
+private limited" 11 / 0 / 2.6; "mezzanine floor manufacturers in hyderabad" 25 / 0 / 45; "rack supported mezzanine vs
+self supporting mezzanine" 12 / 0 / 30; "pallet rack mezzanine vs freestanding mezzanine" 12 / 0 / 21; "multi tier
+mezzanine floor" 7 / 0 / 16. Google showed `mezzanine-vs-multi-tier-shelving.html` (92 impressions, position 31) for the
+mezzanine comparison searches because no page answered them directly.
+
+Live Google results from India on 9 December: prorack.ai is #2 for "prorack" and "prorack storage solutions", behind
+prorackstorage.com (an unrelated company). It is not in the top 8 for "warehouse racking manufacturer in hyderabad"
+(Maps listings, IndiaMART and JustDial lead) or "storage solutions" (IKEA, Godrej, Flipkart lead). The knowledge panel
+for "prorack storage solutions" shows PRO RACKS HYDERABAD, a different shop, because ProRack has no Google Business Profile.
+
+### Live Google baseline before this branch goes live (google.com, India, English, 9 December 2026)
+
+Re-run these searches two and four weeks after the push and compare.
+
+| Search | prorack.ai position | Ahead of prorack.ai |
+| --- | --- | --- |
+| prorack ai | 1 | |
+| pro rack | 1 | |
+| prorack hyderabad | 1 | |
+| prorack mezzanine floor | 1 (3 of the top 4) | |
+| prorack pallet racking | 1 | |
+| prorack contact number | 1 and 2 | |
+| roshan sudhir prorack | 1 | |
+| prorack | 2 | prorackstorage.com (unrelated company) |
+| prorack storage solutions | 2 | prorackstorage.com |
+| prorack storage solutions india private limited | 2 | prorackstorage.com |
+| warehouse racking manufacturer in hyderabad | not in top 10 | Maps listings, rackingsolutions.in, sahayracks.org, IndiaMART, prksteel.com |
+| pallet racking manufacturer in hyderabad | not in top 10 | rackingsolutions.in, prksteel.com, sahayracks.org, JustDial |
+| mezzanine floor manufacturers in hyderabad | not in top 10 | IndiaMART, donracks.com, kanishks.com, JustDial |
+| rack supported mezzanine vs free standing mezzanine | not in top 10 | US and UK racking sites; the new guide is not live yet |
+| storage solutions | not in top 10 | IKEA, Godrej, Flipkart, Muji (home storage) |
+| storage solutions hyderabad | not in top 10 | Self-storage rental firms (renting space, not racking) |
+
+## Changes made from this data
+
+| Finding | Change |
+| --- | --- |
+| 14 invalid Product snippets | Product markup replaced with Service markup (`provider`, `serviceType`, `brand`, `areaServed`) on the 8 system pages and in the solutions catalogue list. Google only accepts Product markup with a price, reviews or ratings, and ProRack quotes per project. No prices or reviews were invented. |
+| "prorack storage solutions" is the most-searched name, at position 5.6 | Homepage title is now "ProRack Storage Solutions \| Warehouse Racking Manufacturer, Hyderabad"; the description starts with the legal name "ProRack Storage Solutions India Pvt Ltd (ProRack AI)". Google shows the site name "ProRack AI" above the title from the WebSite markup. |
+| Mezzanine comparison searches land on the wrong page at positions 20 to 35 | New buying guide `rack-supported-vs-free-standing-mezzanine.html`: answer first, comparison table, how to choose, five FAQs (pallet rack, self-supporting, structural and steel mezzanine are named as the same things). Linked from the mezzanine page, the mezzanine vs multi-tier guide, the solutions guide line, every footer, the sitemap and `llms.txt`. Uses only facts already published on the site. |
+| "multi tier mezzanine (floor)" at positions 16 to 85 | Multi-tier shelving page: new FAQ "Is multi-tier shelving the same as a multi-tier mezzanine?" and description names it a shelving-supported, multi-tier mezzanine. |
+| Mezzanine page | FAQ now names the alternative terms (self-supporting, structural steel, pallet rack mezzanine). |
+| Generators | `generate-system-pages.mjs` and `generate-guide-pages.mjs` take a per-page `updated` date, so only changed pages get a new date. |
+
+## Search Console steps after this branch is pushed live
+
+1. **Sitemaps**: resubmit `https://prorack.ai/sitemap.xml`.
+2. **URL Inspection, Request indexing** (in this order): `/`, `/rack-supported-vs-free-standing-mezzanine.html`, `/mezzanine-floors.html`, `/multi-tier-shelving.html`, `/mezzanine-vs-multi-tier-shelving.html`, `/company.html`, `/solutions.html`.
+3. **Product snippets report, Validate fix**: Google recrawls the 14 items and clears the error once they no longer carry Product markup.
+4. Run `npm run indexnow` for Bing and other IndexNow engines.
+5. Two weeks later: Performance, filter Query contains "mezzanine" and "storage solutions" and compare positions with the numbers above.
+
+## Monthly Search Console routine (about 20 minutes)
+
+1. **Performance, last 28 days vs previous 28 days**: clicks, impressions, average position for brand queries (`prorack`) and non-brand queries (filter Query, Custom regex, does not match `pro ?racks?`).
+2. **Queries with impressions but position 8 to 30**: these are the next page or FAQ to write. Long questions: filter Query, Custom regex `^(how|what|which|why|is|can|does|should)\b`.
+3. **Generative AI features report**: which pages AI Overviews cite and whether clicks grow.
+4. **Page indexing**: any new "Not indexed" reason other than the expected canonical and redirect URLs.
+5. **Enhancements**: Breadcrumbs and any new structured data report stay at 0 invalid.
+6. **Links** (once processed): which sites link to prorack.ai. Directory listings and supplier pages should start appearing.
+7. **Messages**: act on any new issue email the same week.
+
+## What Search Console cannot do (needs the owner)
+
+1. **Google Business Profile** for ProRack Storage Solutions India Pvt Ltd at the Kothur factory address. It decides the map pack for "racking manufacturer in Hyderabad" and the brand knowledge panel, which today shows another business.
+2. **IndiaMART, JustDial, TradeIndia** listings with the same name, address, phone and a link to prorack.ai: they hold the top organic places for local racking searches.
+3. **Links from real partners and projects**: customers, steel suppliers, SmartFit Solutions and ProMec Integration linking to prorack.ai.
+4. **Generic words** such as "storage" or "storage solutions" are mostly home-storage searches led by IKEA, Flipkart and Godrej; no site can be promised #1 there. The realistic targets are #1 for every ProRack name search and top places for racking, mezzanine and shelving buyer searches.
+
+---
+
+# Brand search, GEO and AEO update: 9 December 2026
+
+Source material: the 78 most recent videos on The Edward Show channel (youtube.com/@buildinpublic, 6 November to 8 December 2026),
+read through Agent Reach, plus Google's 1 December 2026 post "How to be heard within the AI search conversation" and its
+guide to optimizing for generative AI features. The site already met most of that advice (static HTML, no AI-style em dashes,
+answer-first product pages, comparison guides, matching FAQ text and markup), so this change only fills the gaps.
+
+## Code changes
+
+| Advice | Change |
+| --- | --- |
+| A detailed About page is the page AI Overviews and AI Mode cite most; title and H1 should read "About + brand" | Company page H1 is now "About ProRack". New visible "ProRack at a glance" table (`company.html#at-a-glance`): brand names and spelling, legal entity, CIN, GSTIN, group, heritage, what we do, address, leadership, design codes, service area, official website and profile, contact, and what ProRack is not connected with. Every fact was already published on the site. |
+| Brand fact pages and explicit "we are / we are not" statements improve how accurately AI describes a brand | Same table; `llms.txt` links to it and notes the "Pro Rack" spelling. |
+| AI tools and people guess `/about` | `/about`, `/about/`, `/about.html` and `/about-us` 301 to `/company.html` (server-app.mjs, with tests). |
+| Keyword (and brand) at the start of the title, H1 and first sentence | Homepage H1 now starts "ProRack AI / Warehouse racking manufacturer in Hyderabad" (the existing eyebrow line moved inside the H1; looks the same). H1s on Solutions, Contact, Engineering and Execution now lead with the topic; the old taglines stay as the second line. |
+| Google Favorites (replaces Preferred Sources) makes a site more likely to appear as a supporting link in AI Mode and AI Overviews for people who favourite it | Footer link on every page to `https://www.google.com/preferences/favorites?q=prorack.ai` (Google's no-JavaScript deeplink). |
+| Consistent entity names | Organization `alternateName` adds "Pro Rack" on every page. |
+| Freshness | `dateModified` and sitemap `lastmod` set to 2026-12-09 on the six edited pages. |
+
+Not done on purpose: no new schema types (Ahrefs found adding schema did not raise AI citations), no mass location or
+keyword-variant pages (Google's scaled content abuse policy), no invented prices, reviews, dates or project counts.
+
+## Actions only the site owner can do (largest impact on brand searches)
+
+1. **prorackglobal.com and prorackstoragesolutions.com**: both show Coming Soon (or do not respond). Owner decision, 9 December: both sites launch in a few weeks, so no redirect for now; searches showing prorack.ai meanwhile is fine.
+2. **Google Search Console**: done on 9 December, see the review above (AI features already set to Include; sitemap already submitted).
+3. **ChatGPT Business Hub**: claim ProRack at chatgpt.com/business-hub. It only credits mentions that link to prorack.ai.
+4. **Cloudflare**: prorack.ai DNS is on Cloudflare; turn on "Search for Agents" (free toggle).
+5. **Google Business Profile and Bing Webmaster Tools**: same legal name, address, phone and prorack.ai URL.
+6. **Real photographs**: the homepage hero is labelled an AI-generated concept. Real factory, project and team photos are the strongest first-hand content for Google, Lens and AI Mode. Google warns that AI-generated headshots or invented people are deceptive.
+7. **YouTube and LinkedIn**: post short factory and project videos with detailed, proofread descriptions (up to about 3,500 characters, linking to prorack.ai); a Peec AI study found AI retrievals rose 359% after descriptions were lengthened. Post on LinkedIn regularly, starting posts with the phrases you want to be known for. Add each official profile to `sameAs` once it exists.
+8. **Listings with links**: IndiaMART, TradeIndia, JustDial and industry directories, each linking to prorack.ai with the same name and address.
+9. **Buyer-intent pages next**: a racking price or cost-guide page is the most valuable missing page, but it needs real price ranges from the sales team.
+10. **Review the "Digital Intelligence" pages** (platform, copilot, machines, operations, architecture, roadmap): they describe internal software rather than racking. If they are not offered to customers, consider moving them to a subfolder or removing them so they do not dilute the site's racking focus.
+
+Limits: no ranking can be guaranteed, and Google decides which results show for a query. Brand searches for "ProRack" are
+also shared with unrelated ProRack products, so the disambiguation work matters.
+
+---
+
 # Search visibility review: 25 November 2026
 
 ## Verified first-party findings
