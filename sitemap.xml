@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://prorack.ai/solutions.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://prorack.ai/assets/icons/prorack-og-1200x630.jpg</image:loc></image:image>
@@ -34,59 +34,129 @@
   </url>
   <url>
     <loc>https://prorack.ai/selective-pallet-racking.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://prorack.ai/assets/editorial-photography/selective-pallet-racking.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://prorack.ai/wide-aisle-racking.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://prorack.ai/assets/editorial-photography/wide-aisle-multi-bay-racking.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://prorack.ai/vna-racking.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://prorack.ai/assets/editorial-photography/narrow-aisle-multi-bay-racking.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://prorack.ai/drive-in-racking.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://prorack.ai/assets/editorial-photography/drive-in-drive-through-racking.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://prorack.ai/multi-tier-shelving.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://prorack.ai/assets/editorial-photography/multi-tier-shelving.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://prorack.ai/cantilever-racking.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://prorack.ai/assets/editorial-photography/cantilever-racking.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://prorack.ai/flow-racking.html</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://prorack.ai/assets/editorial-photography/pallet-carton-flow-racking.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://prorack.ai/mezzanine-floors.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image><image:loc>https://prorack.ai/assets/editorial-photography/mezzanine-floors.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://prorack.ai/double-deep-racking.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://prorack.ai/assets/solutions/pallet-racking-systems.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://prorack.ai/push-back-racking.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://prorack.ai/assets/editorial-photography/solutions-warehouse-overview.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://prorack.ai/pallet-shuttle-racking.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://prorack.ai/assets/solutions/asrs-high-density-shuttles.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://prorack.ai/mobile-racking.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://prorack.ai/assets/editorial-photography/indian-rack-installation-concept.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://prorack.ai/asrs-racking.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://prorack.ai/assets/solutions/asrs-high-density-shuttles.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://prorack.ai/rack-clad-buildings.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://prorack.ai/assets/solutions/asrs-high-density-shuttles.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://prorack.ai/cold-storage-racking.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://prorack.ai/assets/editorial-photography/drive-in-drive-through-racking.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://prorack.ai/shelving-systems.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://prorack.ai/assets/solutions/multi-tier-shelving.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://prorack.ai/specialised-storage-racks.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://prorack.ai/assets/solutions/cantilever-flow-storage.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://prorack.ai/stackable-nesting-racks.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image><image:loc>https://prorack.ai/assets/editorial-photography/group-project-delivery.webp</image:loc></image:image>
   </url>
   <url>
     <loc>https://prorack.ai/engineering.html</loc>
@@ -117,7 +187,7 @@
   </url>
   <url>
     <loc>https://prorack.ai/contact.html</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image><image:loc>https://prorack.ai/assets/editorial-photography/engineering-structural-study.webp</image:loc></image:image>
@@ -186,5 +256,12 @@
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <image:image><image:loc>https://prorack.ai/assets/editorial-photography/mezzanines-rack-clad.webp</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://prorack.ai/best-storage-solutions-india.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image><image:loc>https://prorack.ai/assets/editorial-photography/solutions-warehouse-overview.webp</image:loc></image:image>
   </url>
 </urlset>

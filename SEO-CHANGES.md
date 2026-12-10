@@ -1,3 +1,48 @@
+# Product and keyword coverage: 10 December 2026
+
+Goal: be found for every product, synonym and buyer question related to ProRack, not only the brand name. Search Console showed that non-brand searches ("mezzanine floor manufacturers in hyderabad", "multi tier mezzanine", "collapsible rack pallets", "heavy duty industrial storage racks", "guided aisle pallet racking") land on few pages or none, because only 8 of the 56 catalogue systems had their own page.
+
+## New pages (11)
+
+| Page | Main searches it targets |
+| --- | --- |
+| `double-deep-racking.html` | double deep racking, double-deep pallet racking, two-deep racking |
+| `push-back-racking.html` | push back racking, pushback pallet racking, LIFO racking |
+| `pallet-shuttle-racking.html` | radio shuttle racking, pallet shuttle, RF shuttle, satellite racking |
+| `mobile-racking.html` | mobile racking, mobile compactor, compactor storage, mobile shelving |
+| `asrs-racking.html` | ASRS, AS/RS, automated storage and retrieval system, unit load / mini load, VLM |
+| `rack-clad-buildings.html` | rack-clad building, rack-supported building, clad-rack warehouse |
+| `cold-storage-racking.html` | cold storage racking, cold room racks, freezer racking |
+| `shelving-systems.html` | long span shelving, boltless shelving, heavy-duty shelving, industrial storage racks, bin racks |
+| `specialised-storage-racks.html` | coil racks, sheet metal racks, tyre racks, die and mould racks, drum racks, cable drum racks |
+| `stackable-nesting-racks.html` | stackable racks, nesting racks, collapsible rack pallets, post pallets, stillages |
+| `best-storage-solutions-india.html` | best storage solutions in India, best racking company, top-rated racking supplier, racking cost in India, racks manufacturer in Hyderabad |
+
+Each product page has a direct answer, an "Also called" line of synonyms, indicative specifications, how it works, when to choose it, alternatives, three FAQs with FAQPage markup, and a quotation button that preselects the product on the enquiry form. No prices, capacities or project claims were invented; figures are limited to what the site already publishes or standard engineering ranges marked as indicative.
+
+## Changes to existing pages
+
+- The 8 existing system pages gained an "Also called" line (for example "adjustable pallet racking (APR)", "guided aisle", "gravity flow", "steel mezzanine") and one link to a related new page.
+- Design-code rows now match the product: EN 15512 applies to pallet racking only, so mezzanine floors, multi-tier shelving, cantilever racking, shelving, specialised racks and stackable racks now cite IS 800 and IS 1893 (a subset of the codes already published). Rack-clad buildings add IS 875 for wind.
+- Photos that are illustrations rather than the exact system now say so in the caption.
+- `solutions.html`: 44 catalogue entries now link to their page; the buyer's guide is listed with the other guides.
+- `contact.html`: 8 new "Storage system" options for the new pages.
+- Every page: "Pro Racks" added to the brand's alternate names (Search Console shows searches for "pro racks hyderabad"); the footer links the buyer's guide and says "View All Systems" instead of "View All 8 Systems".
+- `sitemap.xml` (34 URLs), `llms.txt` and `llms-full.txt` list the new pages.
+
+## Needs the owner
+
+- **Confirm product facts** on the 10 new product pages with sales or engineering before publishing.
+- **Regions served:** tell us the states and cities where ProRack has completed projects. One honest "Where we work" section can then target regional searches. We will not create one page per city, because search engines treat that as doorway spam.
+- **Google reviews:** "best rated" and "top rated" results are ranked mainly on real Google Business Profile reviews. Ask satisfied customers to leave a review. Review stars cannot be added to the site's own code; Google ignores or penalises self-published ratings.
+- **Real photos** of each product would replace the illustrative images.
+
+## After publishing
+
+1. `npm run indexnow` (or post only the new and changed URLs).
+2. Bing Webmaster Tools: URL Submission for the 11 new pages.
+3. Google Search Console: URL Inspection, then Request indexing for the 11 new pages, starting with the buyer's guide.
+
 # Bing Webmaster Tools review: 10 December 2026
 
 Site `https://prorack.ai/` is already verified in Bing Webmaster Tools (signed in with the IT admin Google account). Bing results also feed ChatGPT search and Microsoft Copilot.
