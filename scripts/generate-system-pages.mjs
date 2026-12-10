@@ -1040,7 +1040,7 @@ function jsonLd(s, url) {
   const nodes = [
     { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: s.title, description: s.description, inLanguage: 'en-IN',
       isPartOf: { '@id': `${O}/#website` }, about: { '@id': `${url}#service` }, publisher: { '@id': `${O}/#organization` },
-      primaryImageOfPage: { '@type': 'ImageObject', url: `${O}/${s.image}` }, breadcrumb: { '@id': `${url}#breadcrumb` }, dateModified: s.updated || UPDATED },
+      primaryImageOfPage: { '@type': 'ImageObject', url: `${O}/${s.image}` }, breadcrumb: { '@id': `${url}#breadcrumb` }, dateModified: `${s.updated || UPDATED}T09:00:00+05:30` },
     { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
       { '@type': 'ListItem', position: 1, name: 'Home', item: `${O}/` },
       { '@type': 'ListItem', position: 2, name: 'Solutions', item: `${O}/solutions.html` },

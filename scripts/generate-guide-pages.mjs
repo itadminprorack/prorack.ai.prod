@@ -332,7 +332,7 @@ function pageHead(g, url) {
 function jsonLd(g, url) {
   const nodes = [
     { '@type': 'TechArticle', '@id': `${url}#article`, url, headline: g.h1, name: g.title, description: g.description, inLanguage: 'en-IN',
-      image: `${O}/${g.image}`, datePublished: g.published || UPDATED, dateModified: g.updated || UPDATED,
+      image: `${O}/${g.image}`, datePublished: `${g.published || UPDATED}T09:00:00+05:30`, dateModified: `${g.updated || UPDATED}T09:00:00+05:30`,
       author: { '@id': `${O}/#organization` }, publisher: { '@id': `${O}/#organization` },
       isPartOf: { '@id': `${O}/#website` }, mainEntityOfPage: url, breadcrumb: { '@id': `${url}#breadcrumb` } },
     { '@type': 'BreadcrumbList', '@id': `${url}#breadcrumb`, itemListElement: [
