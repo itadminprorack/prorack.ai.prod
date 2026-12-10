@@ -12,7 +12,7 @@ const esc = s => s.replace(/&(?!amp;|lt;|gt;|quot;|#)/g, '&amp;').replace(/</g, 
 const guides = [
   {
     file: 'pallet-racking-types-compared.html',
-    title: 'Pallet Racking Types Compared: Selective, VNA, Drive-In, Flow | ProRack AI',
+    title: 'Pallet Racking Types: Selective, VNA, Drive-In & Flow | ProRack AI',
     h1: 'Pallet racking types compared',
     eyebrow: 'Buying guide / Pallet racking',
     description: 'Compare selective, wide-aisle, VNA, drive-in and pallet flow racking by pallet access, aisle width, storage density, stock rotation and handling equipment.',
@@ -90,7 +90,7 @@ const guides = [
     file: 'rack-supported-vs-free-standing-mezzanine.html',
     published: '2026-12-09',
     updated: '2026-12-09',
-    title: 'Rack-Supported vs Free-Standing Mezzanine: Which to Choose | ProRack AI',
+    title: 'Rack-Supported vs Free-Standing Mezzanine: Which to Pick | ProRack AI',
     h1: 'Rack-supported vs free-standing mezzanine',
     eyebrow: 'Buying guide / Mezzanine structures',
     description: 'A rack-supported mezzanine uses the racking below as its structure; a free-standing (self-supporting) mezzanine has its own steel frame. Compare both.',

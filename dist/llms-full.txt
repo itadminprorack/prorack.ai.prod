@@ -2251,7 +2251,7 @@ PASSED QC
 
 # Machine Intelligence & PLC Telemetry | ProRack AI
 URL: https://prorack.ai/machines.html
-Summary: Connect industrial cold roll-forming lines, punch presses, and robotic welding cells to ProRack AI using Modbus TCP, OPC-UA, and MQTT without disrupting PLC logic.
+Summary: Connect cold roll-forming lines, punch presses and robotic welding cells to ProRack AI using Modbus TCP, OPC-UA and MQTT without disrupting PLC logic.
 
 INDUSTRIAL IOT & OT INTEGRATION 
 
@@ -2514,7 +2514,7 @@ REAL-TIME COPILOT LIVE
 
 # Enterprise Architecture & Governance | ProRack AI
 URL: https://prorack.ai/architecture.html
-Summary: ProRack AI Enterprise Architecture: Non-disruptive integration, source-level RBAC, immutable audit logging, human write boundaries, and on-premises OT edge security.
+Summary: ProRack AI architecture: non-disruptive integration, source-level RBAC, immutable audit logs, human write boundaries and on-premises OT edge security.
 
 DATA PLATFORM & GOVERNANCE 
 
@@ -2871,7 +2871,7 @@ LAB PILOT PLANNED
 
 ---
 
-# Pallet Racking Types Compared: Selective, VNA, Drive-In, Flow | ProRack AI
+# Pallet Racking Types: Selective, VNA, Drive-In & Flow | ProRack AI
 URL: https://prorack.ai/pallet-racking-types-compared.html
 Summary: Compare selective, wide-aisle, VNA, drive-in and pallet flow racking by pallet access, aisle width, storage density, stock rotation and handling equipment.
 
@@ -3020,7 +3020,7 @@ sales@prorack.ai ↗ +91 79658 51000 ↗
 
 ---
 
-# Rack-Supported vs Free-Standing Mezzanine: Which to Choose | ProRack AI
+# Rack-Supported vs Free-Standing Mezzanine: Which to Pick | ProRack AI
 URL: https://prorack.ai/rack-supported-vs-free-standing-mezzanine.html
 Summary: A rack-supported mezzanine uses the racking below as its structure; a free-standing (self-supporting) mezzanine has its own steel frame. Compare both.
 

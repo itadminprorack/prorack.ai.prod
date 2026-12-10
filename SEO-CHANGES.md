@@ -1,3 +1,40 @@
+# Bing Webmaster Tools review: 10 December 2026
+
+Site `https://prorack.ai/` is already verified in Bing Webmaster Tools (signed in with the IT admin Google account). Bing results also feed ChatGPT search and Microsoft Copilot.
+
+## What Bing Webmaster Tools shows
+
+| Report | Result | Meaning |
+| --- | --- | --- |
+| Search performance (since 23 Nov) | 28 clicks, 53 impressions, 52.8% CTR; homepage 39 impressions, company page 10, platform page 4 | Bing traffic is almost all brand searches. |
+| Brand queries | "prorack ai" avg position 2.8, "prorack" 4.3, "prorack storage solutions" 2.3, "prorack racking india" 1.0, "prorack.ai" 1.0 | Found for the brand, but not yet first for "prorack" or "prorack ai". |
+| Sitemaps | `sitemap.xml` read 5 Dec, Success, 22 URLs; resubmitted 10 Dec (now 23 URLs) | Working. |
+| Indexing (URL Inspection) | Homepage and selective pallet racking indexed with no SEO/GEO issues; mezzanine floors, multi-tier shelving, both comparison guides and the new guide are "Discovered but not crawled" | Bing knows the pages but has not fetched them yet. Live URL test on mezzanine floors: "URL can be indexed by Bing", no SEO/GEO issues, 2 markup types found. Nothing on the site blocks Bing. |
+| URL Submission | 16 URLs submitted 22–24 Nov; all 23 sitemap URLs submitted 10 Dec (100 per day quota) | Asks Bing to crawl the missing pages. |
+| Backlinks | No data | Bing sees no links from other sites. This is the main reason pages wait to be crawled and the brand is not yet first. |
+| Block URLs, crawl control | No blocks; default crawl rate | Correct. |
+| AI Performance (beta) | No data yet | Copilot citations will appear here once pages are indexed. |
+| Site Scan | Full scan of up to 100 pages started 10 Dec | Results are emailed to the IT admin mailbox. |
+| Keyword research | "warehouse racking": 1.7K Bing impressions in 3 months worldwide, 18 from India | Bing search volume in India is small; Bing matters mainly because it feeds ChatGPT and Copilot. |
+
+## Changes made from this data
+
+- Titles over Bing's 70-character limit shortened, keeping every keyword: pallet racking guide (74 to 66 characters), rack-supported vs free-standing guide (71 to 69).
+- Descriptions over Bing's 160-character limit shortened: architecture page (165 to 150), machines page (163 to 150).
+- Every indexable page now has one H1, alt text on every image, a language, a canonical link, `index, follow` with full snippets, and is under 70 KB.
+
+## Bing steps after each publish
+
+1. Run `npm run indexnow` (Bing, Yandex and other IndexNow engines get the changed URLs within minutes).
+2. In Bing Webmaster Tools, URL Inspection: inspect any new page and select Request indexing.
+3. Check Site Explorer and AI Performance monthly.
+
+## What only the owner can do for Bing (largest impact)
+
+1. **Bing Places for Business**: import the Google Business Profile (same name, address, phone, prorack.ai). Bing local results and Copilot use it.
+2. **Backlinks**: IndiaMART, TradeIndia, JustDial, LinkedIn company page, industry associations and customer case studies, each linking to https://prorack.ai. Bing currently sees none.
+3. **LinkedIn and YouTube activity**: Bing uses social signals more openly than Google.
+
 # Google Search Console review: 9 December 2026
 
 Property `sc-domain:prorack.ai` (Domain property, verified owner: the IT admin Google account), data to 7 December 2026.
