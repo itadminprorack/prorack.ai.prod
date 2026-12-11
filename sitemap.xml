@@ -194,6 +194,12 @@
     <image:image><image:loc>https://prorack.ai/assets/roshan-sudhir.webp</image:loc></image:image>
   </url>
   <url>
+    <loc>https://prorack.ai/privacy.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
     <loc>https://prorack.ai/platform.html</loc>
     <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>

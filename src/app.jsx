@@ -1321,6 +1321,7 @@ function setupEnquiryForm(){
         form.reset();
         show('Thank you. Your enquiry has reached our sales team and we will reply within one working day.', 'success');
         window.gtag?.('event','generate_lead',{method:'form'});
+        window.clarity?.('event','enquiry_submitted');
         return;
       }
       if(result.fallback === 'whatsapp' || response.status >= 500 || response.status === 429){
@@ -1333,7 +1334,7 @@ function setupEnquiryForm(){
       show(`Connection problem. <a href="${whatsappUrl(chatText)}" target="_blank" rel="noopener">Send your enquiry on WhatsApp</a> or call +91 79658 51000.`, 'warn');
     } finally { button.disabled = false; }
   });
-  document.querySelectorAll('a.whatsapp-enquiry, a[href^="https://wa.me/"]').forEach(a=>a.addEventListener('click',()=>window.gtag?.('event','generate_lead',{method:'whatsapp'})));
+  document.querySelectorAll('a.whatsapp-enquiry, a[href^="https://wa.me/"]').forEach(a=>a.addEventListener('click',()=>{window.gtag?.('event','generate_lead',{method:'whatsapp'});window.clarity?.('event','whatsapp_click');}));
 }
 
 document.addEventListener('DOMContentLoaded', () => {

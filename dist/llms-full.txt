@@ -3188,6 +3188,50 @@ ProRack engineers and installs warehouse racking projects across Telangana, Andh
 
 ---
 
+# Privacy Notice: Enquiries, RackBot and Analytics | ProRack AI
+URL: https://prorack.ai/privacy.html
+Summary: How ProRack Storage Solutions handles enquiry details, RackBot voice calls and website usage data collected with Microsoft Clarity on prorack.ai.
+
+Legal / Privacy
+
+## Privacy notice
+
+This notice explains what information prorack.ai collects, why, and the choices you have.
+
+Home / Privacy notice
+
+## Who we are
+
+prorack.ai is the website of ProRack Storage Solutions India Private Limited (ProRack AI), Dukes Industrial Park, Kodicherla Village, Kothur Mandal, Ranga Reddy District, Hyderabad, Telangana 509228, India. For any privacy question or request, email sales@prorack.ai .
+
+## Enquiries you send us
+
+When you use the enquiry form , we receive your name, company, work email, phone number, city, the storage system you are interested in and your requirement. The form sends these details by email to our sales team. We use them to reply to you, prepare layouts and quotations, and follow up on your project. We do not sell your details.
+
+## WhatsApp and RackBot
+
+If you choose to message us on WhatsApp, that conversation takes place on WhatsApp and is covered by WhatsApp's own privacy policy.
+RackBot's voice conversations are provided by Bolna, a voice AI service. When you start a voice call, your browser asks for permission to use your microphone, and your voice and the conversation are processed by Bolna to run the call. The microphone is used only during a call you start.
+
+## Website analytics with Microsoft Clarity
+
+We use Microsoft Clarity to understand how visitors use prorack.ai, so we can improve the website. Clarity records how you interact with our pages, such as clicks, scrolling, mouse movement and the pages you visit, along with your device, browser and approximate location. We see this as heatmaps, usage statistics and session replays.
+Text typed into our enquiry form is masked and is not recorded by Clarity.
+Clarity is provided by Microsoft. It collects this usage data with first-party and third-party cookies and similar technologies, and Microsoft may use it as described in the Microsoft Privacy Statement .
+
+## Cookies and your choices
+
+The ProRack website itself does not set cookies. Microsoft Clarity sets its own cookies, for example _clck and _clsk, to recognise repeat visits and group page views into sessions. You can block or delete cookies in your browser settings; the website still works without them.
+To ask what enquiry details we hold about you, or to have them corrected or deleted, email sales@prorack.ai .
+
+## Changes to this notice
+
+We will update this page if the way we handle information changes. The date below shows when it was last updated.
+
+Last updated 11 December 2026 .
+
+---
+
 # Connected Intelligence Layer | ProRack AI Platform
 URL: https://prorack.ai/platform.html
 Summary: Explore ProRack AI's Connected Intelligence Layer: non-disruptive integration across ERPNext, Tekla Structures, PowerFab, Microsoft 365, and machine PLCs.
