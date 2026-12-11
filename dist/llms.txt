@@ -105,6 +105,7 @@ Beyond the eight core families, ProRack supplies the following systems (full lis
 - [Execution](https://prorack.ai/execution.html): installation and MEP integration verticals
 - [Company](https://prorack.ai/company.html): heritage, leadership and engineering vision
 - [Contact](https://prorack.ai/contact.html): consultation and RFQ requests
+- [International projects](https://prorack.ai/international-projects.html): export projects made in Hyderabad; India is the main market, enquiries accepted from any country
 - [Digital Intelligence](https://prorack.ai/platform.html): the connected operations data layer
 - [Operations](https://prorack.ai/operations.html): project health and shop-floor execution visibility
 - [Copilot](https://prorack.ai/copilot.html): operational assistant demonstration
