@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <filter id="remove-paper" color-interpolation-filters="sRGB">
+    <!-- Fade the near-white JPEG matte while retaining the saturated mark. -->
+    <feColorMatrix type="matrix" values="
+      1  0  0  0  0
+      0  1  0  0  0
+      0  0  1  0  0
+     -3 -3 -3  0  8.8"/>
+    <feComposite in2="SourceGraphic" operator="in"/>
+  </filter>
+</svg>

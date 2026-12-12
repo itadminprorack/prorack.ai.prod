@@ -574,9 +574,9 @@ button {
   height: 38px;
   object-fit: contain;
   border-radius: var(--radius-sm);
-  background: #ffffff;
+  background: transparent;
   padding: 1px;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  filter: url("header-logo-filter.svg#remove-paper");
 }
 
 .nav-brand-text {
