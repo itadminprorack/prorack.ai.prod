@@ -16,7 +16,7 @@ const systems = [
     file: 'selective-pallet-racking.html', id: 'selective', num: '01', tag: '100% selectivity',
     name: 'Selective Pallet Racking',
     aka: "selective racking, adjustable pallet racking (APR), pallet racks, heavy-duty pallet racking, warehouse racks, industrial storage racks",
-    updated: '2026-12-10',
+    updated: '2026-12-12',
     title: 'Selective Pallet Racking Manufacturer, Hyderabad | ProRack AI',
     description: 'Selective pallet racking designed and manufactured in Hyderabad: bay loads up to 20,000 kg, beam pairs 1,000 to 4,500 kg, installed across India.',
     image: 'assets/editorial-photography/selective-pallet-racking.webp',
@@ -30,6 +30,7 @@ const systems = [
       ['What is the load capacity of selective pallet racking?', 'ProRack selective pallet racking is engineered for bay loads up to 20,000 kg, with beam pair capacities from 1,000 kg to 4,500 kg. The final capacity depends on the upright section, beam length, number of levels and floor slab, and is confirmed by project-specific design to EN 15512 and IS 800.'],
       ['How wide should the aisles be for selective pallet racking?', 'Aisle width is set by the forklift. Selective racking served by counterbalance and reach forklifts typically uses aisles of about 3.0 m to 3.8 m. If floor space is the constraint, very narrow-aisle racking can reduce aisles to about 1.5 m with turret trucks.'],
       ['Can selective pallet racking be reconfigured later?', 'Yes. Beam levels can be repositioned on standard 50 mm or 75 mm pitch increments and bays can be added. Any change to beam levels or loads should be checked against the load chart before use.'],
+      ['What is the price of pallet racking in India?', 'The price depends on the number of pallet positions, the height, beam and bay loads, the finish, accessories such as decking and column protectors, and installation. Comparing quotations by cost per usable pallet position is more useful than comparing totals. ProRack prepares quotations from your building drawings, pallet data and loads.'],
     ],
   },
   {
@@ -56,7 +57,7 @@ const systems = [
     file: 'vna-racking.html', id: 'vna', num: '03', tag: 'High-density VNA',
     name: 'Very Narrow-Aisle (VNA) Racking',
     aka: "narrow aisle racking, guided aisle pallet racking, VNA racks, high-bay narrow aisle racking",
-    updated: '2026-12-10',
+    updated: '2026-12-12',
     title: 'VNA Very Narrow Aisle Racking Manufacturer, Hyderabad | ProRack AI',
     description: 'Very narrow-aisle (VNA) racking with aisles down to 1.5 m and heights of 18 m and more, for 40% to 45% higher storage density. Made in Hyderabad.',
     image: 'assets/editorial-photography/narrow-aisle-multi-bay-racking.webp',
@@ -67,6 +68,7 @@ const systems = [
     choose: ['Land or building space is expensive', 'The building is tall and you want to use its full height', 'You need access to every pallet as well as high density', 'You are prepared to invest in guided VNA trucks'],
     alternatives: [['wide-aisle-racking.html', 'Wide-aisle racking', 'if you want to keep standard forklifts'], ['drive-in-racking.html', 'Drive-in racking', 'if you store large quantities of a few SKUs'], ['mezzanine-floors.html', 'Mezzanine floors', 'to add floor area for picking or offices'], ["asrs-racking.html","ASRS racking","for automated high-bay storage"]],
     faq: [
+      ['What does VNA mean in racking?', 'VNA stands for very narrow aisle. VNA racking is pallet racking with aisles of about 1.5 m, served by guided turret trucks or man-up order pickers instead of standard forklifts.'],
       ['How narrow can the aisles be in VNA racking?', 'VNA aisles can be reduced to about 1.5 m. The exact width depends on the pallet size, the VNA truck model and the guidance system, and is fixed during layout design.'],
       ['What floor is needed for VNA racking?', 'VNA trucks lift loads to great heights in narrow aisles, so the floor slab must be very flat and level along the truck wheel tracks. Floor flatness, slab capacity and guidance installation are checked as part of the design.'],
       ['How much more storage does VNA racking provide?', 'VNA layouts typically give about 40% to 45% higher storage density than conventional wide-aisle racking on the same footprint, while keeping direct access to every pallet.'],
@@ -161,7 +163,7 @@ const systems = [
     name: 'Mezzanine Floors and Platforms',
     aka: "mezzanine flooring, steel mezzanine, industrial mezzanine floor, warehouse mezzanine, structural mezzanine, storage platform",
     title: 'Mezzanine Floor Manufacturer in Hyderabad, India | ProRack AI',
-    updated: '2026-12-10',
+    updated: '2026-12-12',
     guide: ['rack-supported-vs-free-standing-mezzanine.html', 'Rack-supported vs free-standing mezzanine: which to choose'],
     description: 'Industrial mezzanine floors and rack-supported platforms with floor loads from 350 to 2,000 kg/m² and more, engineered in Tekla and RSTAB. Made in Hyderabad.',
     image: 'assets/editorial-photography/mezzanine-floors.webp',
@@ -172,9 +174,11 @@ const systems = [
     choose: ['You need more floor area but cannot extend the building', 'You want offices, packing or assembly above storage', 'The building has clear height above the working floor', 'You want space that can later be moved or extended'],
     alternatives: [['multi-tier-shelving.html', 'Multi-tier shelving', 'when the upper levels are only for picking aisles'], ['vna-racking.html', 'VNA racking', 'to use height for pallet storage'], ['selective-pallet-racking.html', 'Selective pallet racking', 'for pallet storage below the mezzanine'], ["rack-clad-buildings.html","Rack-clad buildings","when a new building will be designed around the storage"]],
     faq: [
+      ['What is a mezzanine floor?', 'A mezzanine floor is an intermediate floor built inside a building, between the main floor and the roof, to add usable floor area without extending the building. In warehouses and factories it is usually a structural steel platform used for storage, offices, packing or assembly.'],
       ['What floor loads can a ProRack mezzanine carry?', 'ProRack mezzanine floors are designed for floor loads from 350 kg/m² to 2,000 kg/m² and more. The design load is set from the intended use, such as offices, storage or machinery, and confirmed in the structural design.'],
       ['What is the difference between a free-standing and a rack-supported mezzanine?', 'A free-standing mezzanine, also called a self-supporting or structural steel mezzanine, has its own columns and beams and leaves an open floor below. A rack-supported mezzanine, also called a pallet rack mezzanine, uses the storage racking as its structure, which is efficient when the area below is used for racking.'],
       ['Do mezzanine floors need approvals?', 'Requirements vary by state and building use, so check with the local authority and fire consultant early. ProRack prepares the structural design and drawings in Tekla Structures and RSTAB as part of the project.'],
+      ['How much does a mezzanine floor cost per square foot in India?', 'The cost depends on the floor area, the design load, the height, the decking, stairs and handrails, fire requirements and installation. Because these change from project to project, a reliable price per square foot comes from a quotation based on your layout and loads. ProRack prepares quotations from your building drawings and intended use.'],
     ],
   },
   {
@@ -573,6 +577,10 @@ const systems = [
     ],
     "faq": [
       [
+        "What is the full form of ASRS?",
+        "ASRS stands for automated storage and retrieval system: racking served by machines such as stacker cranes or shuttles that store and retrieve pallets or totes without forklift drivers."
+      ],
+      [
         "What does ASRS stand for?",
         "ASRS stands for automated storage and retrieval system: racking combined with machines such as stacker cranes or shuttles, and control software, that store and retrieve goods without forklifts."
       ],
@@ -585,7 +593,7 @@ const systems = [
         "Cranes and shuttles run on rails fixed to the racking and position loads automatically, so small errors in straightness, level or alignment can stop the machines. The racking is therefore designed and installed to the tolerances set by the equipment."
       ]
     ],
-    "updated": "2026-12-10"
+    "updated": "2026-12-12"
   },
   {
     "file": "rack-clad-buildings.html",

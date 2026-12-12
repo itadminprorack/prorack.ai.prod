@@ -303,6 +303,129 @@ const guides = [
       ]
     ]
   },
+  {
+    // Added from the 12 Dec 2026 search list: "types of racking in warehouse", "types of storage racks",
+    // "what is warehouse racking", "racking vs shelving", "warehouse racks parts name", "godown racks", "heavy duty racks".
+    file: 'types-of-warehouse-racks.html',
+    published: '2026-12-12',
+    updated: '2026-12-12',
+    title: 'Types of Warehouse Racks and Storage Racks | ProRack AI',
+    h1: 'Types of warehouse racks and storage racks',
+    eyebrow: 'Buying guide / Rack types',
+    description: 'The main types of warehouse racks, storage racks and heavy-duty steel racks, what each one stores, the parts of a rack and how to choose one for your godown.',
+    image: 'assets/editorial-photography/wide-aisle-multi-bay-racking.webp',
+    alt: 'Rows of wide-aisle pallet racking in a warehouse',
+    answer: 'Warehouse racks fall into five main groups. Pallet racking stores loaded pallets handled by forklifts: selective, wide-aisle, VNA, double-deep, push-back, drive-in, pallet shuttle, flow, mobile and ASRS racking. Shelving stores cartons and parts picked by hand: long span, boltless, bin and multi-tier shelving. Cantilever racking stores pipes, steel sections and timber. Specialised racks store coils, sheets, dies, tyres and drums. Structural systems such as mezzanine floors and rack-clad buildings add floor area or form the building itself.',
+    table: {
+      title: 'Warehouse rack types at a glance',
+      caption: 'Indicative guide. The right type for a warehouse is confirmed by a site survey and project-specific design.',
+      head: ['Rack type', 'What it stores', 'Loaded by', 'Best for'],
+      rows: [
+        ['<a href="selective-pallet-racking.html">Selective pallet racking</a>', 'Pallets, every pallet directly accessible', 'Counterbalance and reach forklifts', 'Many SKUs, FMCG, retail distribution'],
+        ['<a href="wide-aisle-racking.html">Wide-aisle racking</a>', 'Pallets in long multi-bay runs', 'Counterbalance and reach forklifts, two-way traffic', '3PL and busy dispatch areas'],
+        ['<a href="vna-racking.html">VNA racking</a>', 'Pallets, every pallet directly accessible', 'Guided turret trucks or man-up order pickers', 'Tall buildings and expensive land'],
+        ['<a href="double-deep-racking.html">Double-deep racking</a>', 'Pallets two deep on each side of the aisle', 'Double-deep reach trucks', 'Two or more pallets per SKU'],
+        ['<a href="push-back-racking.html">Push-back racking</a>', 'Pallets 2 to 5 deep on carts or rollers', 'Standard forklifts from one aisle', 'Several pallets per SKU, last-in first-out'],
+        ['<a href="drive-in-racking.html">Drive-in and drive-through racking</a>', 'Pallets in lanes on rails', 'Forklifts driving into the lanes', 'Bulk stock of few SKUs, cold stores'],
+        ['<a href="pallet-shuttle-racking.html">Pallet shuttle racking</a>', 'Pallets in deep channels', 'Forklifts and battery-powered shuttles', 'Deep lanes, FIFO or LIFO, cold stores'],
+        ['<a href="flow-racking.html">Pallet and carton flow racking</a>', 'Pallets or cartons on roller lanes', 'Forklifts or by hand', 'Strict FIFO, perishables, fast picking'],
+        ['<a href="mobile-racking.html">Mobile racking and mobile compactors</a>', 'Pallets or shelves on moving bases', 'Forklifts or by hand', 'Maximum density with every pallet or shelf accessible'],
+        ['<a href="asrs-racking.html">ASRS racking</a>', 'Pallets or totes', 'Stacker cranes or shuttles', 'High throughput and long working hours'],
+        ['<a href="cold-storage-racking.html">Cold storage racking</a>', 'Pallets in chilled and frozen stores', 'Forklifts or shuttles', 'Cold stores and freezers'],
+        ['<a href="shelving-systems.html">Long span and boltless shelving</a>', 'Cartons, spares and parts', 'By hand', 'Hand-picked goods and small parts'],
+        ['<a href="multi-tier-shelving.html">Multi-tier shelving</a>', 'Small items on 2 to 4 picking levels', 'By hand from walkways', 'Spare parts, apparel, hardware'],
+        ['<a href="cantilever-racking.html">Cantilever racking</a>', 'Pipes, steel sections, timber and PVC', 'Forklifts, side loaders or cranes', 'Long and irregular goods'],
+        ['<a href="specialised-storage-racks.html">Specialised storage racks</a>', 'Coils, sheets, dies, tyres, drums and cable reels', 'Forklifts or cranes', 'One type of heavy or awkward load'],
+        ['<a href="stackable-nesting-racks.html">Stackable and nesting racks</a>', 'Goods in portable post pallets and stillages', 'Forklifts', 'Storage that moves with production'],
+        ['<a href="mezzanine-floors.html">Mezzanine floors</a>', 'A new floor for storage, offices or packing', 'Stairs and loading points', 'More floor area inside the same building'],
+        ['<a href="rack-clad-buildings.html">Rack-clad buildings</a>', 'The racking carries the roof and walls', 'Forklifts or automation', 'New tall, dense or automated warehouses'],
+      ],
+    },
+    sections: [
+      ['What is warehouse racking?', `<p>Warehouse racking is a steel structure that stores goods at height, so a warehouse uses its full volume and not only its floor. In India the same products are also called warehouse racks, storage racks, industrial racks, steel racks or godown racks.</p>
+      <p><strong>Racking or shelving?</strong> Racking usually means structures for pallets and heavy loads put away by forklifts. Shelving means storage that people load and pick by hand, such as cartons, spares and small parts. Many warehouses use both: pallet racking for full pallets and <a href="shelving-systems.html">shelving</a> or <a href="multi-tier-shelving.html">multi-tier shelving</a> for picking.</p>`],
+      ['Parts of a pallet rack', `<ul>
+        <li><strong>Upright frames:</strong> two steel columns joined by bracing. They carry the load of every level down to the floor.</li>
+        <li><strong>Beams:</strong> horizontal pairs that hold the pallets. They hook into the uprights and are held by safety locks, and their levels can be moved.</li>
+        <li><strong>Base plates and anchors:</strong> spread the load onto the floor slab and fix the frames in place.</li>
+        <li><strong>Decking and pallet supports:</strong> mesh or steel decks for goods that are not on a standard pallet.</li>
+        <li><strong>Row spacers:</strong> join back-to-back rows of racking.</li>
+        <li><strong>Protection:</strong> column protectors and rack end barriers that take forklift knocks.</li>
+        <li><strong>Load sign:</strong> shows the safe load of each beam level and bay.</li>
+      </ul>
+      <p>For sizes and capacities, see <a class="line-link" href="pallet-rack-sizes-load-capacity.html">pallet rack sizes and load capacity</a>.</p>`],
+      ['Heavy-duty, medium-duty and light-duty racks', `<p><strong>Heavy-duty racks</strong> are pallet racking and cantilever racking built for forklift loads. ProRack <a href="selective-pallet-racking.html">selective pallet racking</a> is engineered for bay loads up to 20,000 kg with beam pairs from 1,000 kg to 4,500 kg, and <a href="cantilever-racking.html">cantilever</a> arms carry 250 kg to 2,500 kg and more. <strong>Medium-duty racks</strong> such as long span shelving carry cartons and spares loaded by hand. <strong>Light-duty</strong> boltless shelving suits lighter goods and quick assembly.</p>
+      <p>Whatever the type, the safe load of a rack is the figure on its load sign, worked out in the design for that layout.</p>`],
+      ['How to choose the right type', `<ol>
+        <li><strong>What do you store?</strong> Pallets point to pallet racking, cartons and parts to shelving, long goods to cantilever racking, and coils or dies to specialised racks.</li>
+        <li><strong>How many SKUs, and how many pallets of each?</strong> Many SKUs suit selective or VNA racking; few SKUs with many pallets suit drive-in, push-back or pallet shuttle racking.</li>
+        <li><strong>How must stock rotate?</strong> Expiry dates and batches favour flow or drive-through racking for first-in, first-out.</li>
+        <li><strong>What forklifts do you use?</strong> Standard counterbalance and reach trucks, double-deep reach trucks or guided VNA trucks each lead to a different layout.</li>
+        <li><strong>How tall is the building, and how strong is the floor?</strong> Height and the floor slab set how high the racking can go.</li>
+      </ol>
+      <p>Compare the pallet systems side by side in <a class="line-link" href="pallet-racking-types-compared.html">pallet racking types compared</a>, or read <a class="line-link" href="best-storage-solutions-india.html">how to choose the best storage solutions in India</a>.</p>`],
+      ['Who makes these racks', '<p>ProRack Storage Solutions India Pvt. Ltd. (ProRack AI) designs, manufactures and installs the racking and storage systems in this guide, from selective pallet racking and shelving to mezzanine floors, and engineers the racking for ASRS and rack-clad buildings. It is based in Hyderabad, Telangana, and installs across India. <a class="line-link" href="solutions.html">See all storage systems</a> or <a class="line-link" href="contact.html">ask an engineer which type fits your warehouse</a>.</p>'],
+    ],
+    faq: [
+      ['What are the types of racks used in a warehouse?', 'The main types are pallet racking for forklift-loaded pallets (selective, wide-aisle, VNA, double-deep, push-back, drive-in, pallet shuttle, flow, mobile and ASRS racking), shelving for hand-picked goods (long span, boltless and multi-tier shelving), cantilever racking for long goods, specialised racks for coils, sheets, dies, tyres and drums, and structural systems such as mezzanine floors and rack-clad buildings.'],
+      ['What is the difference between racking and shelving?', 'Racking usually stores pallets and heavy loads that forklifts put away and retrieve. Shelving stores cartons, spares and small parts that people load and pick by hand. Many warehouses use pallet racking for full pallets and shelving or multi-tier shelving for picking.'],
+      ['What are heavy-duty racks?', 'Heavy-duty racks are steel racks built for forklift loads, mainly pallet racking and cantilever racking. ProRack selective pallet racking is engineered for bay loads up to 20,000 kg with beam pairs from 1,000 kg to 4,500 kg. The safe load of each bay is shown on its load sign.'],
+      ['What are godown racks?', 'Godown racks is a common Indian name for warehouse storage racks. The same systems apply: pallet racking for goods on pallets, long span shelving for cartons and spares, and cantilever racks for long items. The right type depends on what the godown stores and how goods are loaded.'],
+      ['What are the parts of a warehouse rack?', 'A pallet rack is made of upright frames, pairs of beams with safety locks, base plates and floor anchors, decking or pallet supports where needed, row spacers between back-to-back rows, protection such as column protectors and rack end barriers, and a load sign that shows the safe load.'],
+      ['Which rack is best for a warehouse?', 'It depends on what you store. Selective pallet racking suits many SKUs on pallets, drive-in, push-back and pallet shuttle racking suit many pallets of a few SKUs, VNA and mobile racking add density with access to every pallet, and shelving suits goods picked by hand. Many warehouses combine two or three types.'],
+      ['Does ProRack make all these types of racks?', 'Yes. ProRack designs, manufactures and installs the racking and storage systems in this guide, from selective pallet racking and shelving to mezzanine floors, and engineers the racking for ASRS and rack-clad buildings. It is based in Hyderabad, Telangana, and installs across India.'],
+    ],
+  },
+  {
+    // Added from the 12 Dec 2026 search list: "pallet rack load capacity", "pallet racking dimensions",
+    // "standard pallet size india", "rack beam sizes", "how much weight can a rack hold", "how to calculate pallet positions".
+    file: 'pallet-rack-sizes-load-capacity.html',
+    published: '2026-12-12',
+    updated: '2026-12-12',
+    title: 'Pallet Rack Sizes and Load Capacity Guide | ProRack AI',
+    h1: 'Pallet rack sizes, dimensions and load capacity',
+    eyebrow: 'Buying guide / Sizes and loads',
+    description: 'How pallet rack sizes and load capacity are worked out: pallet sizes used in India, beam and bay loads, aisle widths, rack heights and pallet positions.',
+    image: 'assets/editorial-photography/selective-pallet-racking.webp',
+    alt: 'Selective pallet racking with blue uprights and orange beams',
+    answer: 'A pallet rack is sized from your pallet and its load. The pallet width sets the beam length, its depth sets the frame depth, its height sets the beam levels and its weight sets the beam and upright capacity. ProRack selective pallet racking uses beam pairs rated from 1,000 kg to 4,500 kg and bay loads up to 20,000 kg, with aisles of about 3.0 to 3.8 m for counterbalance and reach forklifts, or about 1.5 m for VNA trucks. Final sizes and the load sign for each bay come from project-specific design to EN 15512 and IS 800.',
+    table: {
+      title: 'What sets each dimension of a pallet rack',
+      caption: 'Indicative guide. ProRack figures are from its published system pages; every layout is confirmed by project-specific design.',
+      head: ['Dimension', 'What sets it', 'ProRack figure or rule'],
+      rows: [
+        ['Beam length', 'Pallet width, pallets per level and the clearances between them', 'Set in design, usually for two or three pallets per level'],
+        ['Beam capacity', 'Total weight of the pallets on one level', '1,000 kg to 4,500 kg per beam pair'],
+        ['Bay load', 'All the levels of one bay together', 'Up to 20,000 kg per bay'],
+        ['Frame depth', 'Pallet depth, so the pallet rests across the front and rear beams', 'Set from your pallet in design'],
+        ['Beam levels', 'Pallet height plus lifting clearance', 'Adjustable on 50 mm or 75 mm pitch'],
+        ['Rack height', 'Building clear height, forklift lift height and sprinklers', 'VNA layouts use heights of 18 m and more'],
+        ['Aisle width', 'Forklift type and pallet size', '3.0 to 3.8 m for counterbalance and reach trucks; about 1.5 m for VNA'],
+        ['Floor', 'Point loads from the base plates', 'Slab checked in the structural design'],
+      ],
+    },
+    sections: [
+      ['Pallet sizes used in India', '<p>Many Indian warehouses use 1200 &times; 1000 mm or 1200 &times; 800 mm pallets, but sizes vary by industry and customer. Measure your own pallets, including any load that overhangs them, and weigh the heaviest loaded pallet you will store. Racking can take mixed pallet sizes when the beam lengths and frame depths are chosen for them.</p>'],
+      ['How to work out the load per level and per bay', `<ol>
+        <li><strong>Load per beam level</strong> = weight of the heaviest loaded pallet &times; pallets on that level. Two pallets of 1,000 kg each need a beam pair rated for at least 2,000 kg.</li>
+        <li><strong>Bay load</strong> = the total of all levels in the bay, which the upright frames carry to the floor.</li>
+        <li><strong>Use the heaviest pallet</strong> you will actually store, not the average.</li>
+      </ol>
+      <p>The rated capacity is the figure on the load sign for that bay. Moving beam levels or storing heavier pallets needs a check against the load chart first.</p>`],
+      ['How many pallets fit in your warehouse', `<p><strong>Pallet positions = bays &times; beam levels &times; pallets per level</strong>, plus the floor level if pallets also stand on the floor under the first beam. How many bays fit depends on the rows and aisles the building allows, which the forklift decides.</p>
+      <p>A <a href="vna-racking.html">VNA layout</a> fits about 40% to 45% more pallets than a conventional wide-aisle layout, and <a href="drive-in-racking.html">drive-in racking</a> about 60% to 80% more than selective racking, with less access to each pallet. Send your building drawing and pallet details and ProRack engineers will draw the layout and count the positions. <a class="line-link" href="contact.html">Request a layout</a></p>`],
+      ['Load signs, damage and inspections', '<p>Every bay should show its load sign. A bent upright or beam carries less than its rating, so damage from forklift impacts should be reported and checked before the bay is loaded again. ProRack&#8217;s installation team, SmartFit Solutions, carries out rack audits, including for racking from other suppliers. See <a class="line-link" href="execution.html">installation and integration</a>.</p>'],
+    ],
+    faq: [
+      ['What is the standard pallet size in India?', 'There is no single size for every industry, but many Indian warehouses use 1200 × 1000 mm or 1200 × 800 mm pallets. Design the racking from your own pallets and the heaviest loaded pallet you will store.'],
+      ['How much weight can a pallet rack hold?', 'It depends on the uprights, beams, number of levels and floor slab. ProRack selective pallet racking is engineered for bay loads up to 20,000 kg, with beam pairs from 1,000 kg to 4,500 kg. The safe load for each bay is shown on its load sign.'],
+      ['How do I work out the beam capacity I need?', 'Multiply the weight of the heaviest loaded pallet by the number of pallets on that beam level. For example, two pallets of 1,000 kg each need a beam pair rated for at least 2,000 kg.'],
+      ['How many pallets fit on one beam level?', 'Most pallet racking bays are designed for two or three pallets per beam level. The beam length is set from the pallet width, the number of pallets and the clearances between them.'],
+      ['How do I calculate the number of pallet positions in a warehouse?', 'Multiply the number of bays by the beam levels in each bay and the pallets on each level, then add any floor-level positions. The number of bays depends on the rows and aisles that fit the building and the forklift.'],
+      ['What aisle width does pallet racking need?', 'Selective and wide-aisle racking served by counterbalance and reach forklifts typically uses aisles of about 3.0 to 3.8 m. Very narrow-aisle (VNA) racking reduces aisles to about 1.5 m with guided turret trucks.'],
+      ['How high can pallet racking be?', 'The height is set by the building clear height, the forklift lift height, sprinkler clearances, the loads and the floor slab. VNA layouts can use building heights of 18 m and more.'],
+    ],
+  },
 ];
 
 const base = fs.readFileSync('solutions.html', 'utf8');
