@@ -2489,6 +2489,12 @@ Questions
 
 ## Long Span, Boltless and Heavy-Duty Shelving FAQs
 
+What is a slotted angle rack?
+A slotted angle rack is shelving made from L-shaped steel angles punched with slots, with steel shelf panels bolted on at the heights needed. It is used for light and medium loads in offices, shops, stores and small godowns. Boltless and long span shelving serve the same uses with faster assembly and, for long span shelving, wider and heavier shelves.
+
+What is the difference between slotted angle racks and boltless shelving?
+Slotted angle racks are assembled with nuts and bolts through slots in steel angles, so changing a shelf height means unbolting it. Boltless shelving locks together without nuts and bolts, so it assembles and adjusts faster. Long span shelving uses beams between upright frames to carry wider, heavier shelves. ProRack designs and makes boltless, long span and heavy-duty shelving in Hyderabad.
+
 What is the difference between long span and boltless shelving?
 Long span shelving uses beams between upright frames to carry wide shelves for cartons and medium-duty goods. Boltless shelving locks together without nuts and bolts and is used for lighter loads and fast assembly. Both have adjustable shelf levels.
 
@@ -2498,7 +2504,7 @@ Capacity depends on the shelving type, shelf width, decking and number of levels
 Can shelving be turned into a multi-tier system later?
 Yes, if it is planned for. Shelving designed as the base of a multi-tier system has uprights and connections sized to carry walkways and the upper levels. Adding levels to existing shelving needs a structural check first.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
 Discuss your long span, boltless and heavy-duty shelving project
 
@@ -4692,7 +4698,7 @@ Rack-clad buildings The racking carries the roof and walls Forklifts or automati
 
 ## What is warehouse racking?
 
-Warehouse racking is a steel structure that stores goods at height, so a warehouse uses its full volume and not only its floor. In India the same products are also called warehouse racks, storage racks, industrial racks, steel racks or godown racks.
+Warehouse racking is a steel structure that stores goods at height, so a warehouse uses its full volume and not only its floor. In India the same products are also called warehouse racks, storage racks, industrial racks, steel racks, iron racks or godown racks.
 
 Racking or shelving? Racking usually means structures for pallets and heavy loads put away by forklifts. Shelving means storage that people load and pick by hand, such as cartons, spares and small parts. Many warehouses use both: pallet racking for full pallets and shelving or multi-tier shelving for picking.
 
@@ -4716,7 +4722,7 @@ For sizes and capacities, see pallet rack sizes and load capacity .
 
 ## Heavy-duty, medium-duty and light-duty racks
 
-Heavy-duty racks are pallet racking and cantilever racking built for forklift loads. ProRack selective pallet racking is engineered for bay loads up to 20,000 kg with beam pairs from 1,000 kg to 4,500 kg, and cantilever arms carry 250 kg to 2,500 kg and more. Medium-duty racks such as long span shelving carry cartons and spares loaded by hand. Light-duty boltless shelving suits lighter goods and quick assembly.
+Heavy-duty racks are pallet racking and cantilever racking built for forklift loads. ProRack selective pallet racking is engineered for bay loads up to 20,000 kg with beam pairs from 1,000 kg to 4,500 kg, and cantilever arms carry 250 kg to 2,500 kg and more. Medium-duty racks such as long span shelving carry cartons and spares loaded by hand. Light-duty racks such as boltless shelving and slotted angle racks suit lighter goods.
 
 Whatever the type, the safe load of a rack is the figure on its load sign, worked out in the design for that layout.
 

@@ -831,6 +831,14 @@ const systems = [
     ],
     "faq": [
       [
+        "What is a slotted angle rack?",
+        "A slotted angle rack is shelving made from L-shaped steel angles punched with slots, with steel shelf panels bolted on at the heights needed. It is used for light and medium loads in offices, shops, stores and small godowns. Boltless and long span shelving serve the same uses with faster assembly and, for long span shelving, wider and heavier shelves."
+      ],
+      [
+        "What is the difference between slotted angle racks and boltless shelving?",
+        "Slotted angle racks are assembled with nuts and bolts through slots in steel angles, so changing a shelf height means unbolting it. Boltless shelving locks together without nuts and bolts, so it assembles and adjusts faster. Long span shelving uses beams between upright frames to carry wider, heavier shelves. ProRack designs and makes boltless, long span and heavy-duty shelving in Hyderabad."
+      ],
+      [
         "What is the difference between long span and boltless shelving?",
         "Long span shelving uses beams between upright frames to carry wide shelves for cartons and medium-duty goods. Boltless shelving locks together without nuts and bolts and is used for lighter loads and fast assembly. Both have adjustable shelf levels."
       ],
@@ -843,7 +851,7 @@ const systems = [
         "Yes, if it is planned for. Shelving designed as the base of a multi-tier system has uprights and connections sized to carry walkways and the upper levels. Adding levels to existing shelving needs a structural check first."
       ]
     ],
-    "updated": "2026-12-10"
+    "updated": "2026-12-12"
   },
   {
     "file": "specialised-storage-racks.html",

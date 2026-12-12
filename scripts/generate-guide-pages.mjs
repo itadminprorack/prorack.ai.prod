@@ -342,7 +342,7 @@ const guides = [
       ],
     },
     sections: [
-      ['What is warehouse racking?', `<p>Warehouse racking is a steel structure that stores goods at height, so a warehouse uses its full volume and not only its floor. In India the same products are also called warehouse racks, storage racks, industrial racks, steel racks or godown racks.</p>
+      ['What is warehouse racking?', `<p>Warehouse racking is a steel structure that stores goods at height, so a warehouse uses its full volume and not only its floor. In India the same products are also called warehouse racks, storage racks, industrial racks, steel racks, iron racks or godown racks.</p>
       <p><strong>Racking or shelving?</strong> Racking usually means structures for pallets and heavy loads put away by forklifts. Shelving means storage that people load and pick by hand, such as cartons, spares and small parts. Many warehouses use both: pallet racking for full pallets and <a href="shelving-systems.html">shelving</a> or <a href="multi-tier-shelving.html">multi-tier shelving</a> for picking.</p>`],
       ['Parts of a pallet rack', `<ul>
         <li><strong>Upright frames:</strong> two steel columns joined by bracing. They carry the load of every level down to the floor.</li>
@@ -354,7 +354,7 @@ const guides = [
         <li><strong>Load sign:</strong> shows the safe load of each beam level and bay.</li>
       </ul>
       <p>For sizes and capacities, see <a class="line-link" href="pallet-rack-sizes-load-capacity.html">pallet rack sizes and load capacity</a>.</p>`],
-      ['Heavy-duty, medium-duty and light-duty racks', `<p><strong>Heavy-duty racks</strong> are pallet racking and cantilever racking built for forklift loads. ProRack <a href="selective-pallet-racking.html">selective pallet racking</a> is engineered for bay loads up to 20,000 kg with beam pairs from 1,000 kg to 4,500 kg, and <a href="cantilever-racking.html">cantilever</a> arms carry 250 kg to 2,500 kg and more. <strong>Medium-duty racks</strong> such as long span shelving carry cartons and spares loaded by hand. <strong>Light-duty</strong> boltless shelving suits lighter goods and quick assembly.</p>
+      ['Heavy-duty, medium-duty and light-duty racks', `<p><strong>Heavy-duty racks</strong> are pallet racking and cantilever racking built for forklift loads. ProRack <a href="selective-pallet-racking.html">selective pallet racking</a> is engineered for bay loads up to 20,000 kg with beam pairs from 1,000 kg to 4,500 kg, and <a href="cantilever-racking.html">cantilever</a> arms carry 250 kg to 2,500 kg and more. <strong>Medium-duty racks</strong> such as long span shelving carry cartons and spares loaded by hand. <strong>Light-duty racks</strong> such as boltless shelving and <a href="shelving-systems.html">slotted angle racks</a> suit lighter goods.</p>
       <p>Whatever the type, the safe load of a rack is the figure on its load sign, worked out in the design for that layout.</p>`],
       ['How to choose the right type', `<ol>
         <li><strong>What do you store?</strong> Pallets point to pallet racking, cartons and parts to shelving, long goods to cantilever racking, and coils or dies to specialised racks.</li>
