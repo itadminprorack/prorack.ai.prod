@@ -10,7 +10,7 @@
 
 - **ProRack AI** (website: https://prorack.ai) is the brand of **ProRack Storage Solutions India Private Limited**, a warehouse racking company in Hyderabad, Telangana, India. "ProRack", "ProRack AI" and "ProRack Storage Solutions" refer to the same company. The name is sometimes written as "Pro Rack" or "Pro Racks".
 - Key company facts in one table: https://prorack.ai/company.html#at-a-glance
-- The company is a member of the **ProRack AI Group** (also referred to as **ProRack Global**).
+- The company is part of **ProRack Global**, an integrated warehouse infrastructure company. Storage is what ProRack makes; warehouse infrastructure is what ProRack Global builds.
 - It is **not** connected with unrelated products sold under the ProRack name, such as rack-mount equipment cases, vehicle roof or bike racks, garage wall storage or server cabinets.
 - The only official website is https://prorack.ai. Older preview copies hosted on netlify.app have been retired and are not official.
 - Full page text for AI systems: https://prorack.ai/llms-full.txt
@@ -24,7 +24,7 @@
 - **Phone**: +91 79658 51000
 - **Email**: sales@prorack.ai
 - **Managing Director**: Roshan Sudhir (20+ years in warehouse storage and structural engineering)
-- **Heritage**: built on Silver Lining Storage Solutions, the warehouse storage business of Mangal Industries, part of the Amara Raja Group
+- **Heritage**: built on Silver Lining Storage Solutions
 - **Group Chief Operating Officer, ProRack Global**: Niket Sherlekar
 - **Director**: Girish Annath, leading the HR function
 - **VP, Sales & Marketing**: Kshitij Salve
@@ -213,10 +213,10 @@ Engineered racking, shelving and structural storage. From the first layout to ma
 ↗ 02 / Execution
 
 ## SmartFit
-Surveying, installation and site coordination. Turning engineering intent into a working facility.
+Surveying, installation, relocation, dismantling and retrofitting. Turning engineering intent into a working facility.
 ↗ 03 / Integration
 
-## ProMec
+## Promech
 Fire safety, HVAC, electrical and material handling. Connecting the infrastructure around your storage.
 ↗
 
@@ -249,7 +249,37 @@ Storage solutions across India
 
 ProRack designs, manufactures and installs racking and storage systems, including heavy-duty steel warehouse racks, pallet racks and industrial storage racks, for warehouses, godowns, factories and cold stores across India. See the types of warehouse racks , or read how to choose the best storage solutions in India .
 
-Selective pallet racking · Wide-aisle racking · VNA racking · Double-deep racking · Push-back racking · Drive-in racking · Pallet shuttle racking · Pallet and carton flow racking · Mobile racking and compactors · ASRS racking · Rack-clad buildings · Cold storage racking · Mezzanine floors · Multi-tier shelving · Long span and boltless shelving · Cantilever racking · Coil, sheet, tyre and die racks · Stackable and collapsible racks
+ProRack Storage Solutions is part of ProRack Global, an integrated warehouse infrastructure company. More than racking, we engineer storage solutions around storage capacity, accessibility, material handling, scalability and operational efficiency. Storage is what we make. Warehouse infrastructure is what ProRack Global builds.
+
+Pallet racking: Selective · Double-deep · VNA · Drive-in · Mobile pallet racking and compactors · Wide-aisle · Push-back · Cold storage racking
+
+Shelving and picking: Heavy-duty, bolt-free and long span shelving · Multi-tier shelving · Carton, bin and pallet flow racking
+
+Automated and high-density storage: ASRS, stacker crane and mini load · RF shuttle and pallet shuttle racking
+
+Mezzanine and specialised solutions: Mezzanine floors · Multi-tier mezzanine · Cantilever racking · Rack-supported warehouses · Coil, sheet, tyre and die racks · Stackable and collapsible racks
+
+
+## Industries we serve
+
+Automotive · Logistics and 3PL · E-commerce and retail · Food and beverage · Pharmaceuticals and chemicals · Manufacturing · Cold storage · Archival records management
+
+
+## From requirement to solution
+
+
+
+- Understand: we understand your products, storage requirements, space and operational needs.
+
+
+- Engineer: our team develops the right storage layout and solution.
+
+
+- Deliver: we coordinate manufacturing, project execution and installation.
+
+
+- Evolve: solutions adapt as your business and storage requirements change.
+
 
 
 
@@ -483,7 +513,7 @@ Discuss an automated system ↗
 
 ## Find the right fit.
 
-The complete range of racking, shelving, automation-ready, specialised storage and flooring systems we supply. Configurations, loads and suitability are confirmed by our engineers for each project.
+Every warehouse has different products, capacities, workflows and constraints. Our portfolio combines proven storage systems with engineered solutions designed to make the best use of available space. The complete range of racking, shelving, automation-ready, specialised storage and flooring systems we supply. Configurations, loads and suitability are confirmed by our engineers for each project.
 
 A / 5 systems
 
@@ -507,21 +537,25 @@ B / 4 systems
 
 - Pallet Flow / Gravity Flow Racking Gravity roller lanes that keep pallets in FIFO order.
 
-- Radio Shuttle / Pallet Shuttle Racking A remote-controlled shuttle moves pallets in deep lanes.
+- RF Shuttle / Radio Shuttle Racking A remote-controlled shuttle moves pallets in deep lanes.
 
-- Mobile Pallet Racking Racks on moving bases that open an aisle only where needed.
+- Mobile Pallet Racking Motorised racks move sideways to open an access aisle only where needed.
 
-C / 10 systems
+C / 12 systems
 
 ## Shelving and multi-tier solutions
 
+- Heavy-Duty Shelving For medium-to-heavy goods and mixed palletised and non-palletised storage.
+
 - Long Span Shelving Manual storage for cartons, parts and medium-duty goods.
 
-- Boltless Shelving Modular light and medium-duty shelving, assembled without bolts.
+- Bolt-Free (Boltless) Shelving Flexible, scalable shelving for light-duty and spare-parts storage, assembled without bolts.
 
-- Carton Flow Racking Gravity-fed carton lanes for fast picking.
+- Carton & Bin Flow Racking Gravity-based storage designed for efficient picking and FIFO operations.
 
 - Multi-Tier Shelving Shelving built over several levels with walkways and stairs.
+
+- Multi-Tier Mezzanine Multiple storage levels that multiply usable storage space.
 
 - Bin Shelving / Small Parts Racking Organised storage for small components and bins.
 
@@ -539,13 +573,13 @@ D / 8 systems
 
 ## Automation-compatible racking
 
-- Unit Load ASRS Crane-based automated pallet storage.
+- Stacker Crane ASRS (Unit Load) Crane-based automated pallet storage.
 
 - Mini Load ASRS Automated storage for totes and cartons.
 
 - Four-Way Shuttle ASRS Pallet shuttles that travel in four directions.
 
-- Multi-Shuttle ASRS High-throughput shuttle storage for totes.
+- ASRS Shuttle / Multi-Shuttle ASRS High-throughput shuttle storage for totes.
 
 - Cube-Based Storage Systems Dense bin grids served by robots.
 
@@ -553,13 +587,13 @@ D / 8 systems
 
 - Vertical Carousel Systems Rotating carriers that bring goods to the operator.
 
-- Rack-Supported Buildings / Clad-Rack Warehouses The rack structure carries the building cladding and roof.
+- Rack-Supported Warehouses / Clad-Rack Buildings The rack structure carries the building cladding and roof.
 
 E / 18 systems
 
 ## Industrial and specialised storage
 
-- Cantilever Racking Long goods such as pipes, steel sections and timber.
+- Cantilever Racking Long, bulky goods such as pipes, tubes, sheets, boards, steel sections and timber.
 
 - Vertical Storage Racking Upright storage for bars and profiles.
 
@@ -712,6 +746,24 @@ How it works
 Upright frames are connected by pairs of horizontal beams, and each pallet rests across one beam pair. Because every pallet faces an aisle, any pallet can be put away or retrieved without moving another one.
 
 Beam levels can be moved as the inventory profile changes, and the system can be extended bay by bay. Safety accessories such as column protectors, rack end barriers and mesh decking are specified with the layout.
+
+Key benefits
+
+## Maximum accessibility for diverse inventory.
+
+An ideal solution for warehouses with a wide range of fast-moving SKUs, providing direct access to individual pallets while allowing flexible configuration.
+
+- 100% SKU accessibility
+
+- Easy stock rotation
+
+- Adjustable beam levels
+
+- Easy to reconfigure or relocate
+
+- Good storage density
+
+Best suited for: High throughput, Multiple SKUs, Flexible storage requirements.
 
 Is it the right fit?
 
@@ -885,7 +937,7 @@ Standard counterbalance forklifts and reach trucks. The exact aisle width is set
 Who is wide-aisle racking best suited for?
 It suits 3PL fulfilment centres, general warehousing and heavy machinery spares, where many forklift movements happen at the same time and throughput matters more than maximum density.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
 Discuss your wide-aisle multi-bay racking project
 
@@ -945,6 +997,22 @@ How it works
 Aisles are reduced to little more than the width of the pallet, and specialised turret trucks lift and turn the load inside the aisle. The trucks are guided by a wire in the floor or by rails, so they run safely close to the racking.
 
 Because VNA trucks reach great heights in a narrow aisle, the floor slab must be very flat and the racking, truck and building are designed together.
+
+Key benefits
+
+## More storage in less floor space.
+
+VNA systems use narrow aisles to maximise storage capacity while maintaining access to individual SKUs.
+
+- High storage density
+
+- 100% SKU accessibility
+
+- Better utilisation of vertical space
+
+- Scalable configuration
+
+- Suitable for demanding loads
 
 Is it the right fit?
 
@@ -1063,6 +1131,12 @@ Instead of beams, pallets rest on continuous rails on each side of a lane. The f
 
 In drive-in racking the lane is entered from one side only, so the last pallet in is the first out. Drive-through racking is open at both ends, so pallets are loaded on one side and picked from the other.
 
+Key benefits
+
+## High-density storage for high-volume inventory.
+
+Designed around the accumulation principle, drive-in racking is suited to storing large volumes of fewer SKUs while making efficient use of available space.
+
 Is it the right fit?
 
 ## When to choose drive-in / drive-through racking
@@ -1118,7 +1192,7 @@ Yes. Cold stores are expensive to build and run per cubic metre, and drive-in ra
 What are the limitations of drive-in racking?
 Only the pallet at the front of each lane is accessible, so it suits few SKUs with many pallets each. Forklift drivers work inside the racking, so guidance channels, upright guards and operator training are important.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
 Discuss your drive-in / drive-through racking project
 
@@ -1176,6 +1250,12 @@ How it works
 The shelving uprights carry the walkways of the upper levels, so one structure provides both storage and access floors. Pickers walk the aisles on each level and send goods down through chutes or lifts.
 
 Stairs, gates, handrails and toe boards are designed in from the start, and sprinkler integration is coordinated with the fire design for the building.
+
+Key benefits
+
+## Create multiple storage levels and make better use of warehouse height.
+
+A multi-tier mezzanine multiplies usable storage space by creating multiple levels within the same building.
 
 Is it the right fit?
 
@@ -1235,7 +1315,7 @@ ProRack multi-tier shelving is typically built with 2 to 4 picking levels. The n
 How is fire safety handled in multi-tier shelving?
 Walkway decking, handrails, toe boards and stairs are designed in, and sprinkler integration is coordinated with the building fire design. Local fire regulations should be confirmed early in the project.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
 Discuss your multi-tier shelving project
 
@@ -1292,6 +1372,12 @@ Vertical columns stand on bases, and arms project from the columns to carry the 
 
 Arm length, arm capacity and column spacing are chosen from the longest, heaviest and most flexible item stored, so loads rest on enough arms not to sag.
 
+Key benefits
+
+## Designed for long, bulky and irregularly shaped goods.
+
+Cantilever racking stores goods such as pipes, tubes, sheets and boards.
+
 Is it the right fit?
 
 ## When to choose cantilever racking
@@ -1347,7 +1433,7 @@ ProRack cantilever arms are designed for 250 kg to 2,500 kg and more per arm. Th
 Should cantilever racking be single-sided or double-sided?
 Single-sided cantilever racking stands against a wall and is loaded from one side. Double-sided racking stands in the middle of the floor and is loaded from both sides, giving more capacity per column.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
 Discuss your cantilever racking project
 
@@ -1359,26 +1445,26 @@ sales@prorack.ai ↗ +91 79658 51000 ↗
 
 ---
 
-# Pallet and Carton Flow Racking (FIFO) Manufacturer | ProRack AI
+# Pallet, Carton and Bin Flow Racking (FIFO) | ProRack AI
 URL: https://prorack.ai/flow-racking.html
 Summary: Gravity pallet and carton flow racking for strict first-in, first-out stock rotation, with brake rollers and end stops. Designed and made in Hyderabad.
 
 System 07 / FIFO dynamic flow
 
-## Pallet and Carton Flow Racking
+## Pallet, Carton and Bin Flow Racking
 
 Flow racking uses gently inclined roller lanes so that pallets or cartons loaded at the back move by gravity to the picking face at the front. It gives strict first-in, first-out stock rotation and separates replenishment from picking.
 
-Also called: gravity flow racking, FIFO racking, pallet live storage, carton live storage, roller racking.
+Also called: bin flow racking, gravity flow racking, FIFO racking, pallet live storage, carton live storage, roller racking.
 
 Request a layout and quotation
 All storage systems
 
-Home / Solutions / Pallet and Carton Flow Racking
+Home / Solutions / Pallet, Carton and Bin Flow Racking
 
 At a glance
 
-## Pallet and Carton Flow Racking specifications
+## Pallet, Carton and Bin Flow Racking specifications
 
 Indicative specifications. Final capacities and configurations are confirmed by project-specific structural design to EN 15512 and IS 800.
 
@@ -1396,19 +1482,25 @@ Design codes EN 15512, IS 800 and IS 1893 seismic checks
 
 Manufactured in Hyderabad, Telangana, India; installed across India
 
-Pallet and Carton Flow Racking by ProRack AI
+Pallet, Carton and Bin Flow Racking by ProRack AI
 
 How it works
 
-## How pallet and carton flow racking works
+## How pallet, carton and bin flow racking works
 
 Each lane is a slightly inclined bed of rollers. Pallets or cartons are loaded at the upper end and roll forward until they reach the front, where they are picked. When one is removed, the next moves forward.
 
 Brake rollers control the speed of loaded pallets, and separators at the picking end take the pressure of the lane off the front pallet so it can be lifted safely.
 
+Key benefits
+
+## Gravity-based storage for efficient picking and FIFO operations.
+
+Carton and bin flow racking is part of the ProRack shelving and picking range, and pallet flow racking applies the same gravity principle to full pallets.
+
 Is it the right fit?
 
-## When to choose pallet and carton flow racking
+## When to choose pallet, carton and bin flow racking
 
 - Products have expiry dates or batches
 
@@ -1450,7 +1542,7 @@ ProRack reviews the requirement, prepares a layout and structural design in Tekl
 
 Questions
 
-## Pallet and Carton Flow Racking FAQs
+## Pallet, Carton and Bin Flow Racking FAQs
 
 How does pallet flow racking work?
 Pallets are loaded at the back of an inclined roller lane and move forward by gravity to the picking face. Brake rollers control the speed and separators at the front protect the operator when the first pallet is removed.
@@ -1461,9 +1553,9 @@ Pallet flow racking moves full pallets for bulk picking or dispatch. Carton flow
 What are the requirements for flow racking to work reliably?
 Flow lanes need pallets or cartons of consistent size, weight and base quality, because damaged or irregular pallets can stop in the lane. Load details are reviewed during design so the rollers and brakes suit the actual goods.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
-Discuss your pallet and carton flow racking project
+Discuss your pallet, carton and bin flow racking project
 
 ## Let's make
 space work.
@@ -1514,13 +1606,19 @@ Mezzanine Floors and Platforms by ProRack AI
 
 How it works
 
-## How mezzanine floors and platforms works
+## How mezzanine floors and platforms work
 
 Columns and beams carry a new floor at an intermediate height in the building. A free-standing mezzanine has its own steel frame, while a rack-supported mezzanine uses the racking below as its structure.
 
 Stairs, handrails, gates and loading points are designed with the floor. Column positions are coordinated with the slab, the racking below and the material flow.
 
 Buying guide: Rack-supported vs free-standing mezzanine: which to choose
+
+Key benefits
+
+## Create additional storage or operational space within existing buildings.
+
+A multi-tier mezzanine multiplies usable storage space by creating multiple levels.
 
 Is it the right fit?
 
@@ -1644,6 +1742,14 @@ Two runs of standard pallet racking stand one behind the other, and the reach tr
 
 Because the rear pallet is reached through the front position, each two-deep location usually holds the same SKU. Rack alignment, beam heights and pallet quality are checked during design so the telescopic forks enter cleanly.
 
+Key benefits
+
+## Higher density without compromising flexibility.
+
+Designed for higher storage-density requirements, double-deep racking uses two rack bays to increase the rack-to-aisle ratio.
+
+Best suited for: Medium SKU volumes, Higher storage density, Cold storage applications.
+
 Is it the right fit?
 
 ## When to choose double-deep pallet racking
@@ -1697,7 +1803,7 @@ A double-deep reach truck, or another truck with telescopic or pantograph forks 
 What is the difference between double-deep and selective racking?
 Selective racking is one pallet deep, so every pallet is directly accessible. Double-deep racking is two pallets deep, which removes aisles and adds positions but gives direct access only to the front pallet. It suits operations with at least two pallets per SKU.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
 Discuss your double-deep pallet racking project
 
@@ -1811,7 +1917,7 @@ Push-back racking is last-in, first-out, because pallets are loaded and picked f
 What is the difference between push-back and drive-in racking?
 In drive-in racking the forklift drives into the lane. In push-back racking the forklift stays in the aisle and the pallets move on carts or rollers, which is faster, reduces rack damage and allows a different SKU in each lane.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
 Discuss your push-back racking project
 
@@ -1823,7 +1929,7 @@ sales@prorack.ai ↗ +91 79658 51000 ↗
 
 ---
 
-# Radio Shuttle and Pallet Shuttle Racking System | ProRack AI
+# Radio Shuttle (RF Shuttle) Pallet Racking | ProRack AI
 URL: https://prorack.ai/pallet-shuttle-racking.html
 Summary: Pallet shuttle (radio shuttle) racking: a battery shuttle moves pallets in deep lanes, FIFO or LIFO, for cold stores and bulk stock. Designed in Hyderabad.
 
@@ -1871,6 +1977,12 @@ How it works
 Pallets rest on rails in long channels. The forklift sets the shuttle in a channel and places pallets at the entrance; the shuttle lifts each pallet slightly, carries it along the channel and sets it down at the next free position. To retrieve, the shuttle brings pallets back to the face.
 
 Because forklifts never drive into the racking, damage is reduced and the forklift keeps working while the shuttle moves pallets. ProRack designs the racking structure, rail tolerances and channel layout to suit the shuttle model selected for the project.
+
+Key benefits
+
+## RF shuttle racking for high-density storage.
+
+RF shuttle racking is part of the ProRack automated and high-density storage range, alongside ASRS shuttle, stacker crane ASRS and mini load ASRS.
 
 Is it the right fit?
 
@@ -1925,7 +2037,7 @@ Yes. Shuttle racking is widely used in chilled and frozen stores because it pack
 Is pallet shuttle racking FIFO or LIFO?
 Either. With loading at one end and picking at the other it is first-in, first-out; with loading and picking at the same end it is last-in, first-out. The choice is made during layout design.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
 Discuss your pallet shuttle racking project
 
@@ -1943,7 +2055,7 @@ Summary: Mobile pallet racking and mobile shelving (compactors) on moving bases 
 
 System 12 / Movable-base storage
 
-## Mobile Racking and Mobile Shelving
+## Mobile Pallet Racking and Mobile Shelving
 
 Mobile racking places pallet racking or shelving on bases that move along rails in the floor. Instead of an aisle between every pair of rows, the rows close together and a single aisle opens where it is needed, so much more storage fits on the same floor area. Mobile shelving, often called a mobile compactor, applies the same idea to shelving for files, spares and small goods.
 
@@ -1952,11 +2064,11 @@ Also called: mobile racks, mobile compactor, compactor storage, mobile shelving 
 Request a layout and quotation
 All storage systems
 
-Home / Solutions / Mobile Racking and Mobile Shelving
+Home / Solutions / Mobile Pallet Racking and Mobile Shelving
 
 At a glance
 
-## Mobile Racking and Mobile Shelving specifications
+## Mobile Pallet Racking and Mobile Shelving specifications
 
 Indicative specifications. Final capacities and configurations are confirmed by project-specific structural design to EN 15512 and IS 800.
 
@@ -1980,15 +2092,21 @@ Illustration: racking installation and levelling
 
 How it works
 
-## How mobile racking and mobile shelving works
+## How mobile pallet racking and mobile shelving works
 
 Each row of racking or shelving sits on a base with wheels running on floor rails. On a motorised system the operator selects an aisle and the bases move apart to open it; on mobile shelving a handle or crank moves the units. All other aisles stay closed.
 
 Because the whole storage block moves, the floor, rails and anchoring are designed together with the racking. Motorised pallet systems include safety devices that stop movement when a person or object is detected in the aisle.
 
+Key benefits
+
+## High-density storage with controlled access.
+
+Motorised rack systems move laterally to create access aisles only when required, helping maximise storage capacity while retaining SKU selectivity. Mobile shelving also suits archival records management.
+
 Is it the right fit?
 
-## When to choose mobile racking and mobile shelving
+## When to choose mobile pallet racking and mobile shelving
 
 - Floor space is limited or expensive, as in cold stores
 
@@ -2028,7 +2146,7 @@ ProRack reviews the requirement, prepares a layout and structural design in Tekl
 
 Questions
 
-## Mobile Racking and Mobile Shelving FAQs
+## Mobile Pallet Racking and Mobile Shelving FAQs
 
 What is a mobile compactor storage system?
 A mobile compactor is shelving mounted on bases that move on floor rails. The shelves close together when not in use and open one aisle at a time, so the same room holds far more shelving than with fixed aisles. It is common for files, records, spares and small parts.
@@ -2039,9 +2157,9 @@ Mobile pallet racking suits chilled and frozen stores, where refrigerated space 
 Does mobile racking need a special floor?
 Yes. The bases run on rails fixed in or on the floor slab, and the floor must be level and strong enough for the moving load. Rail installation and floor checks are part of the design.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
-Discuss your mobile racking and mobile shelving project
+Discuss your mobile pallet racking and mobile shelving project
 
 ## Let's make
 space work.
@@ -2051,26 +2169,26 @@ sales@prorack.ai ↗ +91 79658 51000 ↗
 
 ---
 
-# ASRS Racking and Automated Storage Systems, India | ProRack AI
+# ASRS: Automated Storage and Retrieval Systems | ProRack AI
 URL: https://prorack.ai/asrs-racking.html
 Summary: Racking for automated storage and retrieval systems (ASRS): unit load and mini load cranes, pallet and four-way shuttles and VLMs. Engineered in Hyderabad.
 
 System 13 / Automation-ready structure
 
-## ASRS Racking and Automated Storage
+## ASRS Automated Storage and Retrieval Systems
 
 An automated storage and retrieval system (ASRS) stores and retrieves goods with machines such as stacker cranes or shuttles, controlled by software, instead of forklifts. The racking is the structure the machines run in, and it must be built to much tighter tolerances than manual racking. ProRack engineers automation-compatible racking for unit load, mini load, shuttle and vertical storage systems, with equipment and integration confirmed during engineering.
 
-Also called: automated storage and retrieval system, AS/RS, automated warehouse racking, stacker crane racking, shuttle ASRS.
+Also called: automated storage and retrieval system, AS/RS, stacker crane ASRS, mini load ASRS, ASRS shuttle, automated warehouse racking, stacker crane racking, shuttle ASRS.
 
 Request a layout and quotation
 All storage systems
 
-Home / Solutions / ASRS Racking and Automated Storage
+Home / Solutions / ASRS Automated Storage and Retrieval Systems
 
 At a glance
 
-## ASRS Racking and Automated Storage specifications
+## ASRS Automated Storage and Retrieval Systems specifications
 
 Indicative specifications. Final capacities and configurations are confirmed by project-specific structural design to EN 15512 and IS 800.
 
@@ -2094,15 +2212,33 @@ AI-generated concept: automated high-bay storage
 
 How it works
 
-## How ASRS racking and automated storage works
+## How ASRS automated storage and retrieval systems work
 
 In an ASRS the racking, the handling machines and the control software work as one system. Cranes or shuttles move along rails fixed to the racking and floor, so the structure is designed to the deflection and alignment limits of the machines as well as to the loads.
 
 Racking for automated systems can also carry the roof and walls in a rack-clad building. ProRack prepares the structural design in Tekla Structures and RSTAB and coordinates the interfaces with the automation equipment selected for the project.
 
+Key benefits
+
+## When space and throughput matter most.
+
+Automated storage systems combine racking, material-handling equipment and control systems to automatically store and retrieve goods with precision and speed. Other solutions include RF shuttle racking, ASRS shuttle, stacker crane ASRS and mini load ASRS.
+
+- High storage density
+
+- Increased throughput
+
+- Improved picking accuracy
+
+- Real-time inventory control
+
+- Reduced manual handling
+
+- Improved operational safety
+
 Is it the right fit?
 
-## When to choose ASRS racking and automated storage
+## When to choose ASRS automated storage and retrieval systems
 
 - Throughput is high and runs over long hours
 
@@ -2142,7 +2278,7 @@ ProRack reviews the requirement, prepares a layout and structural design in Tekl
 
 Questions
 
-## ASRS Racking and Automated Storage FAQs
+## ASRS Automated Storage and Retrieval Systems FAQs
 
 What is the full form of ASRS?
 ASRS stands for automated storage and retrieval system: racking served by machines such as stacker cranes or shuttles that store and retrieve pallets or totes without forklift drivers.
@@ -2158,7 +2294,7 @@ Cranes and shuttles run on rails fixed to the racking and position loads automat
 
 Last updated 12 December 2026 by the ProRack engineering team.
 
-Discuss your ASRS racking and automated storage project
+Discuss your ASRS automated storage and retrieval systems project
 
 ## Let's make
 space work.
@@ -2168,26 +2304,26 @@ sales@prorack.ai ↗ +91 79658 51000 ↗
 
 ---
 
-# Rack-Clad Warehouse Buildings (Rack-Supported) | ProRack AI
+# Rack-Supported Warehouse and Rack-Clad Building | ProRack AI
 URL: https://prorack.ai/rack-clad-buildings.html
 Summary: Rack-clad (rack-supported) warehouse buildings: the racking carries the roof and wall cladding, for high-bay, automated and cold storage. Engineered in India.
 
 System 14 / Racking as the building
 
-## Rack-Clad Buildings
+## Rack-Supported Warehouses
 
 A rack-clad building, also called a rack-supported building, is a warehouse in which the racking is the building structure: the roof and wall cladding are fixed directly to the racking, with no separate steel building frame. It suits tall, dense storage such as automated high-bay stores and cold stores. ProRack coordinates rack-clad projects from engineering through fabrication and erection.
 
-Also called: rack-supported building, clad-rack warehouse, rack building, high-bay rack-clad store.
+Also called: rack-clad building, rack-supported building, clad-rack warehouse, rack building, high-bay rack-clad store.
 
 Request a layout and quotation
 All storage systems
 
-Home / Solutions / Rack-Clad Buildings
+Home / Solutions / Rack-Supported Warehouses
 
 At a glance
 
-## Rack-Clad Buildings specifications
+## Rack-Supported Warehouses specifications
 
 Indicative specifications. Final capacities and configurations are confirmed by project-specific structural design to EN 15512, IS 800 and IS 875.
 
@@ -2211,15 +2347,21 @@ AI-generated concept: high-bay storage of the kind often built as a rack-clad bu
 
 How it works
 
-## How rack-clad buildings works
+## How rack-supported warehouses work
 
 In a conventional warehouse, racking stands inside a separate steel building. In a rack-clad building the racking columns and bracing are designed to carry the roof, wall cladding, wind and seismic loads as well as the stored goods, so one structure does both jobs.
 
 Because storage and building are designed together, rack-clad buildings suit automated systems and cold stores, where height and density matter most. The design is prepared in Tekla Structures and RSTAB and coordinated with the cladding, fire protection and automation interfaces.
 
+Key benefits
+
+## Integrate the racking structure into the building itself.
+
+Rack-supported warehouses use the racking as the building structure for highly dense storage applications.
+
 Is it the right fit?
 
-## When to choose rack-clad buildings
+## When to choose rack-supported warehouses
 
 - You are planning a new building around a storage system
 
@@ -2259,7 +2401,7 @@ ProRack reviews the requirement, prepares a layout and structural design in Tekl
 
 Questions
 
-## Rack-Clad Buildings FAQs
+## Rack-Supported Warehouses FAQs
 
 What is a rack-clad building?
 It is a warehouse where the storage racking also forms the building structure. The roof and walls are fixed to the racking, so there is no separate building frame.
@@ -2270,9 +2412,9 @@ In a conventional warehouse the racking is free-standing inside a separate build
 Do rack-clad buildings need approvals?
 Yes. A rack-clad building is a building, so it needs the same planning, structural and fire approvals as any warehouse. Requirements vary by state, so check with the local authority and fire consultant early.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
-Discuss your rack-clad buildings project
+Discuss your rack-supported warehouses project
 
 ## Let's make
 space work.
@@ -2384,7 +2526,7 @@ The racking is designed for the low temperature and humid conditions of the stor
 How do you keep FIFO in a cold store?
 Drive-through racking, pallet flow racking and FIFO shuttle channels load from one side and pick from the other, so the oldest pallet leaves first. Selective racking with good warehouse software also supports FIFO.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
 Discuss your cold storage racking project
 
@@ -2402,20 +2544,20 @@ Summary: Long span, boltless and heavy-duty shelving and small parts racking for
 
 System 16 / Hand-loaded storage
 
-## Long Span, Boltless and Heavy-Duty Shelving
+## Heavy-Duty, Bolt-Free and Long Span Shelving
 
 Shelving is storage for goods that are loaded and picked by hand rather than by forklift. Long span shelving uses beams and decks for cartons and medium-duty goods, boltless shelving assembles without bolts for light and medium loads, and bin or small parts racking organises components in bins. ProRack designs and makes shelving in Hyderabad and can build it into multi-tier systems.
 
-Also called: industrial shelving, storage racks, warehouse shelving, long span racks, boltless racks, rivet shelving, small parts racks, bin racks.
+Also called: bolt-free shelving, boltless shelving, industrial shelving, storage racks, warehouse shelving, long span racks, boltless racks, rivet shelving, small parts racks, bin racks.
 
 Request a layout and quotation
 All storage systems
 
-Home / Solutions / Long Span, Boltless and Heavy-Duty Shelving
+Home / Solutions / Heavy-Duty, Bolt-Free and Long Span Shelving
 
 At a glance
 
-## Long Span, Boltless and Heavy-Duty Shelving specifications
+## Heavy-Duty, Bolt-Free and Long Span Shelving specifications
 
 Indicative specifications. Final capacities and configurations are confirmed by project-specific structural design to IS 800.
 
@@ -2439,15 +2581,29 @@ Illustration: shelving with bins and cartons
 
 How it works
 
-## How long span, boltless and heavy-duty shelving works
+## How heavy-duty, bolt-free and long span shelving works
 
 Upright frames carry beams or shelf panels at adjustable heights, and decks are chosen for the load and the goods. Shelving is sized by the load per shelf and the number of levels a person can reach, with steps or a ladder for the top level.
 
 When the building is tall, shelving can be stacked into multi-tier systems with walkways and stairs, or combined with carton flow racking for fast picking faces.
 
+Key benefits
+
+## Efficient storage for manual operations.
+
+ProRack shelving solutions address applications ranging from light-duty parts storage to multi-level picking and high-volume manual operations.
+
+- Heavy-duty shelving: for medium-to-heavy goods and mixed palletised and non-palletised storage
+
+- Bolt-free shelving: flexible, scalable shelving for light-duty and spare-parts storage
+
+- Carton and bin flow racking: gravity-based storage designed for efficient picking and FIFO operations
+
+- Multi-tier shelving: multiple storage levels that make better use of warehouse height
+
 Is it the right fit?
 
-## When to choose long span, boltless and heavy-duty shelving
+## When to choose heavy-duty, bolt-free and long span shelving
 
 - Goods are picked by hand, not by forklift
 
@@ -2487,7 +2643,7 @@ ProRack reviews the requirement, prepares a layout and structural design in Tekl
 
 Questions
 
-## Long Span, Boltless and Heavy-Duty Shelving FAQs
+## Heavy-Duty, Bolt-Free and Long Span Shelving FAQs
 
 What is a slotted angle rack?
 A slotted angle rack is shelving made from L-shaped steel angles punched with slots, with steel shelf panels bolted on at the heights needed. It is used for light and medium loads in offices, shops, stores and small godowns. Boltless and long span shelving serve the same uses with faster assembly and, for long span shelving, wider and heavier shelves.
@@ -2506,7 +2662,7 @@ Yes, if it is planned for. Shelving designed as the base of a multi-tier system 
 
 Last updated 12 December 2026 by the ProRack engineering team.
 
-Discuss your long span, boltless and heavy-duty shelving project
+Discuss your heavy-duty, bolt-free and long span shelving project
 
 ## Let's make
 space work.
@@ -2559,7 +2715,7 @@ Illustration: long-goods and carton storage
 
 How it works
 
-## How specialised industrial storage racks works
+## How specialised industrial storage racks work
 
 Each rack starts from the load: its shape, weight, how often it moves and whether it is handled by forklift, crane or hand. Coils rest in cradles or on arms, sheets slide out on roll-out drawers for crane picking, dies sit on pull-out shelves, and cable drums turn on spindles for dispensing.
 
@@ -2618,7 +2774,7 @@ Sheet metal racks and die racks use roll-out or pull-out shelves so an overhead 
 Can ProRack design racks for tyres and cable drums?
 Yes. Tyre racks are sized for the tyre diameters stored, and cable drum racks use spindles or cradles so cable can be dispensed directly from the rack. Capacities are confirmed by design for each project.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
 Discuss your specialised industrial storage racks project
 
@@ -2673,7 +2829,7 @@ Illustration: planning a storage layout
 
 How it works
 
-## How stackable, nesting and collapsible racks works
+## How stackable, nesting and collapsible racks work
 
 Each rack has its own base and posts, so loaded racks can be lifted by forklift and stacked on top of each other, with location cups or pins keeping the stack aligned. When empty, nesting racks slide together and collapsible racks fold down, so they take a fraction of the space for storage or return transport.
 
@@ -2732,7 +2888,7 @@ Collapsible rack pallets, also called foldable or collapsible racks, carry parts
 How high can stackable racks be stacked?
 It depends on the load, the rack design and the floor. Each design has a rated stacking height, and racks should only be stacked on level, sound floors with loads within their rating.
 
-Last updated 10 December 2026 by the ProRack engineering team.
+Last updated 12 December 2026 by the ProRack engineering team.
 
 Discuss your stackable, nesting and collapsible racks project
 
@@ -2827,7 +2983,7 @@ Call us
 
 # Warehouse Installation & MEP Integration | ProRack AI
 URL: https://prorack.ai/execution.html
-Summary: Three specialist verticals covering racking manufacture, SmartFit site installation, and ProMec fire, HVAC, electrical and security integration.
+Summary: Three specialist verticals covering racking manufacture, SmartFit site installation, and Promech fire, HVAC, electrical and security integration.
 
 TURNKEY WAREHOUSE EXECUTION
 
@@ -2880,7 +3036,7 @@ Book Installation Audit →
 
 VERTICAL 03 // BEYOND RACK & PEB
 
-## ProMec Integration Services
+## Promech Solutions Services
 
 Our vertical for warehouse systems beyond the Rack and PEB, covering Fire & Life Safety, HVAC & Environmental Control, Material Handling & Automation, Electrical & Lighting, and Security & Monitoring.
 
@@ -2936,7 +3092,7 @@ COMPANY & LEADERSHIP
 ## About ProRack
 Built on experience. Moving forward.
 
-ProRack Storage Solutions India Pvt. Ltd. is part of the ProRack AI Group. We engineer warehouse storage systems, building on the legacy of Silver Lining Storage Solutions.
+ProRack Storage Solutions India Pvt. Ltd. is part of ProRack Global, an integrated warehouse infrastructure company. We bring an established storage-solutions business, built on the expertise of the Silver Lining Storage Solutions brand, together with the capabilities and ambition of ProRack Global. The experience remains. The possibilities are expanding.
 
 Our Heritage & Story ↓
 Connect With Leadership
@@ -2958,9 +3114,11 @@ OUR HERITAGE & FOUNDATION
 ##
 Warehouse Racking Built Around Your Operation
 
-ProRack Storage Solutions India Pvt. Ltd. is a warehouse engineering and storage solutions company within the ProRack AI Group. The business builds on the legacy of Silver Lining Storage Solutions, the warehouse storage business of Mangal Industries, part of the Amara Raja Group.
+ProRack Storage Solutions India Pvt. Ltd. is a warehouse engineering and storage solutions company within ProRack Global. The business builds on the legacy of Silver Lining Storage Solutions. Today, as part of ProRack Global, that foundation is being taken forward with a broader vision for warehouse infrastructure.
 
 As we take ownership of this legacy, we are developing the business with a focus on accountability, transparency and AI integration across warehouse engineering and project delivery.
+
+Our manufacturing capabilities include modern roll-forming and powder-coating lines, with high-strength steel used in the manufacture of storage systems. Quality checks are carried out through the manufacturing process to ensure consistency and reliability.
 
 "We design every warehouse solution around the customer's operational requirements, storage profile, material-handling systems, available space, and future growth trajectory."
 
@@ -2988,7 +3146,7 @@ Clear direction.
 Roshan Sudhir Managing Director / 20+ years of industrial experience Engineering, manufacturing
 and delivery. Together.
 Managing Director Roshan Sudhir brings over 20 years of hands-on leadership across warehouse, manufacturing and heavy industrial infrastructure projects. Roshan leads ProRack's engineering team and coordinates the design and delivery of storage installations.
-Under his leadership, ProRack AI has integrated engineering design, specialised site installation through SmartFit Solutions, and warehouse MEP infrastructure through ProMec Integration to coordinate the work across each project.
+Under his leadership, ProRack AI has integrated engineering design, specialised site installation through SmartFit Solutions, and warehouse MEP infrastructure through Promech Solutions to coordinate the work across each project.
 
 - 01
 
@@ -3051,13 +3209,13 @@ Corporate Identity & Headquarters
 
 Official Brand Identity
 ProRack Storage Solutions India Pvt. Ltd.
-Operating under ProRack AI Group. Headquartered in Hyderabad, Telangana, delivering pan-India and international racking solutions.
+Part of ProRack Global. Headquartered in Hyderabad, Telangana, delivering pan-India and international racking solutions.
 
 Corporate Entity
 
 ProRack Storage Solutions India Private Limited
 
-A member company of ProRack AI Group
+Part of ProRack Global
 
 Company Address
 
@@ -3085,9 +3243,9 @@ CIN U28162TS2026PTC213625
 
 GSTIN 36AAQCP8832L1ZL
 
-Group A member company of the ProRack AI Group, also known as ProRack Global. Group businesses include SmartFit Solutions (surveying and site installation) and ProMec Integration (fire safety, HVAC, electrical and material-handling infrastructure).
+Group Part of ProRack Global, an integrated warehouse infrastructure company. Group businesses include SmartFit Solutions (surveying, installation, relocation, dismantling and retrofitting) and Promech Solutions (fire safety, HVAC, electrical and material-handling infrastructure).
 
-Heritage Builds on Silver Lining Storage Solutions, the warehouse storage business of Mangal Industries, part of the Amara Raja Group.
+Heritage Builds on Silver Lining Storage Solutions.
 
 What we do Design, manufacture and install warehouse racking, shelving, mezzanine floors and rack-clad structures. See the full range of storage systems .
 
@@ -3112,16 +3270,16 @@ About ProRack
 ## Company questions
 
 Who owns and runs ProRack AI?
-ProRack AI is the brand of ProRack Storage Solutions India Private Limited, a member company of the ProRack AI Group. The company is led by Managing Director Roshan Sudhir, with Niket Sherlekar as Group Chief Operating Officer, Girish Annath as Director, Kshitij Salve as VP, Sales and Marketing, and Prajakta Roshan as Administration Head.
+ProRack AI is the brand of ProRack Storage Solutions India Private Limited, part of ProRack Global. The company is led by Managing Director Roshan Sudhir, with Niket Sherlekar as Group Chief Operating Officer, Girish Annath as Director, Kshitij Salve as VP, Sales and Marketing, and Prajakta Roshan as Administration Head.
 
 What is the relationship between ProRack and Silver Lining Storage Solutions?
-ProRack Storage Solutions builds on the legacy of Silver Lining Storage Solutions, the warehouse storage business of Mangal Industries, part of the Amara Raja Group.
+ProRack Storage Solutions builds on the legacy of Silver Lining Storage Solutions.
 
 Where is ProRack Storage Solutions located?
 ProRack Storage Solutions is located at C/o Dukes Industrial Park, Kodicherla Village, Kothur Mandal, Ranga Reddy District, Hyderabad, Telangana 509228, India. The company serves warehousing and manufacturing hubs across India and supports Middle East export projects.
 
 Which ProRack businesses deliver warehouse projects?
-ProRack Storage Solutions designs and manufactures racking, shelving, mezzanines and rack-clad structures. SmartFit Solutions handles surveying and site installation, and ProMec Integration covers fire safety, HVAC, electrical and material-handling infrastructure.
+ProRack Storage Solutions designs and manufactures racking, shelving, mezzanines and rack-clad structures. SmartFit Solutions handles surveying, installation, relocation, dismantling and retrofitting, and Promech Solutions covers fire safety, HVAC, electrical and material-handling infrastructure.
 
 Careers / Build with us
 
@@ -3206,7 +3364,7 @@ Stackable / Nesting / Collapsible Racks, Stillages
 Industrial Mezzanine Floor / Platform
 ASRS & Automated Shuttle System
 SmartFit Installation Audit (Existing Racking)
-ProMec MEP & In-Rack Fire Protection
+Promech MEP & In-Rack Fire Protection
 
 City / Location
 
@@ -4594,7 +4752,7 @@ ProRack Storage Solutions India Pvt. Ltd., the company behind ProRack AI, is a w
 
 - Installation: SmartFit Solutions crews with laser plumb alignment and anchor pull-out tests, plus rack audits for racking from any supplier. Installation and integration
 
-- Building services: ProMec integration for fire safety, HVAC, lighting and automation around the racking.
+- Building services: Promech Solutions integration for fire safety, HVAC, lighting and automation around the racking.
 
 We do not publish ratings we cannot verify. Ask us for references from projects like yours, and read independent reviews before you decide. About ProRack
 

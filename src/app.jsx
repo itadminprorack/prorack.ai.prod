@@ -133,7 +133,7 @@ const MEGA_MENUS = {
     { heading: 'Assurance', links: [['IIT-Powai design validation (planned)','engineering.html#iit-powai']] },
   ]},
   execution: { title: 'Execution & installation', blurb: 'Three specialist verticals that take a project from manufacture to handover.', image: 'assets/editorial-photography/group-project-delivery.webp', groups: [
-    { heading: 'Delivery verticals', links: [['ProRack Storage Solutions','execution.html#storage'],['SmartFit installation','execution.html#smartfit'],['ProMec MEP integration','execution.html#promech'],['All verticals','execution.html#verticals']] },
+    { heading: 'Delivery verticals', links: [['ProRack Storage Solutions','execution.html#storage'],['SmartFit installation','execution.html#smartfit'],['Promech MEP integration','execution.html#promech'],['All verticals','execution.html#verticals']] },
   ]},
   platform: { title: 'Digital intelligence', blurb: 'The connected data layer across projects, shop floor and machines.', image: 'assets/editorial-photography/platform-project-control.webp', groups: [
     { heading: 'Platform', links: [['Platform overview','platform.html'],['Operations','operations.html'],['Machines','machines.html']] },
@@ -180,7 +180,7 @@ function GlobalHeader({ activePage }) {
     { title: 'Planned IIT-Powai Structural Design Validation', category: 'Engineering', href: 'engineering.html#iit-powai' },
     { title: '3 Specialist Execution Verticals', category: 'Execution', href: 'execution.html' },
     { title: 'SmartFit Turnkey Installation', category: 'Execution', href: 'execution.html#smartfit' },
-    { title: 'ProMec MEP, HVAC & Fire Safety', category: 'Execution', href: 'execution.html#promech' },
+    { title: 'Promech MEP, HVAC & Fire Safety', category: 'Execution', href: 'execution.html#promech' },
     { title: 'Silver Lining Storage Solutions Heritage', category: 'Company', href: 'company.html#heritage' },
     { title: 'MD Roshan Sudhir (20+ Years Leadership)', category: 'Company', href: 'company.html#leadership' },
     { title: 'Request Engineering RFQ / Contact', category: 'Contact', href: 'contact.html' },

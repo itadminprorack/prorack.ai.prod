@@ -14,6 +14,7 @@ const esc = s => s.replace(/&(?!amp;|lt;|gt;|quot;|#)/g, '&amp;').replace(/</g, 
 const systems = [
   {
     file: 'selective-pallet-racking.html', id: 'selective', num: '01', tag: '100% selectivity',
+    official: {"line":"Maximum accessibility for diverse inventory.","text":"An ideal solution for warehouses with a wide range of fast-moving SKUs, providing direct access to individual pallets while allowing flexible configuration.","benefits":["100% SKU accessibility","Easy stock rotation","Adjustable beam levels","Easy to reconfigure or relocate","Good storage density"],"bestFor":["High throughput","Multiple SKUs","Flexible storage requirements"]},
     name: 'Selective Pallet Racking',
     aka: "selective racking, adjustable pallet racking (APR), pallet racks, heavy-duty pallet racking, warehouse racks, industrial storage racks",
     updated: '2026-12-12',
@@ -37,7 +38,7 @@ const systems = [
     file: 'wide-aisle-racking.html', id: 'wide-aisle', num: '02', tag: 'Multi-bay storage',
     name: 'Wide-Aisle Multi-Bay Racking',
     aka: "conventional pallet racking, standard aisle pallet racking, wide aisle racks",
-    updated: '2026-12-10',
+    updated: '2026-12-12',
     title: 'Wide-Aisle Pallet Racks Manufacturer, Hyderabad | ProRack AI',
     description: 'Wide-aisle multi-bay pallet racking for high-throughput warehouses: 3.0 to 3.8 m aisles for counterbalance and reach forklifts. Made in Hyderabad.',
     image: 'assets/editorial-photography/wide-aisle-multi-bay-racking.webp',
@@ -55,6 +56,7 @@ const systems = [
   },
   {
     file: 'vna-racking.html', id: 'vna', num: '03', tag: 'High-density VNA',
+    official: {"line":"More storage in less floor space.","text":"VNA systems use narrow aisles to maximise storage capacity while maintaining access to individual SKUs.","benefits":["High storage density","100% SKU accessibility","Better utilisation of vertical space","Scalable configuration","Suitable for demanding loads"]},
     name: 'Very Narrow-Aisle (VNA) Racking',
     aka: "narrow aisle racking, guided aisle pallet racking, VNA racks, high-bay narrow aisle racking",
     updated: '2026-12-12',
@@ -76,9 +78,10 @@ const systems = [
   },
   {
     file: 'drive-in-racking.html', id: 'drive-in', num: '04', tag: 'Compact block storage',
+    official: {"line":"High-density storage for high-volume inventory.","text":"Designed around the accumulation principle, drive-in racking is suited to storing large volumes of fewer SKUs while making efficient use of available space."},
     name: 'Drive-In / Drive-Through Racking',
     aka: "drive in racks, drive-thru racking, block storage racking, high-density pallet racking",
-    updated: '2026-12-10',
+    updated: '2026-12-12',
     title: 'Drive-In and Drive-Through Racking Manufacturer | ProRack AI',
     description: 'Drive-in and drive-through racking for dense block storage: 60% to 80% more pallets than selective racking, for cold stores and bulk stock. Made in Hyderabad.',
     image: 'assets/editorial-photography/drive-in-drive-through-racking.webp',
@@ -96,11 +99,12 @@ const systems = [
   },
   {
     file: 'multi-tier-shelving.html', id: 'multi-tier', num: '05', tag: 'Multi-level picking',
+    official: {"line":"Create multiple storage levels and make better use of warehouse height.","text":"A multi-tier mezzanine multiplies usable storage space by creating multiple levels within the same building."},
     codes: "IS 800 and IS 1893 seismic checks", codesShort: "IS 800",
     name: 'Multi-Tier Shelving',
     aka: "multi-tier racking, multi-level shelving, two-tier shelving, multi-tier mezzanine, shelving-supported mezzanine",
     title: 'Multi-Tier Shelving Manufacturer, Hyderabad | ProRack AI',
-    updated: '2026-12-10',
+    updated: '2026-12-12',
     description: 'Multi-tier shelving (a shelving-supported, multi-tier mezzanine) with 2 to 4 picking levels, walkways, stairs and handrails. Made in Hyderabad.',
     image: 'assets/editorial-photography/multi-tier-shelving.webp',
     alt: 'Multi-tier shelving structure with walkways and stairs for manual picking',
@@ -118,10 +122,11 @@ const systems = [
   },
   {
     file: 'cantilever-racking.html', id: 'cantilever', num: '06', tag: 'Long goods and pipes',
+    official: {"line":"Designed for long, bulky and irregularly shaped goods.","text":"Cantilever racking stores goods such as pipes, tubes, sheets and boards."},
     codes: "IS 800 and IS 1893 seismic checks", codesShort: "IS 800",
     name: 'Cantilever Racking',
     aka: "cantilever racks, pipe racks, long goods racking, steel section and timber racks",
-    updated: '2026-12-10',
+    updated: '2026-12-12',
     title: 'Heavy-Duty Cantilever Racks Manufacturer, Hyderabad | ProRack AI',
     description: 'Heavy-duty cantilever racking for pipes, steel sections, timber and PVC: arm capacities from 250 kg to 2,500 kg and more. Made in Hyderabad, India.',
     image: 'assets/editorial-photography/cantilever-racking.webp',
@@ -139,10 +144,11 @@ const systems = [
   },
   {
     file: 'flow-racking.html', id: 'flow-rack', num: '07', tag: 'FIFO dynamic flow',
-    name: 'Pallet and Carton Flow Racking',
-    aka: "gravity flow racking, FIFO racking, pallet live storage, carton live storage, roller racking",
-    updated: '2026-12-10',
-    title: 'Pallet and Carton Flow Racking (FIFO) Manufacturer | ProRack AI',
+    official: {"line":"Gravity-based storage for efficient picking and FIFO operations.","text":"Carton and bin flow racking is part of the ProRack shelving and picking range, and pallet flow racking applies the same gravity principle to full pallets."},
+    name: 'Pallet, Carton and Bin Flow Racking',
+    aka: "bin flow racking, gravity flow racking, FIFO racking, pallet live storage, carton live storage, roller racking",
+    updated: '2026-12-12',
+    title: 'Pallet, Carton and Bin Flow Racking (FIFO) | ProRack AI',
     description: 'Gravity pallet and carton flow racking for strict first-in, first-out stock rotation, with brake rollers and end stops. Designed and made in Hyderabad.',
     image: 'assets/editorial-photography/pallet-carton-flow-racking.webp',
     alt: 'Gravity flow racking with roller lanes for FIFO stock rotation',
@@ -159,6 +165,7 @@ const systems = [
   },
   {
     file: 'mezzanine-floors.html', id: 'mezzanine', num: '08', tag: 'Structural expansion',
+    official: {"line":"Create additional storage or operational space within existing buildings.","text":"A multi-tier mezzanine multiplies usable storage space by creating multiple levels."},
     codes: "IS 800 and IS 1893 seismic checks", codesShort: "IS 800",
     name: 'Mezzanine Floors and Platforms',
     aka: "mezzanine flooring, steel mezzanine, industrial mezzanine floor, warehouse mezzanine, structural mezzanine, storage platform",
@@ -183,6 +190,7 @@ const systems = [
   },
   {
     "file": "double-deep-racking.html",
+    "official": {"line":"Higher density without compromising flexibility.","text":"Designed for higher storage-density requirements, double-deep racking uses two rack bays to increase the rack-to-aisle ratio.","bestFor":["Medium SKU volumes","Higher storage density","Cold storage applications"]},
     "id": "double-deep",
     "num": "09",
     "tag": "Two-deep storage",
@@ -261,7 +269,7 @@ const systems = [
         "Selective racking is one pallet deep, so every pallet is directly accessible. Double-deep racking is two pallets deep, which removes aisles and adds positions but gives direct access only to the front pallet. It suits operations with at least two pallets per SKU."
       ]
     ],
-    "updated": "2026-12-10"
+    "updated": "2026-12-12"
   },
   {
     "file": "push-back-racking.html",
@@ -343,15 +351,16 @@ const systems = [
         "In drive-in racking the forklift drives into the lane. In push-back racking the forklift stays in the aisle and the pallets move on carts or rollers, which is faster, reduces rack damage and allows a different SKU in each lane."
       ]
     ],
-    "updated": "2026-12-10"
+    "updated": "2026-12-12"
   },
   {
     "file": "pallet-shuttle-racking.html",
+    "official": {"line":"RF shuttle racking for high-density storage.","text":"RF shuttle racking is part of the ProRack automated and high-density storage range, alongside ASRS shuttle, stacker crane ASRS and mini load ASRS."},
     "id": "shuttle",
     "num": "11",
     "tag": "Semi-automated density",
     "name": "Pallet Shuttle Racking",
-    "title": "Radio Shuttle and Pallet Shuttle Racking System | ProRack AI",
+    "title": "Radio Shuttle (RF Shuttle) Pallet Racking | ProRack AI",
     "description": "Pallet shuttle (radio shuttle) racking: a battery shuttle moves pallets in deep lanes, FIFO or LIFO, for cold stores and bulk stock. Designed in Hyderabad.",
     "image": "assets/solutions/asrs-high-density-shuttles.webp",
     "alt": "High-bay racking with a stacker crane aisle and a pallet shuttle carrier in a storage channel",
@@ -425,14 +434,15 @@ const systems = [
         "Either. With loading at one end and picking at the other it is first-in, first-out; with loading and picking at the same end it is last-in, first-out. The choice is made during layout design."
       ]
     ],
-    "updated": "2026-12-10"
+    "updated": "2026-12-12"
   },
   {
     "file": "mobile-racking.html",
+    "official": {"line":"High-density storage with controlled access.","text":"Motorised rack systems move laterally to create access aisles only when required, helping maximise storage capacity while retaining SKU selectivity. Mobile shelving also suits archival records management."},
     "id": "mobile",
     "num": "12",
     "tag": "Movable-base storage",
-    "name": "Mobile Racking and Mobile Shelving",
+    "name": "Mobile Pallet Racking and Mobile Shelving",
     "title": "Mobile Pallet Racking and Mobile Compactor Storage | ProRack AI",
     "description": "Mobile pallet racking and mobile shelving (compactors) on moving bases open one aisle at a time, so far more storage fits on the same floor. Made in India.",
     "image": "assets/editorial-photography/indian-rack-installation-concept.webp",
@@ -507,20 +517,21 @@ const systems = [
         "Yes. The bases run on rails fixed in or on the floor slab, and the floor must be level and strong enough for the moving load. Rail installation and floor checks are part of the design."
       ]
     ],
-    "updated": "2026-12-10"
+    "updated": "2026-12-12"
   },
   {
     "file": "asrs-racking.html",
+    "official": {"line":"When space and throughput matter most.","text":"Automated storage systems combine racking, material-handling equipment and control systems to automatically store and retrieve goods with precision and speed. Other solutions include RF shuttle racking, ASRS shuttle, stacker crane ASRS and mini load ASRS.","benefits":["High storage density","Increased throughput","Improved picking accuracy","Real-time inventory control","Reduced manual handling","Improved operational safety"]},
     "id": "asrs",
     "num": "13",
     "tag": "Automation-ready structure",
-    "name": "ASRS Racking and Automated Storage",
-    "title": "ASRS Racking and Automated Storage Systems, India | ProRack AI",
+    "name": "ASRS Automated Storage and Retrieval Systems",
+    "title": "ASRS: Automated Storage and Retrieval Systems | ProRack AI",
     "description": "Racking for automated storage and retrieval systems (ASRS): unit load and mini load cranes, pallet and four-way shuttles and VLMs. Engineered in Hyderabad.",
     "image": "assets/solutions/asrs-high-density-shuttles.webp",
     "alt": "Automated high-bay racking with a stacker crane aisle and a pallet shuttle carrier",
     "caption": "AI-generated concept: automated high-bay storage",
-    "aka": "automated storage and retrieval system, AS/RS, automated warehouse racking, stacker crane racking, shuttle ASRS",
+    "aka": "automated storage and retrieval system, AS/RS, stacker crane ASRS, mini load ASRS, ASRS shuttle, automated warehouse racking, stacker crane racking, shuttle ASRS",
     "answer": "An automated storage and retrieval system (ASRS) stores and retrieves goods with machines such as stacker cranes or shuttles, controlled by software, instead of forklifts. The racking is the structure the machines run in, and it must be built to much tighter tolerances than manual racking. ProRack engineers automation-compatible racking for unit load, mini load, shuttle and vertical storage systems, with equipment and integration confirmed during engineering.",
     "specs": [
       [
@@ -597,18 +608,19 @@ const systems = [
   },
   {
     "file": "rack-clad-buildings.html",
+    "official": {"line":"Integrate the racking structure into the building itself.","text":"Rack-supported warehouses use the racking as the building structure for highly dense storage applications."},
     "codes": "EN 15512, IS 800, IS 875 wind and IS 1893 seismic checks",
     "codesShort": "EN 15512, IS 800 and IS 875",
     "id": "rack-clad",
     "num": "14",
     "tag": "Racking as the building",
-    "name": "Rack-Clad Buildings",
-    "title": "Rack-Clad Warehouse Buildings (Rack-Supported) | ProRack AI",
+    "name": "Rack-Supported Warehouses",
+    "title": "Rack-Supported Warehouse and Rack-Clad Building | ProRack AI",
     "description": "Rack-clad (rack-supported) warehouse buildings: the racking carries the roof and wall cladding, for high-bay, automated and cold storage. Engineered in India.",
     "image": "assets/solutions/asrs-high-density-shuttles.webp",
     "alt": "High-bay racking structure with a stacker crane aisle and walkways",
     "caption": "AI-generated concept: high-bay storage of the kind often built as a rack-clad building",
-    "aka": "rack-supported building, clad-rack warehouse, rack building, high-bay rack-clad store",
+    "aka": "rack-clad building, rack-supported building, clad-rack warehouse, rack building, high-bay rack-clad store",
     "answer": "A rack-clad building, also called a rack-supported building, is a warehouse in which the racking is the building structure: the roof and wall cladding are fixed directly to the racking, with no separate steel building frame. It suits tall, dense storage such as automated high-bay stores and cold stores. ProRack coordinates rack-clad projects from engineering through fabrication and erection.",
     "specs": [
       [
@@ -677,7 +689,7 @@ const systems = [
         "Yes. A rack-clad building is a building, so it needs the same planning, structural and fire approvals as any warehouse. Requirements vary by state, so check with the local authority and fire consultant early."
       ]
     ],
-    "updated": "2026-12-10"
+    "updated": "2026-12-12"
   },
   {
     "file": "cold-storage-racking.html",
@@ -759,22 +771,23 @@ const systems = [
         "Drive-through racking, pallet flow racking and FIFO shuttle channels load from one side and pick from the other, so the oldest pallet leaves first. Selective racking with good warehouse software also supports FIFO."
       ]
     ],
-    "updated": "2026-12-10"
+    "updated": "2026-12-12"
   },
   {
     "file": "shelving-systems.html",
+    "official": {"line":"Efficient storage for manual operations.","text":"ProRack shelving solutions address applications ranging from light-duty parts storage to multi-level picking and high-volume manual operations.","benefits":["Heavy-duty shelving: for medium-to-heavy goods and mixed palletised and non-palletised storage","Bolt-free shelving: flexible, scalable shelving for light-duty and spare-parts storage","Carton and bin flow racking: gravity-based storage designed for efficient picking and FIFO operations","Multi-tier shelving: multiple storage levels that make better use of warehouse height"]},
     "codes": "IS 800 and IS 1893 seismic checks",
     "codesShort": "IS 800",
     "id": "shelving",
     "num": "16",
     "tag": "Hand-loaded storage",
-    "name": "Long Span, Boltless and Heavy-Duty Shelving",
+    "name": "Heavy-Duty, Bolt-Free and Long Span Shelving",
     "title": "Long Span, Boltless and Heavy-Duty Shelving Racks | ProRack AI",
     "description": "Long span, boltless and heavy-duty shelving and small parts racking for cartons, spares and bins, with steel or board decks. Designed and made in Hyderabad.",
     "image": "assets/solutions/multi-tier-shelving.webp",
     "alt": "Steel shelving with bins and cartons over several picking levels",
     "caption": "Illustration: shelving with bins and cartons",
-    "aka": "industrial shelving, storage racks, warehouse shelving, long span racks, boltless racks, rivet shelving, small parts racks, bin racks",
+    "aka": "bolt-free shelving, boltless shelving, industrial shelving, storage racks, warehouse shelving, long span racks, boltless racks, rivet shelving, small parts racks, bin racks",
     "answer": "Shelving is storage for goods that are loaded and picked by hand rather than by forklift. Long span shelving uses beams and decks for cartons and medium-duty goods, boltless shelving assembles without bolts for light and medium loads, and bin or small parts racking organises components in bins. ProRack designs and makes shelving in Hyderabad and can build it into multi-tier systems.",
     "specs": [
       [
@@ -935,7 +948,7 @@ const systems = [
         "Yes. Tyre racks are sized for the tyre diameters stored, and cable drum racks use spindles or cradles so cable can be dispensed directly from the rack. Capacities are confirmed by design for each project."
       ]
     ],
-    "updated": "2026-12-10"
+    "updated": "2026-12-12"
   },
   {
     "file": "stackable-nesting-racks.html",
@@ -1019,7 +1032,7 @@ const systems = [
         "It depends on the load, the rack design and the floor. Each design has a rated stacking height, and racks should only be stacked on level, sound floors with loads within their rating."
       ]
     ],
-    "updated": "2026-12-10"
+    "updated": "2026-12-12"
   },
 ];
 
@@ -1109,10 +1122,18 @@ ${s.specs.map(([k, v]) => `            <tr><th scope="row">${esc(k)}</th><td>${e
 
     <section class="editorial-section shell system-copy" aria-labelledby="how-title">
       <p class="eyebrow">How it works</p>
-      <h2 id="how-title">How ${esc(lower(s.name))} works</h2>
+      <h2 id="how-title">How ${esc(lower(s.name))} ${/[^s]s$/.test(s.name) ? 'work' : 'works'}</h2>
       ${s.how.map(p => `<p>${esc(p)}</p>`).join('\n      ')}${s.guide ? `\n      <p>Buying guide: <a class="line-link" href="${s.guide[0]}">${esc(s.guide[1])}</a></p>` : ''}
     </section>
-
+${s.official ? `
+    <section class="editorial-section shell system-copy" aria-labelledby="benefits-title">
+      <p class="eyebrow">Key benefits</p>
+      <h2 id="benefits-title">${esc(s.official.line)}</h2>${s.official.text ? `
+      <p>${esc(s.official.text)}</p>` : ''}${s.official.benefits ? `
+      <ul>${li(s.official.benefits)}</ul>` : ''}${s.official.bestFor ? `
+      <p><strong>Best suited for:</strong> ${esc(s.official.bestFor.join(', '))}.</p>` : ''}
+    </section>
+` : ''}
     <section class="editorial-section shell system-fit" aria-labelledby="fit-title">
       <div>
         <p class="eyebrow">Is it the right fit?</p>

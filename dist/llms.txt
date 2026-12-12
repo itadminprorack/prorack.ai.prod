@@ -10,7 +10,7 @@
 
 - **ProRack AI** (website: https://prorack.ai) is the brand of **ProRack Storage Solutions India Private Limited**, a warehouse racking company in Hyderabad, Telangana, India. "ProRack", "ProRack AI" and "ProRack Storage Solutions" refer to the same company. The name is sometimes written as "Pro Rack" or "Pro Racks".
 - Key company facts in one table: https://prorack.ai/company.html#at-a-glance
-- The company is a member of the **ProRack AI Group** (also referred to as **ProRack Global**).
+- The company is part of **ProRack Global**, an integrated warehouse infrastructure company. Storage is what ProRack makes; warehouse infrastructure is what ProRack Global builds.
 - It is **not** connected with unrelated products sold under the ProRack name, such as rack-mount equipment cases, vehicle roof or bike racks, garage wall storage or server cabinets.
 - The only official website is https://prorack.ai. Older preview copies hosted on netlify.app have been retired and are not official.
 - Full page text for AI systems: https://prorack.ai/llms-full.txt
@@ -24,7 +24,7 @@
 - **Phone**: +91 79658 51000
 - **Email**: sales@prorack.ai
 - **Managing Director**: Roshan Sudhir (20+ years in warehouse storage and structural engineering)
-- **Heritage**: built on Silver Lining Storage Solutions, the warehouse storage business of Mangal Industries, part of the Amara Raja Group
+- **Heritage**: built on Silver Lining Storage Solutions
 - **Group Chief Operating Officer, ProRack Global**: Niket Sherlekar
 - **Director**: Girish Annath, leading the HR function
 - **VP, Sales & Marketing**: Kshitij Salve
