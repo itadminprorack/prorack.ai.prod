@@ -1123,7 +1123,7 @@ ${s.specs.map(([k, v]) => `            <tr><th scope="row">${esc(k)}</th><td>${e
     <section class="editorial-section shell system-copy" aria-labelledby="how-title">
       <p class="eyebrow">How it works</p>
       <h2 id="how-title">How ${esc(lower(s.name))} ${/[^s]s$/.test(s.name) ? 'work' : 'works'}</h2>
-      ${s.how.map(p => `<p>${esc(p)}</p>`).join('\n      ')}${s.guide ? `\n      <p>Buying guide: <a class="line-link" href="${s.guide[0]}">${esc(s.guide[1])}</a></p>` : ''}
+      ${s.how.map(p => `<p>${esc(p)}</p>`).join('\n      ')}${s.guide ? `\n      <p>Buying guide: <a class="text-link" href="${s.guide[0]}">${esc(s.guide[1])}</a></p>` : ''}
     </section>
 ${s.official ? `
     <section class="editorial-section shell system-copy" aria-labelledby="benefits-title">
@@ -1143,7 +1143,7 @@ ${s.official ? `
       <div>
         <p class="eyebrow">Compare</p>
         <h2>When another system may fit better</h2>
-        <ul>${s.alternatives.map(([href, label, why]) => `<li><a class="line-link" href="${href}">${esc(label)}</a> ${esc(why)}.</li>`).join('')}</ul>
+        <ul>${s.alternatives.map(([href, label, why]) => `<li><a class="text-link" href="${href}">${esc(label)}</a> ${esc(why)}.</li>`).join('')}</ul>
       </div>
     </section>
 
@@ -1151,7 +1151,7 @@ ${s.official ? `
       <p class="eyebrow">Planning a project</p>
       <h2 id="quote-title">What we need for a quotation</h2>
       <ul>${li(['Project location and expected timeline', 'Warehouse dimensions, clear height and column grid', 'Pallet or item dimensions and weights', 'Number of storage positions required', 'Handling equipment in use or planned', 'Floor slab details, if available'])}</ul>
-      <p>ProRack reviews the requirement, prepares a layout and structural design in Tekla Structures and RSTAB, manufactures in Hyderabad and installs through SmartFit Solutions. <a class="line-link" href="engineering.html">See how we engineer projects</a>.</p>
+      <p>ProRack reviews the requirement, prepares a layout and structural design in Tekla Structures and RSTAB, manufactures in Hyderabad and installs through SmartFit Solutions. <a class="text-link" href="engineering.html">See how we engineer projects</a>.</p>
     </section>
 
     <section class="editorial-section shell system-faq" aria-labelledby="faq-title">

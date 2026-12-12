@@ -75,7 +75,7 @@ const guides = [
         <li><strong>Choose <a href="multi-tier-shelving.html">multi-tier shelving</a></strong> when the upper levels are only for picking many small SKUs by hand and you want storage and access in one structure.</li>
         <li><strong>Combine them</strong> when you need both: shelving on a mezzanine floor, or pallet racking below a rack-supported mezzanine.</li>
       </ul>
-      <p>Choosing between the two mezzanine structures? See <a class="line-link" href="rack-supported-vs-free-standing-mezzanine.html">rack-supported vs free-standing mezzanine</a>.</p>`],
+      <p>Choosing between the two mezzanine structures? See <a class="text-link" href="rack-supported-vs-free-standing-mezzanine.html">rack-supported vs free-standing mezzanine</a>.</p>`],
       ['Safety and approvals', '<p>Both systems are designed with stairs, handrails, gates and toe boards, and sprinkler integration is coordinated with the building fire design. Requirements for approvals vary by state and building use, so check with your local authority and fire consultant early. ProRack prepares the structural design and drawings in Tekla Structures and RSTAB as part of the project.</p>'],
     ],
     faq: [
@@ -124,7 +124,7 @@ const guides = [
         <li><strong>Access and safety.</strong> Stairs, handrails, pallet gates, toe boards and loading points are designed with the floor.</li>
         <li><strong>Fire and approvals.</strong> Sprinkler integration is coordinated with the building fire design. Requirements vary by state and building use, so check with your local authority and fire consultant early.</li>
       </ol>`],
-      ['How ProRack delivers mezzanines', '<p>ProRack designs free-standing and rack-supported mezzanines in Tekla Structures and RSTAB, manufactures them in Hyderabad and installs them across India. See <a class="line-link" href="mezzanine-floors.html">mezzanine floors</a> for specifications, or compare a mezzanine with <a class="line-link" href="mezzanine-vs-multi-tier-shelving.html">multi-tier shelving</a>.</p>'],
+      ['How ProRack delivers mezzanines', '<p>ProRack designs free-standing and rack-supported mezzanines in Tekla Structures and RSTAB, manufactures them in Hyderabad and installs them across India. See <a class="text-link" href="mezzanine-floors.html">mezzanine floors</a> for specifications, or compare a mezzanine with <a class="text-link" href="mezzanine-vs-multi-tier-shelving.html">multi-tier shelving</a>.</p>'],
     ],
     faq: [
       ['What is the difference between a rack-supported and a free-standing mezzanine?', 'A rack-supported mezzanine uses the storage racking below as its structure. A free-standing mezzanine has its own steel columns and beams, so the floor below stays open and can be used for anything.'],
@@ -257,7 +257,7 @@ const guides = [
       ],
       [
         "What decides the cost of warehouse racking in India",
-        "<p>The price of a racking project depends on the system chosen, the number of pallet positions, the height and loads, the seismic zone, the finish (powder coated or galvanised), accessories such as decking and guards, and installation and site access. Automation adds equipment and software. Because these vary so much, a reliable price comes from a quotation based on your layout. ProRack prepares quotations from your building drawings, pallet data and loads; <a class=\"line-link\" href=\"contact.html\">request a quotation</a>.</p>"
+        "<p>The price of a racking project depends on the system chosen, the number of pallet positions, the height and loads, the seismic zone, the finish (powder coated or galvanised), accessories such as decking and guards, and installation and site access. Automation adds equipment and software. Because these vary so much, a reliable price comes from a quotation based on your layout. ProRack prepares quotations from your building drawings, pallet data and loads; <a class=\"text-link\" href=\"contact.html\">request a quotation</a>.</p>"
       ],
       [
         "How to compare two warehouse racking quotations",
@@ -265,7 +265,7 @@ const guides = [
       ],
       [
         "How ProRack approaches storage projects",
-        "<p>ProRack Storage Solutions India Pvt. Ltd., the company behind ProRack AI, is a warehouse engineering and storage solutions company in Hyderabad, Telangana, building on the legacy of Silver Lining Storage Solutions. It designs, manufactures and installs racking and storage systems across India.</p>\n      <ul>\n        <li><strong>Design:</strong> Tekla Structures 3D models and RSTAB structural analysis, to EN 15512, RMI and IS 800. <a class=\"line-link\" href=\"engineering.html\">Engineering process</a></li>\n        <li><strong>Manufacture:</strong> cold roll-formed uprights and box beams made in Hyderabad.</li>\n        <li><strong>Installation:</strong> SmartFit Solutions crews with laser plumb alignment and anchor pull-out tests, plus rack audits for racking from any supplier. <a class=\"line-link\" href=\"execution.html\">Installation and integration</a></li>\n        <li><strong>Building services:</strong> Promech Solutions integration for fire safety, HVAC, lighting and automation around the racking.</li>\n      </ul>\n      <p>We do not publish ratings we cannot verify. Ask us for references from projects like yours, and read independent reviews before you decide. <a class=\"line-link\" href=\"company.html\">About ProRack</a></p>"
+        "<p>ProRack Storage Solutions India Pvt. Ltd., the company behind ProRack AI, is a warehouse engineering and storage solutions company in Hyderabad, Telangana, building on the legacy of Silver Lining Storage Solutions. It designs, manufactures and installs racking and storage systems across India.</p>\n      <ul>\n        <li><strong>Design:</strong> Tekla Structures 3D models and RSTAB structural analysis, to EN 15512, RMI and IS 800. <a class=\"text-link\" href=\"engineering.html\">Engineering process</a></li>\n        <li><strong>Manufacture:</strong> cold roll-formed uprights and box beams made in Hyderabad.</li>\n        <li><strong>Installation:</strong> SmartFit Solutions crews with laser plumb alignment and anchor pull-out tests, plus rack audits for racking from any supplier. <a class=\"text-link\" href=\"execution.html\">Installation and integration</a></li>\n        <li><strong>Building services:</strong> Promech Solutions integration for fire safety, HVAC, lighting and automation around the racking.</li>\n      </ul>\n      <p>We do not publish ratings we cannot verify. Ask us for references from projects like yours, and read independent reviews before you decide. <a class=\"text-link\" href=\"company.html\">About ProRack</a></p>"
       ]
     ],
     "faq": [
@@ -353,7 +353,7 @@ const guides = [
         <li><strong>Protection:</strong> column protectors and rack end barriers that take forklift knocks.</li>
         <li><strong>Load sign:</strong> shows the safe load of each beam level and bay.</li>
       </ul>
-      <p>For sizes and capacities, see <a class="line-link" href="pallet-rack-sizes-load-capacity.html">pallet rack sizes and load capacity</a>.</p>`],
+      <p>For sizes and capacities, see <a class="text-link" href="pallet-rack-sizes-load-capacity.html">pallet rack sizes and load capacity</a>.</p>`],
       ['Heavy-duty, medium-duty and light-duty racks', `<p><strong>Heavy-duty racks</strong> are pallet racking and cantilever racking built for forklift loads. ProRack <a href="selective-pallet-racking.html">selective pallet racking</a> is engineered for bay loads up to 20,000 kg with beam pairs from 1,000 kg to 4,500 kg, and <a href="cantilever-racking.html">cantilever</a> arms carry 250 kg to 2,500 kg and more. <strong>Medium-duty racks</strong> such as long span shelving carry cartons and spares loaded by hand. <strong>Light-duty racks</strong> such as boltless shelving and <a href="shelving-systems.html">slotted angle racks</a> suit lighter goods.</p>
       <p>Whatever the type, the safe load of a rack is the figure on its load sign, worked out in the design for that layout.</p>`],
       ['How to choose the right type', `<ol>
@@ -363,8 +363,8 @@ const guides = [
         <li><strong>What forklifts do you use?</strong> Standard counterbalance and reach trucks, double-deep reach trucks or guided VNA trucks each lead to a different layout.</li>
         <li><strong>How tall is the building, and how strong is the floor?</strong> Height and the floor slab set how high the racking can go.</li>
       </ol>
-      <p>Compare the pallet systems side by side in <a class="line-link" href="pallet-racking-types-compared.html">pallet racking types compared</a>, or read <a class="line-link" href="best-storage-solutions-india.html">how to choose the best storage solutions in India</a>.</p>`],
-      ['Who makes these racks', '<p>ProRack Storage Solutions India Pvt. Ltd. (ProRack AI) designs, manufactures and installs the racking and storage systems in this guide, from selective pallet racking and shelving to mezzanine floors, and engineers the racking for ASRS and rack-clad buildings. It is based in Hyderabad, Telangana, and installs across India. <a class="line-link" href="solutions.html">See all storage systems</a> or <a class="line-link" href="contact.html">ask an engineer which type fits your warehouse</a>.</p>'],
+      <p>Compare the pallet systems side by side in <a class="text-link" href="pallet-racking-types-compared.html">pallet racking types compared</a>, or read <a class="text-link" href="best-storage-solutions-india.html">how to choose the best storage solutions in India</a>.</p>`],
+      ['Who makes these racks', '<p>ProRack Storage Solutions India Pvt. Ltd. (ProRack AI) designs, manufactures and installs the racking and storage systems in this guide, from selective pallet racking and shelving to mezzanine floors, and engineers the racking for ASRS and rack-clad buildings. It is based in Hyderabad, Telangana, and installs across India. <a class="text-link" href="solutions.html">See all storage systems</a> or <a class="text-link" href="contact.html">ask an engineer which type fits your warehouse</a>.</p>'],
     ],
     faq: [
       ['What are the types of racks used in a warehouse?', 'The main types are pallet racking for forklift-loaded pallets (selective, wide-aisle, VNA, double-deep, push-back, drive-in, pallet shuttle, flow, mobile and ASRS racking), shelving for hand-picked goods (long span, boltless and multi-tier shelving), cantilever racking for long goods, specialised racks for coils, sheets, dies, tyres and drums, and structural systems such as mezzanine floors and rack-clad buildings.'],
@@ -413,8 +413,8 @@ const guides = [
       </ol>
       <p>The rated capacity is the figure on the load sign for that bay. Moving beam levels or storing heavier pallets needs a check against the load chart first.</p>`],
       ['How many pallets fit in your warehouse', `<p><strong>Pallet positions = bays &times; beam levels &times; pallets per level</strong>, plus the floor level if pallets also stand on the floor under the first beam. How many bays fit depends on the rows and aisles the building allows, which the forklift decides.</p>
-      <p>A <a href="vna-racking.html">VNA layout</a> fits about 40% to 45% more pallets than a conventional wide-aisle layout, and <a href="drive-in-racking.html">drive-in racking</a> about 60% to 80% more than selective racking, with less access to each pallet. Send your building drawing and pallet details and ProRack engineers will draw the layout and count the positions. <a class="line-link" href="contact.html">Request a layout</a></p>`],
-      ['Load signs, damage and inspections', '<p>Every bay should show its load sign. A bent upright or beam carries less than its rating, so damage from forklift impacts should be reported and checked before the bay is loaded again. ProRack&#8217;s installation team, SmartFit Solutions, carries out rack audits, including for racking from other suppliers. See <a class="line-link" href="execution.html">installation and integration</a>.</p>'],
+      <p>A <a href="vna-racking.html">VNA layout</a> fits about 40% to 45% more pallets than a conventional wide-aisle layout, and <a href="drive-in-racking.html">drive-in racking</a> about 60% to 80% more than selective racking, with less access to each pallet. Send your building drawing and pallet details and ProRack engineers will draw the layout and count the positions. <a class="text-link" href="contact.html">Request a layout</a></p>`],
+      ['Load signs, damage and inspections', '<p>Every bay should show its load sign. A bent upright or beam carries less than its rating, so damage from forklift impacts should be reported and checked before the bay is loaded again. ProRack&#8217;s installation team, SmartFit Solutions, carries out rack audits, including for racking from other suppliers. See <a class="text-link" href="execution.html">installation and integration</a>.</p>'],
     ],
     faq: [
       ['What is the standard pallet size in India?', 'There is no single size for every industry, but many Indian warehouses use 1200 × 1000 mm or 1200 × 800 mm pallets. Design the racking from your own pallets and the heaviest loaded pallet you will store.'],

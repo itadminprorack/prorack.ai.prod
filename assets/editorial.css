@@ -1466,3 +1466,35 @@ body:has(.site-dialog[open]) {overflow:hidden;}
 
 /* SEO: the hero eyebrow now sits inside the H1 so the main heading names the brand and the core service. */
 .hero-title-row h1 > .hero-kicker {display:block;}
+
+/* Links inside sentences: same size and colour as the text, simple underline. */
+.text-link {color:inherit;font:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;}
+.text-link:hover {color:var(--primary);}
+
+/* Homepage: storage solutions across India */
+.india-overview > p:not(.eyebrow):not(.india-range-row) {max-width:980px;margin:18px 0 0;font-size:17px;line-height:1.7;}
+.india-overview > h2 + p {margin-top:30px!important;}
+.india-range-row {display:grid;grid-template-columns:minmax(190px,300px) 1fr;gap:6px 36px;align-items:baseline;margin:0 0 -1px;padding:18px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);font-size:16px;line-height:1.75;}
+.india-overview > p:not(.india-range-row) + .india-range-row {margin-top:44px;}
+.india-range-row strong {font-weight:500;}
+.india-overview h3 {font-size:20px;font-weight:500;letter-spacing:-.035em;margin:48px 0 12px;}
+.india-overview h3 + p {margin-top:0!important;}
+.india-steps {list-style:none;counter-reset:india-step;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:6px 0 0;padding:0;}
+.india-steps li {counter-increment:india-step;padding-top:16px;border-top:1px solid var(--border);font-size:15px;line-height:1.6;color:var(--muted-foreground);}
+.india-steps li::before {content:counter(india-step,decimal-leading-zero);display:block;margin-bottom:10px;font:10px/1.5 var(--font-mono);letter-spacing:.08em;}
+.india-steps li strong {display:block;margin-bottom:6px;font-size:18px;font-weight:500;color:var(--foreground);}
+@media(max-width:1040px){
+  .india-steps {grid-template-columns:repeat(2,1fr);}
+}
+@media(max-width:760px){
+  .india-overview > p:not(.eyebrow):not(.india-range-row) {font-size:16px;}
+  .india-range-row {grid-template-columns:1fr;padding:16px 0;}
+  .india-steps {grid-template-columns:1fr;gap:20px;}
+}
+
+/* Guide tables: let columns size to their content (the specs-table 38% heading width squeezed the last column). */
+.guide-table th {width:auto;}
+.guide-table td, .guide-table tbody th {min-width:120px;}
+
+/* Space between consecutive paragraphs on product, guide and project pages. */
+.system-copy p + p, .system-copy ul + p, .system-copy ol + p, .system-copy table + p {margin-top:14px;}
