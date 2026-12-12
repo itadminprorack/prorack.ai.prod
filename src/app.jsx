@@ -52,6 +52,19 @@ function VoiceMascot({ state, muted }) {
 function VoiceAssistant() {
   const [open, setOpen] = useState(false);
   const [compact, setCompact] = useState(false);
+  const compactPinned = useRef(false);
+  // Keep RackBot compact on phones and once the reader scrolls into the page, so it never sits on text,
+  // unless the visitor has chosen a size themselves with the arrow button.
+  useEffect(() => {
+    const phone = window.matchMedia("(max-width: 760px)");
+    const update = () => { if (!compactPinned.current) setCompact(phone.matches || window.scrollY > 120); };
+    update();
+    window.addEventListener("scroll", update, { passive: true });
+    phone.addEventListener("change", update);
+    return () => { window.removeEventListener("scroll", update); phone.removeEventListener("change", update); };
+  }, []);
+  // Lets the WhatsApp and back-to-top buttons join the slim column while RackBot is compact.
+  useEffect(() => { document.documentElement.classList.toggle("rackbot-compact", compact && !open); }, [compact, open]);
   const [state, setState] = useState('idle');
   const [muted, setMuted] = useState(false);
   const [level, setLevel] = useState(0);
@@ -97,7 +110,7 @@ function VoiceAssistant() {
     <div className="mascot-dock">
       <a href="contact.html" aria-label="Send an enquiry" title="Send an enquiry"><FileText size={19}/></a>
       <button className={live ? 'is-live' : ''} aria-label={live ? 'Open voice call controls' : 'Open AI voice conversation'} title="Voice conversation" onClick={() => setOpen(true)}><AudioLines size={23}/></button>
-      <button aria-label={compact ? 'Expand mascot' : 'Minimize mascot'} title={compact ? 'Expand mascot' : 'Minimize mascot'} aria-pressed={compact} onClick={() => { setCompact(c => !c); if (open) closePanel(); }}>{compact ? <ChevronUp size={21}/> : <ChevronDown size={21}/>}</button>
+      <button aria-label={compact ? 'Expand mascot' : 'Minimize mascot'} title={compact ? 'Expand mascot' : 'Minimize mascot'} aria-pressed={compact} onClick={() => { compactPinned.current = true; setCompact(c => !c); if (open) closePanel(); }}>{compact ? <ChevronUp size={21}/> : <ChevronDown size={21}/>}</button>
     </div>
     {open && <div className="voice-panel" id="voice-panel" role="dialog" aria-label="ProRack AI voice assistant">
       <div className="voice-panel-head">
