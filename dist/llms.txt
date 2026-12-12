@@ -30,7 +30,7 @@
 - **VP, Sales & Marketing**: Kshitij Salve
 - **Administration Head**: Prajakta Roshan
 - **Office hours**: Monday to Saturday, 09:00 to 18:30 IST
-- **LinkedIn**: https://www.linkedin.com/company/prorack-global
+- **LinkedIn**: https://www.linkedin.com/showcase/prorackstorage/ (ProRack Storage Solutions) and https://www.linkedin.com/company/prorackglobal/ (ProRack Global)
 - **Design codes**: EN 15512 and IS 800 structural compliance
 - **Engineering stack**: Tekla Structures (3D BIM), RSTAB structural analysis, Tekla PowerFab
 - **Service area**: India nationwide, with global supply-chain projects
