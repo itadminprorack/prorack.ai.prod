@@ -1499,23 +1499,20 @@ body:has(.site-dialog[open]) {overflow:hidden;}
 /* Space between consecutive paragraphs on product, guide and project pages. */
 .system-copy p + p, .system-copy ul + p, .system-copy ol + p, .system-copy table + p {margin-top:14px;}
 
-/* Floating actions. RackBot starts compact: a small robot above its control dock. The WhatsApp and back-to-top buttons sit with it
-   in one slim column inside the right-hand page margin (48px from 761px up), so none of them covers page text.
-   Phones have only a 20px margin, so there the robot and buttons sit in a slim solid bar along the bottom edge.
-   The robot itself always stays on screen.
-   When a visitor expands RackBot (html.rackbot-expanded), the other buttons move beside the full mascot. */
+/* Floating actions. RackBot shows at full size in the bottom-right corner and always stays on screen; visitors can
+   shrink it with its arrow button. On computers and tablets the WhatsApp and back-to-top buttons stack in the right-hand
+   page margin just above RackBot (--rackbot-h is RackBot's current height, set by app.js), clear of the text column.
+   Phones have only a 20px margin, so there WhatsApp and RackBot's controls sit in a slim solid bar along the bottom edge. */
 .voice-assistant.is-compact {right:max(3px,env(safe-area-inset-right));width:42px;}
 .is-compact .mascot-launcher {padding:0 0 6px;}
 .voice-assistant.is-compact .voice-mascot {width:42px;height:54px;}
 .is-compact .mascot-dock {flex-direction:column;padding:4px 0;border-radius:21px;}
 .is-compact .mascot-dock button,.is-compact .mascot-dock a {width:40px;height:40px;}
 .is-compact .mascot-dock > * + * {border-left:0;border-top:1px solid #ffffff24;}
-.whatsapp-enquiry {left:auto;right:max(3px,env(safe-area-inset-right));bottom:calc(max(20px,env(safe-area-inset-bottom)) + 202px);width:42px;height:42px;min-height:0;padding:0;justify-content:center;}
+.whatsapp-enquiry {left:auto;right:max(3px,env(safe-area-inset-right));bottom:calc(max(20px,env(safe-area-inset-bottom)) + var(--rackbot-h,257px) + 12px);width:42px;height:42px;min-height:0;padding:0;justify-content:center;}
 .whatsapp-enquiry span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
-.rackbot-expanded .whatsapp-enquiry {right:calc(max(24px,env(safe-area-inset-right)) + 176px);bottom:max(20px,env(safe-area-inset-bottom));width:52px;height:52px;}
 @media(min-width:761px){
-  .back-to-top {left:auto;right:max(3px,env(safe-area-inset-right));bottom:calc(max(20px,env(safe-area-inset-bottom)) + 252px);width:42px;height:42px;}
-  .rackbot-expanded .back-to-top {right:calc(max(24px,env(safe-area-inset-right)) + 179px);bottom:calc(max(20px,env(safe-area-inset-bottom)) + 64px);width:46px;height:46px;}
+  .back-to-top {left:auto;right:max(3px,env(safe-area-inset-right));bottom:calc(max(20px,env(safe-area-inset-bottom)) + var(--rackbot-h,257px) + 62px);width:42px;height:42px;}
 }
 @media(min-width:1600px){
   .voice-assistant.is-compact,.whatsapp-enquiry,.back-to-top {right:max(9px,env(safe-area-inset-right));}
@@ -1523,7 +1520,8 @@ body:has(.site-dialog[open]) {overflow:hidden;}
 @media(max-width:760px){
   body {padding-bottom:calc(60px + env(safe-area-inset-bottom));}
   body::after {content:"";position:fixed;left:0;right:0;bottom:0;z-index:78;height:calc(60px + env(safe-area-inset-bottom));background:var(--background);border-top:1px solid var(--border);box-shadow:0 -8px 20px #0000000f;pointer-events:none;}
-  .voice-assistant.is-compact {display:flex;align-items:center;gap:6px;right:max(12px,env(safe-area-inset-right));bottom:calc(env(safe-area-inset-bottom) + 6px);width:auto;}
+  .voice-assistant {right:max(12px,env(safe-area-inset-right));bottom:calc(env(safe-area-inset-bottom) + 6px);}
+  .voice-assistant.is-compact {display:flex;align-items:center;gap:6px;right:max(12px,env(safe-area-inset-right));width:auto;}
   .is-compact .mascot-launcher {width:auto;padding:0;}
   .voice-assistant.is-compact .voice-mascot {width:36px;height:46px;}
   .is-compact .mascot-dock {flex-direction:row;padding:2px 6px;border-radius:24px;}
@@ -1531,12 +1529,8 @@ body:has(.site-dialog[open]) {overflow:hidden;}
   .is-compact .mascot-dock > * + * {border-top:0;border-left:1px solid #ffffff24;}
   .whatsapp-enquiry {right:auto;left:max(12px,env(safe-area-inset-left));bottom:calc(env(safe-area-inset-bottom) + 6px);width:auto;height:48px;padding:0 16px 0 12px;}
   .whatsapp-enquiry span {position:static;width:auto;height:auto;overflow:visible;clip-path:none;}
-  .rackbot-expanded body {padding-bottom:0;}
-  .rackbot-expanded body::after {content:none;}
-  .rackbot-expanded .whatsapp-enquiry {left:auto;right:calc(max(16px,env(safe-area-inset-right)) + 154px);bottom:max(14px,env(safe-area-inset-bottom));width:52px;height:52px;padding:0;}
-  .rackbot-expanded .whatsapp-enquiry span {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);}
 }
-/* Narrow phones: a tighter WhatsApp button leaves room for the robot in the bottom bar; the smallest show its icon only. */
+/* Narrow phones: a tighter WhatsApp button leaves room for RackBot in the bottom bar; the smallest show its icon only. */
 @media(max-width:400px){
   .whatsapp-enquiry {padding:0 12px 0 10px;gap:6px;font-size:13px;}
 }

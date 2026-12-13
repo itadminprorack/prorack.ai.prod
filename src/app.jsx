@@ -51,10 +51,19 @@ function VoiceMascot({ state, muted }) {
 
 function VoiceAssistant() {
   const [open, setOpen] = useState(false);
-  // RackBot starts as its compact dock so it never sits on page text; the arrow button shows the full mascot.
-  const [compact, setCompact] = useState(true);
-  // While the full mascot shows, the WhatsApp and back-to-top buttons move beside it (see .rackbot-expanded).
-  useEffect(() => { document.documentElement.classList.toggle("rackbot-expanded", !compact || open); }, [compact, open]);
+  // RackBot shows at full size by default; visitors can shrink it with the arrow button.
+  const [compact, setCompact] = useState(false);
+  // Publishes RackBot's current height as --rackbot-h so the WhatsApp and back-to-top buttons stack just above it.
+  const rootRef = useRef(null);
+  useEffect(() => {
+    const el = rootRef.current;
+    if (!el || !window.ResizeObserver) return;
+    const publish = () => document.documentElement.style.setProperty("--rackbot-h", el.offsetHeight + "px");
+    const observer = new ResizeObserver(publish);
+    observer.observe(el);
+    publish();
+    return () => observer.disconnect();
+  }, []);
   const [state, setState] = useState('idle');
   const [muted, setMuted] = useState(false);
   const [level, setLevel] = useState(0);
@@ -92,7 +101,7 @@ function VoiceAssistant() {
   const toggleMute = () => { const next = !muted; callRef.current?.setMuted(next); setMuted(next); };
 
   const closePanel = () => { setOpen(false); launcherRef.current?.focus(); };
-  return createPortal(<div className={'voice-assistant' + (compact && !open ? ' is-compact' : '')} style={{ '--level': level }}>
+  return createPortal(<div ref={rootRef} className={'voice-assistant' + (compact && !open ? ' is-compact' : '')} style={{ '--level': level }}>
     <button ref={launcherRef} className="mascot-launcher" aria-label={live ? 'Open active AI voice call' : 'Talk to ProRack AI assistant'} aria-expanded={open} aria-controls={open ? 'voice-panel' : undefined} onClick={() => setOpen(o => !o)}>
       <VoiceMascot state={error ? 'error' : state} muted={muted}/>
       <span className="mascot-caption">{live ? (muted ? 'Microphone muted' : 'On call with RackBot') : 'Ask RackBot'}</span>
