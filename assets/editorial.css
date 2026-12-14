@@ -1468,15 +1468,22 @@ body:has(.site-dialog[open]) {overflow:hidden;}
 .hero-title-row h1 > .hero-kicker {display:block;}
 
 /* Links inside sentences: same size and colour as the text, simple underline. */
-.text-link {color:inherit;font:inherit;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px;}
-.text-link:hover {color:var(--primary);}
+.text-link,.editorial-site .text-link {color:#1d5592;font:inherit;text-decoration:underline;text-decoration-color:#1d559259;text-decoration-thickness:1px;text-underline-offset:4px;transition:color .15s,text-decoration-color .15s;}
+.text-link:hover,.editorial-site .text-link:hover {color:var(--brand-navy,#0b2d4d);text-decoration-color:currentColor;}
+.text-link:focus-visible {outline:2px solid #4263df;outline-offset:2px;border-radius:2px;}
+/* Lists of related links show as rounded chips instead of underlined text separated by dots. */
+.link-chips {display:flex;flex-wrap:wrap;align-items:center;gap:8px 8px;}
+.link-chips .link-sep {display:none;}
+.link-chips a,.editorial-site .link-chips a,.editorial-site .link-chips a.text-link {display:inline-flex;align-items:center;min-height:36px;padding:6px 14px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--brand-navy,#0b2d4d);font-size:14px;line-height:1.35;text-decoration:none;transition:border-color .15s,background-color .15s,color .15s;}
+.link-chips a:hover,.editorial-site .link-chips a:hover,.editorial-site .link-chips a.text-link:hover {border-color:var(--brand-navy,#0b2d4d);background:#eef2f6;color:var(--brand-navy,#0b2d4d);text-decoration:none;}
+.link-chips a:focus-visible {outline:2px solid #4263df;outline-offset:2px;}
 
 /* Homepage: storage solutions across India */
 .india-overview > p:not(.eyebrow):not(.india-range-row) {max-width:980px;margin:18px 0 0;font-size:17px;line-height:1.7;}
 .india-overview > h2 + p {margin-top:30px!important;}
-.india-range-row {display:grid;grid-template-columns:minmax(190px,300px) 1fr;gap:6px 36px;align-items:baseline;margin:0 0 -1px;padding:18px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);font-size:16px;line-height:1.75;}
+.india-range-row {display:grid;grid-template-columns:minmax(190px,300px) 1fr;gap:10px 36px;align-items:start;margin:0 0 -1px;padding:16px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);font-size:16px;line-height:1.75;}
 .india-overview > p:not(.india-range-row) + .india-range-row {margin-top:44px;}
-.india-range-row strong {font-weight:500;}
+.india-range-row strong {font-weight:500;padding-top:4px;}
 .india-overview h3 {font-size:20px;font-weight:500;letter-spacing:-.035em;margin:48px 0 12px;}
 .india-overview h3 + p {margin-top:0!important;}
 .india-steps {list-style:none;counter-reset:india-step;display:grid;grid-template-columns:repeat(4,1fr);gap:28px;margin:6px 0 0;padding:0;}
