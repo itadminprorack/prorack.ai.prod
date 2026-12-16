@@ -223,7 +223,7 @@ function GlobalHeader({ activePage }) {
     window.addEventListener('keydown',shortcut);
     return ()=>window.removeEventListener('keydown',shortcut);
   },[]);
-  const brand = <><img src="assets/Prorack%20AI%20logo%20WITHOUT%20TAGLINE.jpg" alt="ProRack" width="54" height="54"/><span className="nav-brand-text"><span className="brand-title">PRORACK</span><span className="brand-sub">STORAGE SOLUTIONS</span></span></>;
+  const brand = <><img src="assets/prorack-india-logo.webp" alt="ProRack" width="54" height="54"/><span className="nav-brand-text"><span className="brand-title">PRORACK</span><span className="brand-sub">STORAGE SOLUTIONS INDIA</span></span></>;
   const closeBackdrop = e => {if(e.target===e.currentTarget) e.currentTarget.close();};
   return <>
     <div className="shell nav-inner">

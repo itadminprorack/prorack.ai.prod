@@ -1209,7 +1209,7 @@ body:has(.site-dialog[open]) {overflow:hidden;}
 /* Original company mark as an understated, transparent editorial signature. */
 .hero-brand {display:block;align-self:flex-start;max-width:100%;margin:0;background:none;border:0;padding:0;box-shadow:none;opacity:1;}
 .hero-brand::before,.hero-brand::after {content:none;display:none;}
-.hero-brand img.hero-brand-logo {display:block;width:clamp(204px,18.6vw,276px);max-width:100%;height:auto;object-fit:contain;filter:none!important;opacity:1;box-shadow:none;border:0;background:none;}
+.hero-brand img.hero-brand-logo {display:block;width:clamp(240px,21.6vw,320px);max-width:100%;height:auto;object-fit:contain;filter:none!important;opacity:1;box-shadow:none;border:0;background:none;}
 .hero-brand:focus-visible {outline:2px solid #ef8b61;outline-offset:8px;}
 @media(min-width:761px) {
   .editorial-site .cover-hero {min-height:860px;height:auto;}
@@ -1217,7 +1217,7 @@ body:has(.site-dialog[open]) {overflow:hidden;}
   .editorial-site .cover-hero .hero-title-row .eyebrow {margin-bottom:35px;}
 }
 @media(max-width:760px) {
-  .hero-brand img.hero-brand-logo {width:204px;max-width:100%;}
+  .hero-brand img.hero-brand-logo {width:240px;max-width:100%;}
   .editorial-site.page-index .cover-hero .hero-title-row {gap:28px;}
 }
 
