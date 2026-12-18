@@ -35,14 +35,14 @@ function VoiceMascot({ state, muted }) {
         <mask id="rackbot-typing-body"><rect width="1024" height="1536" fill="white"/><path d="M383 733 471 681 574 669 649 745 584 837 455 863 390 814Z" fill="black"/></mask>
       </defs>
       <g className="rackbot-pose rackbot-greeting">
-        <image href="assets/mascot/rackbot-greeting.png" width="1024" height="1536" mask="url(#rackbot-wave-body)"/>
+        <image href="assets/mascot/rackbot-greeting.webp" width="1024" height="1536" mask="url(#rackbot-wave-body)"/>
         <path className="rackbot-smile" d="M510 398 Q580 469 657 427" fill="none" stroke="#92f8ff" strokeWidth="20" strokeLinecap="round"/>
-        <g className="rackbot-waving-hand"><image href="assets/mascot/rackbot-greeting.png" width="1024" height="1536" clipPath="url(#rackbot-wave-hand)"/></g>
+        <g className="rackbot-waving-hand"><image href="assets/mascot/rackbot-greeting.webp" width="1024" height="1536" clipPath="url(#rackbot-wave-hand)"/></g>
       </g>
       <g className="rackbot-pose rackbot-tablet">
-        <image href="assets/mascot/rackbot-tablet.png" width="1024" height="1536" mask="url(#rackbot-typing-body)"/>
+        <image href="assets/mascot/rackbot-tablet.webp" width="1024" height="1536" mask="url(#rackbot-typing-body)"/>
         <path className="rackbot-smile" d="M470 437 Q540 502 615 466" fill="none" stroke="#92f8ff" strokeWidth="20" strokeLinecap="round"/>
-        <g className="rackbot-typing-hand"><image href="assets/mascot/rackbot-tablet.png" width="1024" height="1536" clipPath="url(#rackbot-typing-hand)"/></g>
+        <g className="rackbot-typing-hand"><image href="assets/mascot/rackbot-tablet.webp" width="1024" height="1536" clipPath="url(#rackbot-typing-hand)"/></g>
       </g>
     </svg>
     <span className="mascot-wave"><i/><i/><i/><i/></span>
